@@ -1,0 +1,2340 @@
+[
+  {
+    "id": "WX-LOC-RNG-001-NASA",
+    "location_id": "LOC-RNG-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-16.8667-96.1833",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 12.83,
+          "average": 25.36,
+          "maximum": 38.27
+        },
+        "rainfall_mm": 8.4,
+        "humidity": 56.92,
+        "wind": 1.61,
+        "solar_radiation_MJ": 18.08
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 13.77,
+          "average": 27.62,
+          "maximum": 40.75
+        },
+        "rainfall_mm": 0.8,
+        "humidity": 46.46,
+        "wind": 1.83,
+        "solar_radiation_MJ": 20.79
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 16.0,
+          "average": 30.3,
+          "maximum": 41.97
+        },
+        "rainfall_mm": 15.5,
+        "humidity": 46.85,
+        "wind": 2.15,
+        "solar_radiation_MJ": 22.41
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 21.42,
+          "average": 32.58,
+          "maximum": 44.32
+        },
+        "rainfall_mm": 23.7,
+        "humidity": 49.73,
+        "wind": 2.37,
+        "solar_radiation_MJ": 23.3
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 23.15,
+          "average": 30.6,
+          "maximum": 44.24
+        },
+        "rainfall_mm": 127.4,
+        "humidity": 67.0,
+        "wind": 2.59,
+        "solar_radiation_MJ": 17.37
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 23.38,
+          "average": 28.38,
+          "maximum": 37.75
+        },
+        "rainfall_mm": 224.7,
+        "humidity": 80.06,
+        "wind": 2.96,
+        "solar_radiation_MJ": 14.18
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 22.99,
+          "average": 27.55,
+          "maximum": 38.11
+        },
+        "rainfall_mm": 279.6,
+        "humidity": 83.61,
+        "wind": 2.94,
+        "solar_radiation_MJ": 13.41
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 23.07,
+          "average": 27.25,
+          "maximum": 37.08
+        },
+        "rainfall_mm": 246.5,
+        "humidity": 85.07,
+        "wind": 2.69,
+        "solar_radiation_MJ": 13.09
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 22.47,
+          "average": 27.38,
+          "maximum": 39.31
+        },
+        "rainfall_mm": 163.8,
+        "humidity": 84.34,
+        "wind": 2.07,
+        "solar_radiation_MJ": 15.43
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 20.53,
+          "average": 27.7,
+          "maximum": 39.04
+        },
+        "rainfall_mm": 117.5,
+        "humidity": 80.39,
+        "wind": 1.59,
+        "solar_radiation_MJ": 17.69
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 15.69,
+          "average": 26.97,
+          "maximum": 39.27
+        },
+        "rainfall_mm": 20.1,
+        "humidity": 73.34,
+        "wind": 1.61,
+        "solar_radiation_MJ": 18.02
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 11.38,
+          "average": 25.26,
+          "maximum": 37.85
+        },
+        "rainfall_mm": 6.5,
+        "humidity": 65.89,
+        "wind": 1.66,
+        "solar_radiation_MJ": 17.3
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Yangon (16.8667,96.1833)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-MDL-001-NASA",
+    "location_id": "LOC-MDL-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-21.9667-96.0833",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 9.11,
+          "average": 21.32,
+          "maximum": 34.99
+        },
+        "rainfall_mm": 10.5,
+        "humidity": 41.06,
+        "wind": 1.48,
+        "solar_radiation_MJ": 17.32
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 11.12,
+          "average": 24.0,
+          "maximum": 36.95
+        },
+        "rainfall_mm": 2.0,
+        "humidity": 31.96,
+        "wind": 1.6,
+        "solar_radiation_MJ": 20.2
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 14.42,
+          "average": 27.65,
+          "maximum": 39.72
+        },
+        "rainfall_mm": 7.4,
+        "humidity": 32.15,
+        "wind": 1.72,
+        "solar_radiation_MJ": 21.49
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 19.4,
+          "average": 30.91,
+          "maximum": 42.46
+        },
+        "rainfall_mm": 14.7,
+        "humidity": 38.9,
+        "wind": 1.92,
+        "solar_radiation_MJ": 22.46
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 21.75,
+          "average": 31.26,
+          "maximum": 44.47
+        },
+        "rainfall_mm": 31.6,
+        "humidity": 50.09,
+        "wind": 2.22,
+        "solar_radiation_MJ": 21.04
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 22.83,
+          "average": 30.28,
+          "maximum": 41.32
+        },
+        "rainfall_mm": 44.1,
+        "humidity": 59.98,
+        "wind": 3.02,
+        "solar_radiation_MJ": 18.19
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 22.25,
+          "average": 29.76,
+          "maximum": 40.53
+        },
+        "rainfall_mm": 33.2,
+        "humidity": 61.83,
+        "wind": 3.07,
+        "solar_radiation_MJ": 16.11
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 21.49,
+          "average": 29.59,
+          "maximum": 42.7
+        },
+        "rainfall_mm": 38.4,
+        "humidity": 63.36,
+        "wind": 2.56,
+        "solar_radiation_MJ": 15.89
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 22.22,
+          "average": 29.82,
+          "maximum": 43.56
+        },
+        "rainfall_mm": 29.7,
+        "humidity": 60.71,
+        "wind": 1.87,
+        "solar_radiation_MJ": 16.9
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 18.61,
+          "average": 28.88,
+          "maximum": 41.29
+        },
+        "rainfall_mm": 33.2,
+        "humidity": 58.2,
+        "wind": 1.37,
+        "solar_radiation_MJ": 16.52
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 14.03,
+          "average": 26.26,
+          "maximum": 38.75
+        },
+        "rainfall_mm": 8.7,
+        "humidity": 48.72,
+        "wind": 1.37,
+        "solar_radiation_MJ": 16.5
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 9.79,
+          "average": 22.61,
+          "maximum": 34.57
+        },
+        "rainfall_mm": 7.4,
+        "humidity": 45.96,
+        "wind": 1.41,
+        "solar_radiation_MJ": 15.62
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Mandalay (21.9667,96.0833)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-AYY-001-NASA",
+    "location_id": "LOC-AYY-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-16.5-95.5",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 13.75,
+          "average": 25.77,
+          "maximum": 37.81
+        },
+        "rainfall_mm": 8.1,
+        "humidity": 57.42,
+        "wind": 1.84,
+        "solar_radiation_MJ": 18.4
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 15.54,
+          "average": 27.66,
+          "maximum": 40.41
+        },
+        "rainfall_mm": 1.7,
+        "humidity": 49.71,
+        "wind": 2.0,
+        "solar_radiation_MJ": 21.14
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 17.07,
+          "average": 30.02,
+          "maximum": 41.52
+        },
+        "rainfall_mm": 14.3,
+        "humidity": 51.38,
+        "wind": 2.24,
+        "solar_radiation_MJ": 22.8
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 22.04,
+          "average": 32.25,
+          "maximum": 43.6
+        },
+        "rainfall_mm": 18.9,
+        "humidity": 52.91,
+        "wind": 2.51,
+        "solar_radiation_MJ": 23.63
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 23.43,
+          "average": 30.78,
+          "maximum": 43.35
+        },
+        "rainfall_mm": 80.9,
+        "humidity": 66.19,
+        "wind": 2.92,
+        "solar_radiation_MJ": 17.79
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 23.84,
+          "average": 28.72,
+          "maximum": 37.53
+        },
+        "rainfall_mm": 179.1,
+        "humidity": 77.94,
+        "wind": 3.52,
+        "solar_radiation_MJ": 14.03
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 23.56,
+          "average": 27.86,
+          "maximum": 38.16
+        },
+        "rainfall_mm": 222.6,
+        "humidity": 81.74,
+        "wind": 3.55,
+        "solar_radiation_MJ": 13.43
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 23.48,
+          "average": 27.51,
+          "maximum": 36.95
+        },
+        "rainfall_mm": 180.1,
+        "humidity": 83.49,
+        "wind": 3.22,
+        "solar_radiation_MJ": 12.97
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 22.83,
+          "average": 27.62,
+          "maximum": 39.05
+        },
+        "rainfall_mm": 114.9,
+        "humidity": 82.65,
+        "wind": 2.41,
+        "solar_radiation_MJ": 14.91
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 21.82,
+          "average": 27.95,
+          "maximum": 39.09
+        },
+        "rainfall_mm": 83.1,
+        "humidity": 79.05,
+        "wind": 1.8,
+        "solar_radiation_MJ": 16.98
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 17.57,
+          "average": 27.36,
+          "maximum": 39.07
+        },
+        "rainfall_mm": 17.7,
+        "humidity": 72.07,
+        "wind": 1.83,
+        "solar_radiation_MJ": 18.14
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 13.62,
+          "average": 25.87,
+          "maximum": 37.95
+        },
+        "rainfall_mm": 5.6,
+        "humidity": 64.42,
+        "wind": 1.91,
+        "solar_radiation_MJ": 17.52
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Ayeyarwady Delta (16.5,95.5)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-BGO-001-NASA",
+    "location_id": "LOC-BGO-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-17.3333-96.4833",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 11.6,
+          "average": 25.09,
+          "maximum": 38.71
+        },
+        "rainfall_mm": 8.4,
+        "humidity": 53.08,
+        "wind": 0.79,
+        "solar_radiation_MJ": 18.48
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 12.7,
+          "average": 27.25,
+          "maximum": 41.12
+        },
+        "rainfall_mm": 0.8,
+        "humidity": 41.62,
+        "wind": 0.88,
+        "solar_radiation_MJ": 21.17
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 15.36,
+          "average": 30.11,
+          "maximum": 42.7
+        },
+        "rainfall_mm": 14.0,
+        "humidity": 42.33,
+        "wind": 1.0,
+        "solar_radiation_MJ": 22.59
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 20.93,
+          "average": 32.62,
+          "maximum": 44.6
+        },
+        "rainfall_mm": 21.9,
+        "humidity": 46.46,
+        "wind": 1.14,
+        "solar_radiation_MJ": 23.24
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 21.99,
+          "average": 30.53,
+          "maximum": 44.65
+        },
+        "rainfall_mm": 109.1,
+        "humidity": 65.74,
+        "wind": 1.34,
+        "solar_radiation_MJ": 18.79
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 22.71,
+          "average": 28.23,
+          "maximum": 39.2
+        },
+        "rainfall_mm": 180.0,
+        "humidity": 79.21,
+        "wind": 1.59,
+        "solar_radiation_MJ": 14.65
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 22.35,
+          "average": 27.42,
+          "maximum": 38.52
+        },
+        "rainfall_mm": 215.8,
+        "humidity": 82.76,
+        "wind": 1.57,
+        "solar_radiation_MJ": 13.44
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 22.59,
+          "average": 27.08,
+          "maximum": 37.56
+        },
+        "rainfall_mm": 191.9,
+        "humidity": 84.49,
+        "wind": 1.36,
+        "solar_radiation_MJ": 13.15
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 21.97,
+          "average": 27.3,
+          "maximum": 39.13
+        },
+        "rainfall_mm": 134.1,
+        "humidity": 83.48,
+        "wind": 0.99,
+        "solar_radiation_MJ": 15.85
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 19.71,
+          "average": 27.68,
+          "maximum": 39.2
+        },
+        "rainfall_mm": 107.0,
+        "humidity": 78.96,
+        "wind": 0.77,
+        "solar_radiation_MJ": 17.99
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 14.53,
+          "average": 26.98,
+          "maximum": 39.6
+        },
+        "rainfall_mm": 19.8,
+        "humidity": 70.58,
+        "wind": 0.76,
+        "solar_radiation_MJ": 18.52
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 9.92,
+          "average": 25.19,
+          "maximum": 38.18
+        },
+        "rainfall_mm": 6.8,
+        "humidity": 62.66,
+        "wind": 0.78,
+        "solar_radiation_MJ": 17.72
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Bago (17.3333,96.4833)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-SGG-001-NASA",
+    "location_id": "LOC-SGG-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-21.8833-95.9667",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 9.11,
+          "average": 21.32,
+          "maximum": 34.99
+        },
+        "rainfall_mm": 10.5,
+        "humidity": 41.06,
+        "wind": 1.48,
+        "solar_radiation_MJ": 17.31
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 11.12,
+          "average": 24.0,
+          "maximum": 36.95
+        },
+        "rainfall_mm": 2.0,
+        "humidity": 31.96,
+        "wind": 1.6,
+        "solar_radiation_MJ": 20.04
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 14.42,
+          "average": 27.65,
+          "maximum": 39.72
+        },
+        "rainfall_mm": 7.4,
+        "humidity": 32.15,
+        "wind": 1.72,
+        "solar_radiation_MJ": 21.54
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 19.4,
+          "average": 30.91,
+          "maximum": 42.46
+        },
+        "rainfall_mm": 14.7,
+        "humidity": 38.9,
+        "wind": 1.92,
+        "solar_radiation_MJ": 22.94
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 21.75,
+          "average": 31.26,
+          "maximum": 44.47
+        },
+        "rainfall_mm": 31.6,
+        "humidity": 50.09,
+        "wind": 2.22,
+        "solar_radiation_MJ": 22.32
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 22.83,
+          "average": 30.28,
+          "maximum": 41.32
+        },
+        "rainfall_mm": 44.1,
+        "humidity": 59.98,
+        "wind": 3.02,
+        "solar_radiation_MJ": 20.3
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 22.25,
+          "average": 29.76,
+          "maximum": 40.53
+        },
+        "rainfall_mm": 33.2,
+        "humidity": 61.83,
+        "wind": 3.07,
+        "solar_radiation_MJ": 18.8
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 21.49,
+          "average": 29.59,
+          "maximum": 42.7
+        },
+        "rainfall_mm": 38.4,
+        "humidity": 63.36,
+        "wind": 2.56,
+        "solar_radiation_MJ": 18.28
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 22.22,
+          "average": 29.82,
+          "maximum": 43.56
+        },
+        "rainfall_mm": 29.7,
+        "humidity": 60.71,
+        "wind": 1.87,
+        "solar_radiation_MJ": 18.33
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 18.61,
+          "average": 28.88,
+          "maximum": 41.29
+        },
+        "rainfall_mm": 33.2,
+        "humidity": 58.2,
+        "wind": 1.37,
+        "solar_radiation_MJ": 17.17
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 14.03,
+          "average": 26.26,
+          "maximum": 38.75
+        },
+        "rainfall_mm": 8.7,
+        "humidity": 48.72,
+        "wind": 1.37,
+        "solar_radiation_MJ": 16.76
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 9.79,
+          "average": 22.61,
+          "maximum": 34.57
+        },
+        "rainfall_mm": 7.4,
+        "humidity": 45.96,
+        "wind": 1.41,
+        "solar_radiation_MJ": 15.75
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Sagaing (21.8833,95.9667)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-MGW-001-NASA",
+    "location_id": "LOC-MGW-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-20.1833-94.9333",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 9.07,
+          "average": 22.51,
+          "maximum": 36.18
+        },
+        "rainfall_mm": 7.1,
+        "humidity": 44.74,
+        "wind": 1.36,
+        "solar_radiation_MJ": 17.97
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 11.24,
+          "average": 24.98,
+          "maximum": 39.75
+        },
+        "rainfall_mm": 0.8,
+        "humidity": 40.41,
+        "wind": 1.57,
+        "solar_radiation_MJ": 20.82
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 13.7,
+          "average": 28.57,
+          "maximum": 41.41
+        },
+        "rainfall_mm": 7.8,
+        "humidity": 43.67,
+        "wind": 1.99,
+        "solar_radiation_MJ": 22.42
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 19.68,
+          "average": 31.34,
+          "maximum": 43.45
+        },
+        "rainfall_mm": 15.3,
+        "humidity": 48.74,
+        "wind": 2.54,
+        "solar_radiation_MJ": 23.27
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 22.98,
+          "average": 31.22,
+          "maximum": 44.17
+        },
+        "rainfall_mm": 47.7,
+        "humidity": 58.02,
+        "wind": 2.84,
+        "solar_radiation_MJ": 21.09
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 22.46,
+          "average": 29.69,
+          "maximum": 42.17
+        },
+        "rainfall_mm": 110.1,
+        "humidity": 68.8,
+        "wind": 3.26,
+        "solar_radiation_MJ": 17.67
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 22.41,
+          "average": 28.44,
+          "maximum": 40.67
+        },
+        "rainfall_mm": 129.9,
+        "humidity": 75.19,
+        "wind": 3.09,
+        "solar_radiation_MJ": 17.0
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 20.94,
+          "average": 28.14,
+          "maximum": 40.45
+        },
+        "rainfall_mm": 99.2,
+        "humidity": 76.84,
+        "wind": 2.71,
+        "solar_radiation_MJ": 16.98
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 22.09,
+          "average": 28.49,
+          "maximum": 40.99
+        },
+        "rainfall_mm": 63.3,
+        "humidity": 74.47,
+        "wind": 2.07,
+        "solar_radiation_MJ": 17.33
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 19.11,
+          "average": 28.32,
+          "maximum": 40.24
+        },
+        "rainfall_mm": 72.9,
+        "humidity": 70.31,
+        "wind": 1.49,
+        "solar_radiation_MJ": 16.86
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 12.9,
+          "average": 26.43,
+          "maximum": 38.25
+        },
+        "rainfall_mm": 11.1,
+        "humidity": 59.37,
+        "wind": 1.31,
+        "solar_radiation_MJ": 17.13
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 10.12,
+          "average": 23.69,
+          "maximum": 36.78
+        },
+        "rainfall_mm": 7.1,
+        "humidity": 50.43,
+        "wind": 1.21,
+        "solar_radiation_MJ": 16.21
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Magway (20.1833,94.9333)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-SHN-001-NASA",
+    "location_id": "LOC-SHN-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-20.7833-97.0333",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 4.08,
+          "average": 16.89,
+          "maximum": 31.28
+        },
+        "rainfall_mm": 10.5,
+        "humidity": 49.87,
+        "wind": 1.24,
+        "solar_radiation_MJ": 17.64
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 6.46,
+          "average": 18.96,
+          "maximum": 32.27
+        },
+        "rainfall_mm": 2.2,
+        "humidity": 39.01,
+        "wind": 1.39,
+        "solar_radiation_MJ": 20.61
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 8.49,
+          "average": 22.06,
+          "maximum": 34.43
+        },
+        "rainfall_mm": 6.8,
+        "humidity": 39.26,
+        "wind": 1.47,
+        "solar_radiation_MJ": 21.33
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 13.42,
+          "average": 24.71,
+          "maximum": 36.63
+        },
+        "rainfall_mm": 17.4,
+        "humidity": 47.65,
+        "wind": 1.51,
+        "solar_radiation_MJ": 21.55
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 15.83,
+          "average": 24.6,
+          "maximum": 37.47
+        },
+        "rainfall_mm": 55.2,
+        "humidity": 63.8,
+        "wind": 1.48,
+        "solar_radiation_MJ": 20.07
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 17.11,
+          "average": 23.91,
+          "maximum": 35.23
+        },
+        "rainfall_mm": 58.8,
+        "humidity": 72.99,
+        "wind": 1.79,
+        "solar_radiation_MJ": 17.58
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 17.16,
+          "average": 23.26,
+          "maximum": 34.29
+        },
+        "rainfall_mm": 70.1,
+        "humidity": 75.84,
+        "wind": 1.72,
+        "solar_radiation_MJ": 15.54
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 16.28,
+          "average": 23.15,
+          "maximum": 35.53
+        },
+        "rainfall_mm": 77.8,
+        "humidity": 77.18,
+        "wind": 1.41,
+        "solar_radiation_MJ": 15.32
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 15.81,
+          "average": 23.28,
+          "maximum": 35.29
+        },
+        "rainfall_mm": 56.1,
+        "humidity": 75.43,
+        "wind": 1.09,
+        "solar_radiation_MJ": 16.55
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 10.93,
+          "average": 22.41,
+          "maximum": 33.58
+        },
+        "rainfall_mm": 58.3,
+        "humidity": 72.99,
+        "wind": 0.93,
+        "solar_radiation_MJ": 16.42
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 7.63,
+          "average": 20.27,
+          "maximum": 31.95
+        },
+        "rainfall_mm": 14.7,
+        "humidity": 64.62,
+        "wind": 0.98,
+        "solar_radiation_MJ": 16.7
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 3.88,
+          "average": 17.61,
+          "maximum": 30.15
+        },
+        "rainfall_mm": 8.4,
+        "humidity": 59.05,
+        "wind": 1.07,
+        "solar_radiation_MJ": 15.98
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Shan Plateau (20.7833,97.0333)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-RKH-001-NASA",
+    "location_id": "LOC-RKH-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-20.15-92.9",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 15.72,
+          "average": 22.5,
+          "maximum": 30.49
+        },
+        "rainfall_mm": 14.9,
+        "humidity": 63.47,
+        "wind": 3.09,
+        "solar_radiation_MJ": 17.58
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 16.13,
+          "average": 24.05,
+          "maximum": 32.92
+        },
+        "rainfall_mm": 2.8,
+        "humidity": 62.98,
+        "wind": 3.1,
+        "solar_radiation_MJ": 20.37
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 19.27,
+          "average": 26.56,
+          "maximum": 35.38
+        },
+        "rainfall_mm": 24.5,
+        "humidity": 68.65,
+        "wind": 3.01,
+        "solar_radiation_MJ": 22.19
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 22.71,
+          "average": 28.45,
+          "maximum": 34.84
+        },
+        "rainfall_mm": 89.7,
+        "humidity": 73.2,
+        "wind": 2.84,
+        "solar_radiation_MJ": 22.98
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 25.37,
+          "average": 29.13,
+          "maximum": 35.81
+        },
+        "rainfall_mm": 324.6,
+        "humidity": 78.47,
+        "wind": 3.05,
+        "solar_radiation_MJ": 20.15
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 26.2,
+          "average": 28.63,
+          "maximum": 34.78
+        },
+        "rainfall_mm": 659.7,
+        "humidity": 84.22,
+        "wind": 4.06,
+        "solar_radiation_MJ": 14.24
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 25.23,
+          "average": 27.97,
+          "maximum": 33.36
+        },
+        "rainfall_mm": 980.2,
+        "humidity": 86.52,
+        "wind": 4.25,
+        "solar_radiation_MJ": 13.17
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 25.47,
+          "average": 27.76,
+          "maximum": 33.46
+        },
+        "rainfall_mm": 649.1,
+        "humidity": 86.69,
+        "wind": 3.83,
+        "solar_radiation_MJ": 14.55
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 25.7,
+          "average": 28.0,
+          "maximum": 33.38
+        },
+        "rainfall_mm": 504.9,
+        "humidity": 84.38,
+        "wind": 3.09,
+        "solar_radiation_MJ": 16.38
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 23.38,
+          "average": 28.02,
+          "maximum": 34.35
+        },
+        "rainfall_mm": 321.2,
+        "humidity": 79.67,
+        "wind": 2.46,
+        "solar_radiation_MJ": 17.02
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 19.82,
+          "average": 26.2,
+          "maximum": 32.58
+        },
+        "rainfall_mm": 45.9,
+        "humidity": 72.74,
+        "wind": 2.59,
+        "solar_radiation_MJ": 17.23
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 16.76,
+          "average": 23.49,
+          "maximum": 31.07
+        },
+        "rainfall_mm": 14.6,
+        "humidity": 68.68,
+        "wind": 2.79,
+        "solar_radiation_MJ": 16.18
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Rakhine (20.15,92.9)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-CHN-001-NASA",
+    "location_id": "LOC-CHN-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-22.65-93.2",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 1.94,
+          "average": 15.35,
+          "maximum": 30.95
+        },
+        "rainfall_mm": 6.5,
+        "humidity": 54.3,
+        "wind": 0.32,
+        "solar_radiation_MJ": 17.2
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 2.08,
+          "average": 17.8,
+          "maximum": 32.68
+        },
+        "rainfall_mm": 7.3,
+        "humidity": 50.03,
+        "wind": 0.29,
+        "solar_radiation_MJ": 19.86
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 6.52,
+          "average": 21.23,
+          "maximum": 34.65
+        },
+        "rainfall_mm": 21.7,
+        "humidity": 50.77,
+        "wind": 0.24,
+        "solar_radiation_MJ": 20.88
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 12.2,
+          "average": 23.66,
+          "maximum": 36.45
+        },
+        "rainfall_mm": 61.5,
+        "humidity": 61.69,
+        "wind": 0.16,
+        "solar_radiation_MJ": 21.1
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 15.87,
+          "average": 24.13,
+          "maximum": 37.29
+        },
+        "rainfall_mm": 156.2,
+        "humidity": 73.69,
+        "wind": 0.1,
+        "solar_radiation_MJ": 19.48
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 17.49,
+          "average": 23.96,
+          "maximum": 35.86
+        },
+        "rainfall_mm": 293.7,
+        "humidity": 83.0,
+        "wind": 0.05,
+        "solar_radiation_MJ": 16.09
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 18.18,
+          "average": 23.63,
+          "maximum": 34.12
+        },
+        "rainfall_mm": 372.3,
+        "humidity": 86.08,
+        "wind": 0.04,
+        "solar_radiation_MJ": 14.9
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 17.73,
+          "average": 23.64,
+          "maximum": 34.41
+        },
+        "rainfall_mm": 254.5,
+        "humidity": 86.22,
+        "wind": 0.04,
+        "solar_radiation_MJ": 14.65
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 16.62,
+          "average": 23.38,
+          "maximum": 34.77
+        },
+        "rainfall_mm": 177.3,
+        "humidity": 85.72,
+        "wind": 0.06,
+        "solar_radiation_MJ": 15.19
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 11.81,
+          "average": 22.12,
+          "maximum": 32.76
+        },
+        "rainfall_mm": 120.3,
+        "humidity": 83.52,
+        "wind": 0.12,
+        "solar_radiation_MJ": 15.89
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 8.45,
+          "average": 18.98,
+          "maximum": 31.6
+        },
+        "rainfall_mm": 27.0,
+        "humidity": 75.21,
+        "wind": 0.22,
+        "solar_radiation_MJ": 16.21
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 2.97,
+          "average": 15.99,
+          "maximum": 29.02
+        },
+        "rainfall_mm": 6.2,
+        "humidity": 65.64,
+        "wind": 0.3,
+        "solar_radiation_MJ": 15.45
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Chin (22.65,93.2)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-KCN-001-NASA",
+    "location_id": "LOC-KCN-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-25.3833-97.3833",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 4.55,
+          "average": 16.94,
+          "maximum": 29.25
+        },
+        "rainfall_mm": 15.5,
+        "humidity": 50.79,
+        "wind": 0.29,
+        "solar_radiation_MJ": 15.06
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 6.68,
+          "average": 19.88,
+          "maximum": 33.02
+        },
+        "rainfall_mm": 9.0,
+        "humidity": 45.44,
+        "wind": 0.29,
+        "solar_radiation_MJ": 17.37
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 10.38,
+          "average": 23.73,
+          "maximum": 36.59
+        },
+        "rainfall_mm": 18.6,
+        "humidity": 42.1,
+        "wind": 0.25,
+        "solar_radiation_MJ": 18.84
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 14.97,
+          "average": 26.73,
+          "maximum": 39.04
+        },
+        "rainfall_mm": 42.0,
+        "humidity": 47.6,
+        "wind": 0.18,
+        "solar_radiation_MJ": 18.98
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 16.34,
+          "average": 28.27,
+          "maximum": 41.34
+        },
+        "rainfall_mm": 70.7,
+        "humidity": 54.95,
+        "wind": 0.12,
+        "solar_radiation_MJ": 17.94
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 19.68,
+          "average": 27.71,
+          "maximum": 41.34
+        },
+        "rainfall_mm": 147.6,
+        "humidity": 70.69,
+        "wind": 0.08,
+        "solar_radiation_MJ": 13.89
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 19.09,
+          "average": 27.05,
+          "maximum": 41.32
+        },
+        "rainfall_mm": 164.3,
+        "humidity": 76.2,
+        "wind": 0.08,
+        "solar_radiation_MJ": 12.76
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 20.5,
+          "average": 27.36,
+          "maximum": 41.07
+        },
+        "rainfall_mm": 140.4,
+        "humidity": 75.16,
+        "wind": 0.1,
+        "solar_radiation_MJ": 14.51
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 18.44,
+          "average": 26.75,
+          "maximum": 39.94
+        },
+        "rainfall_mm": 91.5,
+        "humidity": 73.2,
+        "wind": 0.12,
+        "solar_radiation_MJ": 14.81
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 14.6,
+          "average": 24.59,
+          "maximum": 38.1
+        },
+        "rainfall_mm": 63.5,
+        "humidity": 69.36,
+        "wind": 0.14,
+        "solar_radiation_MJ": 15.35
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 10.49,
+          "average": 21.18,
+          "maximum": 34.33
+        },
+        "rainfall_mm": 10.2,
+        "humidity": 60.0,
+        "wind": 0.2,
+        "solar_radiation_MJ": 15.68
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 5.51,
+          "average": 17.96,
+          "maximum": 30.11
+        },
+        "rainfall_mm": 8.1,
+        "humidity": 56.34,
+        "wind": 0.25,
+        "solar_radiation_MJ": 14.28
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Kachin (25.3833,97.3833)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-TNI-001-NASA",
+    "location_id": "LOC-TNI-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-14.0833-98.2",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 13.96,
+          "average": 24.91,
+          "maximum": 33.21
+        },
+        "rainfall_mm": 11.8,
+        "humidity": 71.35,
+        "wind": 1.19,
+        "solar_radiation_MJ": 17.44
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 17.02,
+          "average": 26.36,
+          "maximum": 34.34
+        },
+        "rainfall_mm": 10.1,
+        "humidity": 68.81,
+        "wind": 1.06,
+        "solar_radiation_MJ": 19.28
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 16.84,
+          "average": 27.4,
+          "maximum": 35.07
+        },
+        "rainfall_mm": 45.6,
+        "humidity": 70.12,
+        "wind": 1.06,
+        "solar_radiation_MJ": 20.49
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 20.48,
+          "average": 28.37,
+          "maximum": 35.85
+        },
+        "rainfall_mm": 73.2,
+        "humidity": 73.88,
+        "wind": 1.05,
+        "solar_radiation_MJ": 21.59
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 23.91,
+          "average": 27.54,
+          "maximum": 35.49
+        },
+        "rainfall_mm": 202.1,
+        "humidity": 82.78,
+        "wind": 1.36,
+        "solar_radiation_MJ": 17.24
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 23.56,
+          "average": 26.67,
+          "maximum": 32.49
+        },
+        "rainfall_mm": 256.5,
+        "humidity": 86.56,
+        "wind": 1.64,
+        "solar_radiation_MJ": 14.88
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 23.26,
+          "average": 26.05,
+          "maximum": 31.23
+        },
+        "rainfall_mm": 325.8,
+        "humidity": 87.59,
+        "wind": 1.65,
+        "solar_radiation_MJ": 13.62
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 23.02,
+          "average": 25.87,
+          "maximum": 30.44
+        },
+        "rainfall_mm": 300.7,
+        "humidity": 88.15,
+        "wind": 1.64,
+        "solar_radiation_MJ": 13.24
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 22.86,
+          "average": 25.82,
+          "maximum": 33.32
+        },
+        "rainfall_mm": 272.4,
+        "humidity": 88.35,
+        "wind": 1.37,
+        "solar_radiation_MJ": 15.0
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 20.68,
+          "average": 26.41,
+          "maximum": 34.35
+        },
+        "rainfall_mm": 205.8,
+        "humidity": 84.6,
+        "wind": 1.07,
+        "solar_radiation_MJ": 16.32
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 17.72,
+          "average": 26.16,
+          "maximum": 35.09
+        },
+        "rainfall_mm": 36.9,
+        "humidity": 77.84,
+        "wind": 1.17,
+        "solar_radiation_MJ": 17.17
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 14.95,
+          "average": 24.74,
+          "maximum": 33.41
+        },
+        "rainfall_mm": 7.4,
+        "humidity": 73.82,
+        "wind": 1.3,
+        "solar_radiation_MJ": 17.07
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Tanintharyi (14.0833,98.2)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-MNX-001-NASA",
+    "location_id": "LOC-MNX-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-16.4833-97.6167",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 13.08,
+          "average": 25.68,
+          "maximum": 33.34
+        },
+        "rainfall_mm": 9.9,
+        "humidity": 64.22,
+        "wind": 1.97,
+        "solar_radiation_MJ": 18.19
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 15.5,
+          "average": 27.87,
+          "maximum": 35.32
+        },
+        "rainfall_mm": 3.1,
+        "humidity": 56.94,
+        "wind": 1.95,
+        "solar_radiation_MJ": 20.61
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 17.06,
+          "average": 29.63,
+          "maximum": 36.26
+        },
+        "rainfall_mm": 28.2,
+        "humidity": 58.59,
+        "wind": 2.68,
+        "solar_radiation_MJ": 21.94
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 21.8,
+          "average": 30.75,
+          "maximum": 38.24
+        },
+        "rainfall_mm": 50.7,
+        "humidity": 63.47,
+        "wind": 3.01,
+        "solar_radiation_MJ": 22.98
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 24.07,
+          "average": 29.34,
+          "maximum": 37.8
+        },
+        "rainfall_mm": 241.8,
+        "humidity": 76.61,
+        "wind": 3.41,
+        "solar_radiation_MJ": 18.17
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 25.22,
+          "average": 27.9,
+          "maximum": 32.8
+        },
+        "rainfall_mm": 387.9,
+        "humidity": 84.73,
+        "wind": 4.02,
+        "solar_radiation_MJ": 14.67
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 24.59,
+          "average": 27.16,
+          "maximum": 31.41
+        },
+        "rainfall_mm": 505.9,
+        "humidity": 86.84,
+        "wind": 4.05,
+        "solar_radiation_MJ": 13.5
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 24.3,
+          "average": 27.01,
+          "maximum": 31.97
+        },
+        "rainfall_mm": 456.0,
+        "humidity": 87.12,
+        "wind": 3.96,
+        "solar_radiation_MJ": 13.23
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 24.39,
+          "average": 27.17,
+          "maximum": 32.24
+        },
+        "rainfall_mm": 315.9,
+        "humidity": 86.28,
+        "wind": 3.07,
+        "solar_radiation_MJ": 15.95
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 20.8,
+          "average": 27.85,
+          "maximum": 32.91
+        },
+        "rainfall_mm": 180.4,
+        "humidity": 80.55,
+        "wind": 2.24,
+        "solar_radiation_MJ": 18.44
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 16.71,
+          "average": 27.06,
+          "maximum": 33.83
+        },
+        "rainfall_mm": 26.7,
+        "humidity": 75.42,
+        "wind": 2.48,
+        "solar_radiation_MJ": 18.57
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 14.01,
+          "average": 25.33,
+          "maximum": 32.32
+        },
+        "rainfall_mm": 7.8,
+        "humidity": 70.47,
+        "wind": 2.6,
+        "solar_radiation_MJ": 17.64
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Mon (16.4833,97.6167)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-KYH-001-NASA",
+    "location_id": "LOC-KYH-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-19.6667-97.2167",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 6.08,
+          "average": 18.86,
+          "maximum": 32.84
+        },
+        "rainfall_mm": 13.3,
+        "humidity": 62.92,
+        "wind": 0.71,
+        "solar_radiation_MJ": 17.83
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 8.39,
+          "average": 21.04,
+          "maximum": 34.96
+        },
+        "rainfall_mm": 3.1,
+        "humidity": 50.85,
+        "wind": 0.82,
+        "solar_radiation_MJ": 20.83
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 8.92,
+          "average": 24.15,
+          "maximum": 37.44
+        },
+        "rainfall_mm": 11.8,
+        "humidity": 47.84,
+        "wind": 0.92,
+        "solar_radiation_MJ": 21.73
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 14.58,
+          "average": 27.0,
+          "maximum": 40.52
+        },
+        "rainfall_mm": 45.6,
+        "humidity": 52.28,
+        "wind": 0.91,
+        "solar_radiation_MJ": 22.2
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 17.11,
+          "average": 25.95,
+          "maximum": 40.1
+        },
+        "rainfall_mm": 166.2,
+        "humidity": 71.97,
+        "wind": 0.83,
+        "solar_radiation_MJ": 20.2
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 17.72,
+          "average": 24.73,
+          "maximum": 35.8
+        },
+        "rainfall_mm": 171.0,
+        "humidity": 81.18,
+        "wind": 0.92,
+        "solar_radiation_MJ": 17.14
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 18.42,
+          "average": 23.94,
+          "maximum": 34.29
+        },
+        "rainfall_mm": 231.3,
+        "humidity": 84.51,
+        "wind": 0.86,
+        "solar_radiation_MJ": 15.44
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 18.38,
+          "average": 23.77,
+          "maximum": 39.26
+        },
+        "rainfall_mm": 250.5,
+        "humidity": 85.86,
+        "wind": 0.75,
+        "solar_radiation_MJ": 15.25
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 18.01,
+          "average": 24.08,
+          "maximum": 35.89
+        },
+        "rainfall_mm": 181.5,
+        "humidity": 84.22,
+        "wind": 0.59,
+        "solar_radiation_MJ": 16.75
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 12.15,
+          "average": 23.48,
+          "maximum": 32.95
+        },
+        "rainfall_mm": 124.6,
+        "humidity": 81.03,
+        "wind": 0.56,
+        "solar_radiation_MJ": 17.21
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 6.25,
+          "average": 21.16,
+          "maximum": 34.02
+        },
+        "rainfall_mm": 32.4,
+        "humidity": 77.33,
+        "wind": 0.61,
+        "solar_radiation_MJ": 17.18
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 2.62,
+          "average": 18.76,
+          "maximum": 31.85
+        },
+        "rainfall_mm": 9.9,
+        "humidity": 73.14,
+        "wind": 0.63,
+        "solar_radiation_MJ": 16.39
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Kayah (19.6667,97.2167)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "WX-LOC-KYN-001-NASA",
+    "location_id": "LOC-KYN-001",
+    "climate_normals_period": "NASA POWER climatology (2001-2020 satellite/reanalysis)",
+    "data_source_type": "satellite",
+    "station_id": "NASA-POWER-16.8833-97.6333",
+    "monthly_records": [
+      {
+        "month": "January",
+        "temperature": {
+          "minimum": 9.89,
+          "average": 23.8,
+          "maximum": 34.6
+        },
+        "rainfall_mm": 9.6,
+        "humidity": 71.23,
+        "wind": 1.16,
+        "solar_radiation_MJ": 18.19
+      },
+      {
+        "month": "February",
+        "temperature": {
+          "minimum": 12.03,
+          "average": 25.82,
+          "maximum": 36.85
+        },
+        "rainfall_mm": 2.0,
+        "humidity": 64.06,
+        "wind": 1.04,
+        "solar_radiation_MJ": 20.61
+      },
+      {
+        "month": "March",
+        "temperature": {
+          "minimum": 14.96,
+          "average": 28.25,
+          "maximum": 38.91
+        },
+        "rainfall_mm": 25.7,
+        "humidity": 63.3,
+        "wind": 1.3,
+        "solar_radiation_MJ": 21.94
+      },
+      {
+        "month": "April",
+        "temperature": {
+          "minimum": 20.33,
+          "average": 30.41,
+          "maximum": 40.87
+        },
+        "rainfall_mm": 43.5,
+        "humidity": 63.97,
+        "wind": 1.51,
+        "solar_radiation_MJ": 22.98
+      },
+      {
+        "month": "May",
+        "temperature": {
+          "minimum": 22.2,
+          "average": 28.9,
+          "maximum": 41.21
+        },
+        "rainfall_mm": 215.8,
+        "humidity": 78.03,
+        "wind": 1.81,
+        "solar_radiation_MJ": 18.17
+      },
+      {
+        "month": "June",
+        "temperature": {
+          "minimum": 23.61,
+          "average": 27.43,
+          "maximum": 34.42
+        },
+        "rainfall_mm": 320.1,
+        "humidity": 86.44,
+        "wind": 2.23,
+        "solar_radiation_MJ": 14.67
+      },
+      {
+        "month": "July",
+        "temperature": {
+          "minimum": 23.38,
+          "average": 26.79,
+          "maximum": 33.02
+        },
+        "rainfall_mm": 395.6,
+        "humidity": 88.16,
+        "wind": 2.32,
+        "solar_radiation_MJ": 13.5
+      },
+      {
+        "month": "August",
+        "temperature": {
+          "minimum": 23.11,
+          "average": 26.54,
+          "maximum": 32.97
+        },
+        "rainfall_mm": 376.0,
+        "humidity": 89.39,
+        "wind": 2.2,
+        "solar_radiation_MJ": 13.23
+      },
+      {
+        "month": "September",
+        "temperature": {
+          "minimum": 23.15,
+          "average": 26.7,
+          "maximum": 32.73
+        },
+        "rainfall_mm": 276.3,
+        "humidity": 88.74,
+        "wind": 1.64,
+        "solar_radiation_MJ": 15.95
+      },
+      {
+        "month": "October",
+        "temperature": {
+          "minimum": 18.58,
+          "average": 27.14,
+          "maximum": 32.76
+        },
+        "rainfall_mm": 169.3,
+        "humidity": 83.98,
+        "wind": 1.25,
+        "solar_radiation_MJ": 18.44
+      },
+      {
+        "month": "November",
+        "temperature": {
+          "minimum": 13.44,
+          "average": 25.85,
+          "maximum": 33.76
+        },
+        "rainfall_mm": 25.5,
+        "humidity": 80.42,
+        "wind": 1.35,
+        "solar_radiation_MJ": 18.57
+      },
+      {
+        "month": "December",
+        "temperature": {
+          "minimum": 11.0,
+          "average": 23.7,
+          "maximum": 32.69
+        },
+        "rainfall_mm": 8.1,
+        "humidity": 76.76,
+        "wind": 1.41,
+        "solar_radiation_MJ": 17.64
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "M",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NASA-POWER",
+        "title": "NASA POWER climatology point Kayin (16.8833,97.6333)",
+        "url": "https://power.larc.nasa.gov/",
+        "source_tier": 3,
+        "quality_flag": "M"
+      }
+    ]
+  }
+]

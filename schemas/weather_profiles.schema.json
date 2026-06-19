@@ -1,0 +1,322 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://myanmar-agri.kb/schemas/weather_profiles.schema.json",
+  "title": "weather_profiles",
+  "$comment": "Monthly climate normals + agro-indicators. 1:1 with locations. v10 source: weather_climate_data.",
+  "type": "object",
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "description": "Parallel English / Myanmar Unicode text (UTF-8, never Zawgyi).",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "quality_flag": {
+      "type": "string",
+      "enum": [
+        "V",
+        "E",
+        "M",
+        "U"
+      ],
+      "description": "V=Verified, E=Estimated, M=Modeled, U=Unverified"
+    },
+    "measured_value": {
+      "type": "object",
+      "description": "Numeric fact carrying range, unit, quality flag and provenance.",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "typical": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "type": "object",
+      "properties": {
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "conflicting_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "ref_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "url": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "local_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scientific_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^WX-LOC-[A-Z]{3}-\\d{3,}(-[A-Z0-9]+)?$"
+    },
+    "location_id": {
+      "type": "string"
+    },
+    "climate_normals_period": {
+      "type": "string"
+    },
+    "data_source_type": {
+      "type": "string",
+      "enum": [
+        "station",
+        "satellite",
+        "reanalysis",
+        "interpolated"
+      ]
+    },
+    "station_id": {
+      "type": "string"
+    },
+    "monthly_records": {
+      "type": "array",
+      "minItems": 12,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "properties": {
+          "month": {
+            "type": "string"
+          },
+          "temperature": {
+            "type": "object",
+            "properties": {
+              "minimum": {
+                "type": "number"
+              },
+              "average": {
+                "type": "number"
+              },
+              "maximum": {
+                "type": "number"
+              }
+            },
+            "additionalProperties": false
+          },
+          "rainfall_mm": {
+            "type": "number",
+            "minimum": 0
+          },
+          "humidity": {
+            "type": "number"
+          },
+          "wind": {
+            "type": "number"
+          },
+          "sunlight": {
+            "type": "number"
+          },
+          "reference_et0_mm": {
+            "type": "number"
+          },
+          "solar_radiation_MJ": {
+            "type": "number"
+          },
+          "heat_days_above_35c": {
+            "type": "integer"
+          },
+          "cold_nights_count": {
+            "type": "integer"
+          },
+          "spi": {
+            "type": "number"
+          },
+          "drought_probability": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "flood_probability": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "crop_recommendation": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "month"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "extreme_indices": {
+      "type": "object",
+      "properties": {
+        "rainfall_variability_cv": {
+          "type": "number"
+        },
+        "dry_spell_max_days": {
+          "type": "integer"
+        },
+        "wettest_5day_mm": {
+          "type": "number"
+        },
+        "length_of_growing_period_days": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    },
+    "climate_projections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "scenario": {
+            "type": "string"
+          },
+          "horizon": {
+            "type": "integer"
+          },
+          "delta_temp_c": {
+            "type": "number"
+          },
+          "delta_rainfall_percent": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "real_time_hooks": {
+      "type": "object",
+      "properties": {
+        "nearest_station_id": {
+          "type": "string"
+        },
+        "api_source": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "$ref": "#/$defs/data_quality"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "location_id",
+    "monthly_records",
+    "references"
+  ],
+  "additionalProperties": false
+}

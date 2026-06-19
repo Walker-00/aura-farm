@@ -1,0 +1,396 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://myanmar-agri.kb/schemas/pests.schema.json",
+  "title": "pests",
+  "$comment": "Pest master. v10 source: pest_disease_database.insect_pests + pest_disease_management.",
+  "type": "object",
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "description": "Parallel English / Myanmar Unicode text (UTF-8, never Zawgyi).",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "quality_flag": {
+      "type": "string",
+      "enum": [
+        "V",
+        "E",
+        "M",
+        "U"
+      ],
+      "description": "V=Verified, E=Estimated, M=Modeled, U=Unverified"
+    },
+    "measured_value": {
+      "type": "object",
+      "description": "Numeric fact carrying range, unit, quality flag and provenance.",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "typical": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "type": "object",
+      "properties": {
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "conflicting_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "ref_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "url": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "local_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scientific_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^PST-\\d{3,}$"
+    },
+    "names": {
+      "$ref": "#/$defs/names"
+    },
+    "classification": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "family": {
+          "type": "string"
+        },
+        "order": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "biology": {
+      "type": "object",
+      "properties": {
+        "life_cycle_days": {
+          "$ref": "#/$defs/range"
+        },
+        "generations_per_year": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "overwintering_stage": {
+          "type": "string"
+        },
+        "reproduction": {
+          "type": "string"
+        },
+        "host_range": {
+          "type": "string"
+        },
+        "active_periods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "environment": {
+      "type": "object",
+      "properties": {
+        "preferred_temperature": {
+          "type": "object",
+          "properties": {
+            "min": {
+              "type": "number"
+            },
+            "opt": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        },
+        "preferred_humidity": {
+          "type": "string"
+        },
+        "preferred_weather": {
+          "type": "string"
+        },
+        "degree_day_model": {
+          "type": "object",
+          "properties": {
+            "base_temp_c": {
+              "type": "number"
+            },
+            "dd_per_generation": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        },
+        "active_months": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "migratory": {
+      "type": "boolean"
+    },
+    "spread_mechanism": {
+      "type": "string"
+    },
+    "affected_crops": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "crop_id": {
+            "type": "string"
+          },
+          "damage_level": {
+            "type": "string"
+          },
+          "affected_growth_stage": {
+            "type": "string"
+          },
+          "economic_threshold": {
+            "type": "string"
+          },
+          "economic_injury_level": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "crop_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "symptoms": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/bilingual"
+      }
+    },
+    "scouting": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "frequency": {
+          "type": "string"
+        },
+        "indicators": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/bilingual"
+          }
+        },
+        "trap_type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "natural_enemies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "resistance_status": {
+      "type": "string"
+    },
+    "damage": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "economic_impact": {
+          "type": "string"
+        },
+        "yield_loss_percentage": {
+          "$ref": "#/$defs/measured_value"
+        }
+      },
+      "additionalProperties": false
+    },
+    "control": {
+      "type": "object",
+      "properties": {
+        "prevention": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/bilingual"
+          }
+        },
+        "organic_methods": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/bilingual"
+          }
+        },
+        "chemical_methods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "pesticide_id": {
+                "type": "string"
+              },
+              "active_ingredient": {
+                "type": "string"
+              },
+              "local_brand": {
+                "type": "string"
+              },
+              "application_method": {
+                "type": "string"
+              },
+              "dosage": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "$ref": "#/$defs/data_quality"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "names",
+    "classification",
+    "affected_crops",
+    "symptoms",
+    "control",
+    "references"
+  ],
+  "additionalProperties": false
+}

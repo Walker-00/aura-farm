@@ -1,0 +1,1245 @@
+[
+  {
+    "id": "SOIL-VRT-01",
+    "names": {
+      "english": "Vertisol (Dark compact / black cotton soil)",
+      "myanmar_unicode": "မြေနက်",
+      "fao_classification": "Vertisol (Calcic / Chromic Vertisol)",
+      "usda_classification": "Vertisol"
+    },
+    "texture": {
+      "class": "clay",
+      "sand_percent": 15,
+      "silt_percent": 25,
+      "clay_percent": 60
+    },
+    "structure": "blocky, self-mulching; deep shrink-swell cracking when dry, sticky when wet",
+    "chemistry": {
+      "ph_range": {
+        "min": 7.0,
+        "max": 9.0
+      },
+      "organic_matter_percent": {
+        "min": 0.8,
+        "typical": 1.1,
+        "max": 1.5,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 30,
+        "max": 55,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 2.0,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "high (calcareous, smectitic clay)"
+    },
+    "micronutrient_status": {
+      "zinc": "often deficient (neutral-alkaline calcareous soils)",
+      "boron": "often deficient",
+      "iron": "can be limited at high pH"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 150,
+        "max": 200,
+        "unit": "mm/m",
+        "quality_flag": "E"
+      },
+      "infiltration_rate": "very low when wet (swelling clay)",
+      "drainage_class": "imperfect to poor",
+      "bulk_density": {
+        "typical": 1.3,
+        "unit": "g/cm3",
+        "quality_flag": "E"
+      }
+    },
+    "constraints": [
+      "deep cracking on drying",
+      "hardsetting / hardpan",
+      "waterlogging and poor workability when wet",
+      "narrow workable moisture window"
+    ],
+    "amendments": {
+      "lime_requirement": "none (already alkaline/calcareous)",
+      "gypsum_requirement": "for sodic phases to improve structure and infiltration"
+    },
+    "suitable_crop_ids": [
+      "CRP-001",
+      "CRP-005",
+      "CRP-010",
+      "CRP-020",
+      "CRP-021"
+    ],
+    "unsuitable_crop_ids": [
+      "CRP-018"
+    ],
+    "regions_found": [
+      "Central Dry Zone - Sagaing",
+      "Central Dry Zone - Mandalay",
+      "Central Dry Zone - Magway"
+    ],
+    "parent_material": "calcareous alluvium / basic igneous (basaltic) residuum",
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Texture/CEC/AWC estimated from HWSD-class typicals; pH range from IFDC strategy (7-9, calcareous)."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-IFDC-SOIL-2018",
+        "title": "A Soil Fertility and Fertilizer Management Strategy for Myanmar (IFDC, 2018)",
+        "source_tier": 2,
+        "url": "https://ifdc.org/wp-content/uploads/2018/11/A-Soil-Fertility-and-Fertilizer-Management-Strategy-for-Myanmar-11-16-2018.pdf",
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-INTAGRI-MM-SOIL",
+        "title": "On the Classification Characteristics of Soils in Myanmar (Int. J. Agricultural Technology)",
+        "source_tier": 3,
+        "url": "http://www.intagrijournal.org/journal/article.php?code=88425",
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-FLV-01",
+    "names": {
+      "english": "Fluvisol (Alluvial soil)",
+      "myanmar_unicode": "နုန်းမြေ",
+      "fao_classification": "Fluvisol (Eutric / Calcaric Fluvisol)",
+      "usda_classification": "Fluvent (Entisol)"
+    },
+    "texture": {
+      "class": "loam to silty clay loam",
+      "sand_percent": 30,
+      "silt_percent": 45,
+      "clay_percent": 25
+    },
+    "structure": "weak, stratified depositional layering; young undeveloped profile",
+    "chemistry": {
+      "ph_range": {
+        "min": 6.5,
+        "max": 7.5
+      },
+      "organic_matter_percent": {
+        "min": 1.0,
+        "typical": 1.8,
+        "max": 2.8,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 12,
+        "max": 25,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 1.0,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "moderate"
+    },
+    "micronutrient_status": {
+      "zinc": "generally adequate; localised deficiency under intensive paddy",
+      "phosphorus": "many alluvial paddy lands are P-deficient"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 130,
+        "max": 180,
+        "unit": "mm/m",
+        "quality_flag": "E"
+      },
+      "infiltration_rate": "moderate",
+      "drainage_class": "moderately well to imperfect (depends on position)"
+    },
+    "constraints": [
+      "flood / inundation risk on active floodplains",
+      "stratified texture causing variable rooting",
+      "low organic matter and low phosphate in cropped phases"
+    ],
+    "amendments": {
+      "lime_requirement": "usually none",
+      "gypsum_requirement": "none unless sodic"
+    },
+    "suitable_crop_ids": [
+      "CRP-001",
+      "CRP-005",
+      "CRP-010",
+      "CRP-011",
+      "CRP-040",
+      "CRP-041"
+    ],
+    "unsuitable_crop_ids": [],
+    "regions_found": [
+      "Ayeyarwady Delta",
+      "Bago",
+      "Sagaing river plains",
+      "river plains nationwide"
+    ],
+    "parent_material": "recent river / deltaic alluvium",
+    "data_quality": {
+      "completeness_score": 0.8,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Young soils with neutral pH and inherent fertility per IFDC; numeric texture/CEC are class-typical estimates."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-IFDC-SOIL-2018",
+        "title": "A Soil Fertility and Fertilizer Management Strategy for Myanmar (IFDC, 2018)",
+        "source_tier": 2,
+        "url": "https://ifdc.org/wp-content/uploads/2018/11/A-Soil-Fertility-and-Fertilizer-Management-Strategy-for-Myanmar-11-16-2018.pdf",
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-FAO-AG120-MM",
+        "title": "FAO - Improving plant nutrient management (Myanmar soils overview)",
+        "source_tier": 3,
+        "url": "https://www.fao.org/4/ag120e/ag120e15.htm",
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-GLY-01",
+    "names": {
+      "english": "Gleysol (Meadow / paddy soil)",
+      "myanmar_unicode": "လယ်မြေ",
+      "fao_classification": "Gleysol (Eutric / Calcaric / Humic Gleysol)",
+      "usda_classification": "Aquept / Aquent"
+    },
+    "texture": {
+      "class": "silty clay loam to clay",
+      "sand_percent": 18,
+      "silt_percent": 42,
+      "clay_percent": 40
+    },
+    "structure": "massive when wet; grey gleyed subsoil with mottling from reducing conditions",
+    "chemistry": {
+      "ph_range": {
+        "min": 5.5,
+        "max": 7.0
+      },
+      "organic_matter_percent": {
+        "min": 1.2,
+        "typical": 2.0,
+        "max": 3.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 15,
+        "max": 30,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 1.5,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "moderate"
+    },
+    "micronutrient_status": {
+      "zinc": "deficiency common in very poorly drained / continuously flooded paddy soils",
+      "phosphorus": "frequently low to very low in delta paddy"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 150,
+        "max": 200,
+        "unit": "mm/m",
+        "quality_flag": "E"
+      },
+      "infiltration_rate": "low (puddled paddy)",
+      "drainage_class": "poor (seasonally / permanently waterlogged)"
+    },
+    "constraints": [
+      "waterlogging / reduced (anaerobic) subsoil",
+      "low available phosphorus",
+      "zinc deficiency under continuous flooding"
+    ],
+    "amendments": {
+      "lime_requirement": "light, for the more acidic meadow phases (pH < 5.5)",
+      "gypsum_requirement": "none typically"
+    },
+    "suitable_crop_ids": [
+      "CRP-001",
+      "CRP-011",
+      "CRP-020",
+      "CRP-021",
+      "CRP-010"
+    ],
+    "unsuitable_crop_ids": [
+      "CRP-011"
+    ],
+    "regions_found": [
+      "Ayeyarwady Delta",
+      "low coastal plains",
+      "river valleys nationwide"
+    ],
+    "parent_material": "alluvial / colluvial deposits under hydromorphic conditions",
+    "data_quality": {
+      "completeness_score": 0.78,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Meadow soils comprise several Gleysol subtypes; groundnut listed both suitable (carbonate phases) and unsuitable (waterlogged phases)."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-IFDC-SOIL-2018",
+        "title": "A Soil Fertility and Fertilizer Management Strategy for Myanmar (IFDC, 2018)",
+        "source_tier": 2,
+        "url": "https://ifdc.org/wp-content/uploads/2018/11/A-Soil-Fertility-and-Fertilizer-Management-Strategy-for-Myanmar-11-16-2018.pdf",
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-IRRI-ZN",
+        "title": "IRRI Rice Knowledge Bank - Zinc deficiency",
+        "source_tier": 3,
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/nutrient-management/deficiencies-and-toxicities-fact-sheet/item/zinc-deficiency",
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-LVX-01",
+    "names": {
+      "english": "Chromic Luvisol (Red brown savanna soil)",
+      "myanmar_unicode": "နီညိုဆာဗားနားမြေ",
+      "fao_classification": "Luvisol (Chromic / Haplic Luvisol)",
+      "usda_classification": "Alfisol (Haplustalf)"
+    },
+    "texture": {
+      "class": "sandy loam to clay loam",
+      "sand_percent": 45,
+      "silt_percent": 30,
+      "clay_percent": 25
+    },
+    "structure": "subangular blocky; clay-enriched (argic) B horizon",
+    "chemistry": {
+      "ph_range": {
+        "min": 7.0,
+        "max": 8.0
+      },
+      "organic_matter_percent": {
+        "min": 0.4,
+        "typical": 0.8,
+        "max": 1.2,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 10,
+        "max": 22,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 1.0,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "moderate"
+    },
+    "micronutrient_status": {
+      "zinc": "often deficient",
+      "boron": "often deficient",
+      "iron": "adequate"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 90,
+        "max": 140,
+        "unit": "mm/m",
+        "quality_flag": "E"
+      },
+      "infiltration_rate": "moderate to low (surface crusting)",
+      "drainage_class": "well drained"
+    },
+    "constraints": [
+      "soil degradation from continuous cropping without amelioration",
+      "low organic matter",
+      "surface crusting and erosion on slopes",
+      "moisture stress in dry season"
+    ],
+    "amendments": {
+      "lime_requirement": "none (alkaline)",
+      "gypsum_requirement": "for sodic spots"
+    },
+    "suitable_crop_ids": [
+      "CRP-010",
+      "CRP-011",
+      "CRP-005",
+      "CRP-020",
+      "CRP-021",
+      "CRP-041"
+    ],
+    "unsuitable_crop_ids": [
+      "CRP-018",
+      "CRP-070"
+    ],
+    "regions_found": [
+      "Central Dry Zone hill slopes and low uplands",
+      "Mandalay",
+      "Sagaing",
+      "Magway"
+    ],
+    "parent_material": "weathered mixed sedimentary residuum on undulating relief",
+    "data_quality": {
+      "completeness_score": 0.82,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Most important land resource of Central Dry Zone (IFDC); pH 7-8 verified, other numerics class-typical."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-IFDC-SOIL-2018",
+        "title": "A Soil Fertility and Fertilizer Management Strategy for Myanmar (IFDC, 2018)",
+        "source_tier": 2,
+        "url": "https://ifdc.org/wp-content/uploads/2018/11/A-Soil-Fertility-and-Fertilizer-Management-Strategy-for-Myanmar-11-16-2018.pdf",
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-INTAGRI-MM-SOIL",
+        "title": "On the Classification Characteristics of Soils in Myanmar (Int. J. Agricultural Technology)",
+        "source_tier": 3,
+        "url": "http://www.intagrijournal.org/journal/article.php?code=88425",
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-ACR-01",
+    "names": {
+      "english": "Acrisol (Red Earth, highland)",
+      "myanmar_unicode": "မြေနီ",
+      "fao_classification": "Acrisol (Haplic / Ferric Acrisol)",
+      "usda_classification": "Ultisol"
+    },
+    "texture": {
+      "class": "sandy clay loam to silty clay loam",
+      "sand_percent": 35,
+      "silt_percent": 30,
+      "clay_percent": 35
+    },
+    "structure": "deep, well-structured profile; clay-illuvial argic horizon",
+    "chemistry": {
+      "ph_range": {
+        "min": 4.5,
+        "max": 6.0
+      },
+      "organic_matter_percent": {
+        "min": 1.0,
+        "typical": 2.2,
+        "max": 3.5,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 6,
+        "max": 16,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 0.5,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "low (acidic, low base saturation)"
+    },
+    "micronutrient_status": {
+      "aluminium": "potential Al toxicity at low pH",
+      "phosphorus": "low and P-fixing",
+      "sulfur": "low reserves"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 100,
+        "max": 160,
+        "unit": "mm/m",
+        "quality_flag": "E"
+      },
+      "infiltration_rate": "moderate",
+      "drainage_class": "well drained"
+    },
+    "constraints": [
+      "soil acidity and low base saturation",
+      "low P, N and S reserves",
+      "leaching of nutrients",
+      "erosion on sloping terrain"
+    ],
+    "amendments": {
+      "lime_requirement": "moderate to high - apply agricultural lime/dolomite to raise pH",
+      "gypsum_requirement": "subsoil acidity amelioration optional"
+    },
+    "suitable_crop_ids": [
+      "CRP-019",
+      "CRP-070",
+      "CRP-005",
+      "CRP-005"
+    ],
+    "unsuitable_crop_ids": [],
+    "regions_found": [
+      "Shan Plateau",
+      "Southern Shan State",
+      "northern mountainous region"
+    ],
+    "parent_material": "highly weathered acid crystalline / sedimentary rock",
+    "data_quality": {
+      "completeness_score": 0.8,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Red Earths pH 6-7 (IFDC) but S. Shan Acrisol/Yellow Earth measured ~4.9 (Massey thesis); range widened to 4.5-6.0."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-IFDC-SOIL-2018",
+        "title": "A Soil Fertility and Fertilizer Management Strategy for Myanmar (IFDC, 2018)",
+        "source_tier": 2,
+        "url": "https://ifdc.org/wp-content/uploads/2018/11/A-Soil-Fertility-and-Fertilizer-Management-Strategy-for-Myanmar-11-16-2018.pdf",
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-SHAN-FERTILITY",
+        "title": "Developing sustainable soil fertility in southern Shan State of Myanmar (PhD thesis)",
+        "source_tier": 3,
+        "url": "https://www.academia.edu/83197478/Developing_sustainable_soil_fertility_in_southern_Shan_State_of_Myanmar",
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-NIT-01",
+    "names": {
+      "english": "Nitisol (deep red clayey highland soil)",
+      "myanmar_unicode": "မြေနီနက်",
+      "fao_classification": "Nitisol (Rhodic / Haplic Nitisol)",
+      "usda_classification": "Ultisol / Oxisol (Kandic)"
+    },
+    "texture": {
+      "class": "clay",
+      "sand_percent": 20,
+      "silt_percent": 25,
+      "clay_percent": 55
+    },
+    "structure": "strong polyhedral / nutty (nitic) blocky structure; shiny ped faces; deep, well drained",
+    "chemistry": {
+      "ph_range": {
+        "min": 4.8,
+        "max": 6.2
+      },
+      "organic_matter_percent": {
+        "min": 1.5,
+        "typical": 2.8,
+        "max": 4.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 8,
+        "max": 20,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 0.5,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "low to moderate"
+    },
+    "micronutrient_status": {
+      "phosphorus": "strongly P-fixing (high Fe/Al oxides)",
+      "aluminium": "moderate at low pH"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 130,
+        "max": 180,
+        "unit": "mm/m",
+        "quality_flag": "E"
+      },
+      "infiltration_rate": "good despite high clay (stable aggregates)",
+      "drainage_class": "well drained"
+    },
+    "constraints": [
+      "phosphorus fixation",
+      "soil acidity, low base saturation",
+      "erosion on steep highland slopes"
+    ],
+    "amendments": {
+      "lime_requirement": "moderate liming to correct acidity and reduce P-fixation",
+      "gypsum_requirement": "optional for subsoil"
+    },
+    "suitable_crop_ids": [
+      "CRP-019",
+      "CRP-018",
+      "CRP-070",
+      "CRP-005"
+    ],
+    "unsuitable_crop_ids": [],
+    "regions_found": [
+      "Shan Plateau highlands",
+      "Kachin / northern highlands"
+    ],
+    "parent_material": "weathering of basic to intermediate igneous / fine-textured rock",
+    "data_quality": {
+      "completeness_score": 0.72,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Nitisol grouped with Luvisols in Myanmar WRB mapping; properties from WRB reference group typicals."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-SHAN-FERTILITY",
+        "title": "Developing sustainable soil fertility in southern Shan State of Myanmar (PhD thesis)",
+        "source_tier": 3,
+        "url": "https://www.academia.edu/83197478/Developing_sustainable_soil_fertility_in_southern_Shan_State_of_Myanmar",
+        "quality_flag": "E"
+      },
+      {
+        "ref_id": "REF-WRB-NITISOL",
+        "title": "Nitisol (World Reference Base reference soil group)",
+        "source_tier": 4,
+        "url": "https://en.wikipedia.org/wiki/Nitisol",
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-ARN-01",
+    "names": {
+      "english": "Arenosol (Sandy upland soil)",
+      "myanmar_unicode": "သဲမြေ",
+      "fao_classification": "Arenosol (Haplic Arenosol)",
+      "usda_classification": "Psamment (Entisol)"
+    },
+    "texture": {
+      "class": "sand to sandy loam",
+      "sand_percent": 82,
+      "silt_percent": 10,
+      "clay_percent": 8
+    },
+    "structure": "single-grain, structureless, loose",
+    "chemistry": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 7.5
+      },
+      "organic_matter_percent": {
+        "min": 0.2,
+        "typical": 0.5,
+        "max": 0.9,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 2,
+        "max": 8,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 0.8,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "very low"
+    },
+    "micronutrient_status": {
+      "zinc": "deficient (coarse-textured, low OM)",
+      "boron": "leaching-prone deficiency",
+      "potassium": "low retention"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 40,
+        "max": 80,
+        "unit": "mm/m",
+        "quality_flag": "E"
+      },
+      "infiltration_rate": "very high (rapid)",
+      "drainage_class": "excessively drained"
+    },
+    "constraints": [
+      "very low water-holding capacity (~10% soil water)",
+      "deep percolation and nutrient leaching",
+      "drought stress, wide water deficit fluctuation",
+      "wind / water erosion, low fertility"
+    ],
+    "amendments": {
+      "lime_requirement": "none typically",
+      "gypsum_requirement": "none"
+    },
+    "suitable_crop_ids": [
+      "CRP-010",
+      "CRP-011",
+      "CRP-022"
+    ],
+    "unsuitable_crop_ids": [
+      "CRP-001"
+    ],
+    "regions_found": [
+      "Magway (southern Central Dry Zone)",
+      "sandy uplands of the Dry Zone"
+    ],
+    "parent_material": "unconsolidated sandy alluvium / aeolian sand",
+    "data_quality": {
+      "completeness_score": 0.78,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Sand/sandy loam dominance and ~10% soil water content reported for Magway dry zone; FAO Arenosol class assigned."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-CDZ-WATERBAL",
+        "title": "Rainfall-related opportunities, risks and constraints to rainfed cropping in the Central Dry Zone of Myanmar (Agric. Systems)",
+        "source_tier": 3,
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0308521X17310533",
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-IFDC-SOIL-2018",
+        "title": "A Soil Fertility and Fertilizer Management Strategy for Myanmar (IFDC, 2018)",
+        "source_tier": 2,
+        "url": "https://ifdc.org/wp-content/uploads/2018/11/A-Soil-Fertility-and-Fertilizer-Management-Strategy-for-Myanmar-11-16-2018.pdf",
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-CMB-01",
+    "names": {
+      "english": "Cambisol (moderately developed brown soil)",
+      "myanmar_unicode": "မြေညို",
+      "fao_classification": "Cambisol (Eutric / Dystric Cambisol)",
+      "usda_classification": "Inceptisol"
+    },
+    "texture": {
+      "class": "loam to silt loam",
+      "sand_percent": 35,
+      "silt_percent": 40,
+      "clay_percent": 25
+    },
+    "structure": "moderate subangular blocky; weakly developed cambic B horizon",
+    "chemistry": {
+      "ph_range": {
+        "min": 5.5,
+        "max": 7.0
+      },
+      "organic_matter_percent": {
+        "min": 1.0,
+        "typical": 1.8,
+        "max": 3.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 10,
+        "max": 22,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 0.6,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "moderate"
+    },
+    "micronutrient_status": {
+      "general": "moderate fertility; deficiencies depend on parent material"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 120,
+        "max": 170,
+        "unit": "mm/m",
+        "quality_flag": "E"
+      },
+      "infiltration_rate": "moderate",
+      "drainage_class": "well drained"
+    },
+    "constraints": [
+      "erosion on slopes",
+      "variable fertility depending on parent rock"
+    ],
+    "amendments": {
+      "lime_requirement": "light for dystric (acidic) phases",
+      "gypsum_requirement": "none"
+    },
+    "suitable_crop_ids": [
+      "CRP-005",
+      "CRP-020",
+      "CRP-040",
+      "CRP-041",
+      "CRP-019"
+    ],
+    "unsuitable_crop_ids": [],
+    "regions_found": [
+      "hill / plateau transition zones",
+      "Shan foothills",
+      "interior uplands"
+    ],
+    "parent_material": "moderately weathered mixed colluvial / sedimentary material",
+    "data_quality": {
+      "completeness_score": 0.68,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Cambisols present in HWSD Myanmar units; values are reference-group typicals, limited Myanmar-specific data."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-HWSD-V2",
+        "title": "Harmonized World Soil Database version 2.0 (FAO/IIASA)",
+        "source_tier": 2,
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/149f1562-bf6a-439f-9d3a-eb93940f39cf/content",
+        "quality_flag": "M"
+      },
+      {
+        "ref_id": "REF-FAO-HWSD-PORTAL",
+        "title": "FAO Soils Portal - Harmonized World Soil Database v1.2",
+        "source_tier": 2,
+        "url": "https://www.fao.org/soils-portal/data-hub/soil-maps-and-databases/harmonized-world-soil-database-v12/en/",
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-AND-01",
+    "names": {
+      "english": "Andosol (volcanic soil)",
+      "myanmar_unicode": "မီးတောင်မြေ",
+      "fao_classification": "Andosol (Vitric / Umbric Andosol)",
+      "usda_classification": "Andisol"
+    },
+    "texture": {
+      "class": "silt loam (low bulk density, smeary)",
+      "sand_percent": 30,
+      "silt_percent": 50,
+      "clay_percent": 20
+    },
+    "structure": "porous, friable, low bulk density; allophane-dominated",
+    "chemistry": {
+      "ph_range": {
+        "min": 5.0,
+        "max": 6.5
+      },
+      "organic_matter_percent": {
+        "min": 3.0,
+        "typical": 5.0,
+        "max": 8.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 15,
+        "max": 30,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 0.4,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "high (variable charge, allophane)"
+    },
+    "micronutrient_status": {
+      "phosphorus": "very strong P-fixation by allophane/Al",
+      "general": "high inherent fertility otherwise"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 150,
+        "max": 250,
+        "unit": "mm/m",
+        "quality_flag": "M"
+      },
+      "infiltration_rate": "high",
+      "drainage_class": "well drained"
+    },
+    "constraints": [
+      "extreme phosphorus fixation",
+      "localised distribution (small area around Mt Popa)",
+      "moderate acidity"
+    ],
+    "amendments": {
+      "lime_requirement": "light liming with heavy P application to overcome fixation",
+      "gypsum_requirement": "none"
+    },
+    "suitable_crop_ids": [
+      "CRP-040",
+      "CRP-041",
+      "CRP-005",
+      "CRP-019"
+    ],
+    "unsuitable_crop_ids": [],
+    "regions_found": [
+      "Mount Popa volcanic area (Mandalay Region)",
+      "Pegu Range volcanic remnants"
+    ],
+    "parent_material": "volcanic ash / andesitic-basaltic ejecta",
+    "data_quality": {
+      "completeness_score": 0.6,
+      "confidence": "M",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Mt Popa soils described as rich from past volcanism; Andosol properties are WRB reference-group typicals, not site-measured."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-POPA",
+        "title": "Mount Popa (dormant volcano, central Myanmar; rich volcanic soils)",
+        "source_tier": 4,
+        "url": "https://en.wikipedia.org/wiki/Mount_Popa",
+        "quality_flag": "E"
+      },
+      {
+        "ref_id": "REF-HWSD-V2",
+        "title": "Harmonized World Soil Database version 2.0 (FAO/IIASA)",
+        "source_tier": 2,
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/149f1562-bf6a-439f-9d3a-eb93940f39cf/content",
+        "quality_flag": "M"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-SLC-01",
+    "names": {
+      "english": "Solonchak (coastal saline soil)",
+      "myanmar_unicode": "ဆားငန်မြေ",
+      "fao_classification": "Solonchak (Gleyic / Haplic Solonchak)",
+      "usda_classification": "Salid (Aridisol) / saline Aquent"
+    },
+    "texture": {
+      "class": "silty clay to clay",
+      "sand_percent": 15,
+      "silt_percent": 40,
+      "clay_percent": 45
+    },
+    "structure": "massive, salt-encrusted surface; gleyed waterlogged backswamp phases",
+    "chemistry": {
+      "ph_range": {
+        "min": 7.5,
+        "max": 8.5
+      },
+      "organic_matter_percent": {
+        "min": 0.8,
+        "typical": 1.5,
+        "max": 2.5,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 15,
+        "max": 30,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "min": 4.0,
+        "typical": 8.0,
+        "max": 16.0,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "high"
+    },
+    "micronutrient_status": {
+      "sodium": "excess (salinity/sodicity hazard)",
+      "zinc": "deficiency common in saline/sodic soils"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 100,
+        "max": 160,
+        "unit": "mm/m",
+        "quality_flag": "M"
+      },
+      "infiltration_rate": "very low",
+      "drainage_class": "poor (tidal / waterlogged backswamp)"
+    },
+    "constraints": [
+      "high soluble salts / salinity stress",
+      "tidal inundation, daily flooding",
+      "seasonal salinity intrusion",
+      "poor drainage"
+    ],
+    "amendments": {
+      "lime_requirement": "none",
+      "gypsum_requirement": "high - gypsum plus leaching/drainage to reclaim sodic-saline phases"
+    },
+    "suitable_crop_ids": [
+      "CRP-001"
+    ],
+    "unsuitable_crop_ids": [
+      "CRP-005",
+      "CRP-011",
+      "CRP-040"
+    ],
+    "regions_found": [
+      "Ayeyarwady Delta coastline",
+      "Rakhine coast",
+      "Myeik archipelago / Tanintharyi"
+    ],
+    "parent_material": "marine / estuarine saline alluvium",
+    "data_quality": {
+      "completeness_score": 0.7,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Confined to small coastal areas; Gleyic Solonchaks in delta backswamps. Only salt-tolerant rice viable; otherwise mangrove/aquaculture land."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-INTAGRI-MM-SOIL",
+        "title": "On the Classification Characteristics of Soils in Myanmar (Int. J. Agricultural Technology)",
+        "source_tier": 3,
+        "url": "http://www.intagrijournal.org/journal/article.php?code=88425",
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-MM-MANGROVE",
+        "title": "Myanmar Coast mangroves (coastal saline ecology)",
+        "source_tier": 4,
+        "url": "https://en.wikipedia.org/wiki/Myanmar_Coast_mangroves",
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-ATS-01",
+    "names": {
+      "english": "Acid sulfate soil (Thionic Gleysol)",
+      "myanmar_unicode": "ဆားငန်ချဉ်မြေ",
+      "fao_classification": "Gleysol (Thionic Gleysol) / Thionic Fluvisol",
+      "usda_classification": "Sulfaquept (Inceptisol)"
+    },
+    "texture": {
+      "class": "clay",
+      "sand_percent": 12,
+      "silt_percent": 38,
+      "clay_percent": 50
+    },
+    "structure": "massive grey clay with jarosite mottles; pyritic subsoil",
+    "chemistry": {
+      "ph_range": {
+        "min": 3.5,
+        "max": 5.0
+      },
+      "organic_matter_percent": {
+        "min": 2.0,
+        "typical": 3.5,
+        "max": 6.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 12,
+        "max": 28,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 6.0,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "low once oxidised (extreme acidity)"
+    },
+    "micronutrient_status": {
+      "aluminium": "toxic levels when oxidised",
+      "iron": "toxic (Fe2+) under flooding",
+      "phosphorus": "strongly fixed; P deficiency"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 130,
+        "max": 190,
+        "unit": "mm/m",
+        "quality_flag": "M"
+      },
+      "infiltration_rate": "very low",
+      "drainage_class": "poor"
+    },
+    "constraints": [
+      "extreme acidity on oxidation (jarosite, pH < 4)",
+      "aluminium and iron toxicity",
+      "phosphorus deficiency",
+      "salinity in coastal positions"
+    ],
+    "amendments": {
+      "lime_requirement": "very high - heavy liming and careful water management to prevent pyrite oxidation",
+      "gypsum_requirement": "for associated sodicity"
+    },
+    "suitable_crop_ids": [
+      "CRP-001"
+    ],
+    "unsuitable_crop_ids": [
+      "CRP-011",
+      "CRP-005",
+      "CRP-040"
+    ],
+    "regions_found": [
+      "Ayeyarwady Delta coastal lowlands",
+      "Rakhine coastal lowlands"
+    ],
+    "parent_material": "pyrite-bearing brackish / mangrove estuarine sediments",
+    "data_quality": {
+      "completeness_score": 0.62,
+      "confidence": "M",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "P deficiency in acid sulfate/saline/peat soils noted in IFDC; numerics are acid-sulfate reference typicals."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-IFDC-SOIL-2018",
+        "title": "A Soil Fertility and Fertilizer Management Strategy for Myanmar (IFDC, 2018)",
+        "source_tier": 2,
+        "url": "https://ifdc.org/wp-content/uploads/2018/11/A-Soil-Fertility-and-Fertilizer-Management-Strategy-for-Myanmar-11-16-2018.pdf",
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-INTAGRI-MM-SOIL",
+        "title": "On the Classification Characteristics of Soils in Myanmar (Int. J. Agricultural Technology)",
+        "source_tier": 3,
+        "url": "http://www.intagrijournal.org/journal/article.php?code=88425",
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "SOIL-FRL-01",
+    "names": {
+      "english": "Ferralsol (deeply weathered red soil)",
+      "myanmar_unicode": "မြေနီရင့်",
+      "fao_classification": "Ferralsol (Haplic / Xanthic Ferralsol)",
+      "usda_classification": "Oxisol"
+    },
+    "texture": {
+      "class": "clay",
+      "sand_percent": 25,
+      "silt_percent": 20,
+      "clay_percent": 55
+    },
+    "structure": "very deep, strongly weathered; stable microaggregates (oxic horizon)",
+    "chemistry": {
+      "ph_range": {
+        "min": 4.5,
+        "max": 5.8
+      },
+      "organic_matter_percent": {
+        "min": 1.0,
+        "typical": 2.0,
+        "max": 3.5,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "cec_meq_100g": {
+        "min": 3,
+        "max": 10,
+        "unit": "meq/100g",
+        "quality_flag": "E"
+      },
+      "salinity_dS_m": {
+        "max": 0.4,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "ph_buffer_capacity": "very low (low-activity clay, low base saturation)"
+    },
+    "micronutrient_status": {
+      "phosphorus": "very low, strongly fixed by Fe/Al oxides",
+      "aluminium": "potential toxicity",
+      "potassium": "low, leaching-prone"
+    },
+    "water_retention": {
+      "available_water_capacity_mm_per_m": {
+        "min": 90,
+        "max": 150,
+        "unit": "mm/m",
+        "quality_flag": "M"
+      },
+      "infiltration_rate": "good (stable aggregates)",
+      "drainage_class": "well drained"
+    },
+    "constraints": [
+      "very low natural fertility and CEC",
+      "phosphorus fixation",
+      "acidity and aluminium toxicity",
+      "nutrient leaching"
+    ],
+    "amendments": {
+      "lime_requirement": "moderate-high liming",
+      "gypsum_requirement": "subsoil amelioration optional"
+    },
+    "suitable_crop_ids": [
+      "CRP-070",
+      "CRP-019",
+      "CRP-018"
+    ],
+    "unsuitable_crop_ids": [],
+    "regions_found": [
+      "Shan Plateau / eastern highlands",
+      "Tanintharyi (rubber belt)"
+    ],
+    "parent_material": "deep in-situ weathering of basic/acid rock under humid climate",
+    "data_quality": {
+      "completeness_score": 0.6,
+      "confidence": "M",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Myanmar WRB grouping lists Acrisols and Ferralsols together for highlands; properties are reference-group typicals."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-HWSD-V2",
+        "title": "Harmonized World Soil Database version 2.0 (FAO/IIASA)",
+        "source_tier": 2,
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/149f1562-bf6a-439f-9d3a-eb93940f39cf/content",
+        "quality_flag": "M"
+      },
+      {
+        "ref_id": "REF-SHAN-FERTILITY",
+        "title": "Developing sustainable soil fertility in southern Shan State of Myanmar (PhD thesis)",
+        "source_tier": 3,
+        "url": "https://www.academia.edu/83197478/Developing_sustainable_soil_fertility_in_southern_Shan_State_of_Myanmar",
+        "quality_flag": "E"
+      }
+    ]
+  }
+]

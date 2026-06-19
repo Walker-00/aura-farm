@@ -1,0 +1,189 @@
+{
+  "source": "open_code",
+  "absorbed": "2026-06-19",
+  "decision_engine_api": {
+    "dataset_metadata": {
+      "dataset_type": "decision_engine",
+      "title": "Crop Recommendation Decision Engine API",
+      "version": "1.0.0",
+      "created": "2026-06-19",
+      "purpose": "API structure for crop recommendation system"
+    },
+    "api_endpoints": [
+      {
+        "endpoint": "/api/v1/recommend",
+        "method": "POST",
+        "description": "Get crop recommendations based on user inputs",
+        "input": {
+          "location": {
+            "type": "object",
+            "fields": [
+              "latitude",
+              "longitude",
+              "township",
+              "district",
+              "region"
+            ]
+          },
+          "soil_type": {
+            "type": "string",
+            "enum": [
+              "Alluvial",
+              "Vertisol",
+              "Sandy loam",
+              "Loam",
+              "Clay"
+            ]
+          },
+          "water_availability": {
+            "type": "integer",
+            "min": 1,
+            "max": 5
+          },
+          "farm_size_acres": {
+            "type": "number"
+          },
+          "budget_mmk": {
+            "type": "number"
+          },
+          "current_date": {
+            "type": "string",
+            "format": "YYYY-MM-DD"
+          },
+          "crop_history": {
+            "type": "array",
+            "items": "string"
+          },
+          "preferences": {
+            "type": "object",
+            "fields": [
+              "organic",
+              "high_value",
+              "low_risk"
+            ]
+          }
+        },
+        "output": {
+          "recommendations": [
+            {
+              "rank": 1,
+              "crop_name": "string",
+              "suitability_score": 85,
+              "reasons": [
+                "reason1",
+                "reason2"
+              ],
+              "estimated_profit_mmk": 3250000,
+              "risk_level": "low",
+              "planting_window": {
+                "start": "2026-06-15",
+                "end": "2026-07-15"
+              },
+              "water_requirement": "medium",
+              "guide": "link_to_guide"
+            }
+          ],
+          "weather_alerts": [
+            "alert1"
+          ],
+          "pest_warnings": [
+            "warning1"
+          ]
+        }
+      },
+      {
+        "endpoint": "/api/v1/calendar",
+        "method": "POST",
+        "description": "Generate dynamic farming calendar",
+        "input": {
+          "crop": "string",
+          "location": "object",
+          "planting_date": "string"
+        },
+        "output": {
+          "calendar": [
+            {
+              "date": "2026-06-15",
+              "day": 1,
+              "phase": "Land Preparation",
+              "tasks": [
+                "task1",
+                "task2"
+              ],
+              "water_needed": "yes",
+              "fertilizer": "DAP 50kg/ha",
+              "weather_adjustment": "string"
+            }
+          ]
+        }
+      },
+      {
+        "endpoint": "/api/v1/detect",
+        "method": "POST",
+        "description": "Detect crop/pest/disease from image",
+        "input": {
+          "image": "base64 or file",
+          "crop_type": "string (optional)"
+        },
+        "output": {
+          "diagnosis": "string",
+          "confidence": 0.85,
+          "severity": "moderate",
+          "treatment": [
+            "action1",
+            "action2"
+          ],
+          "prevention": [
+            "tip1",
+            "tip2"
+          ]
+        }
+      },
+      {
+        "endpoint": "/api/v1/weather",
+        "method": "GET",
+        "description": "Get current and forecast weather",
+        "input": {
+          "latitude": "number",
+          "longitude": "number",
+          "days": "integer (1-7)"
+        },
+        "output": {
+          "current": {
+            "temp": 28,
+            "humidity": 75,
+            "rain": 0
+          },
+          "forecast": [
+            {
+              "date": "2026-06-20",
+              "temp_max": 32,
+              "temp_min": 24,
+              "rain_prob": 60
+            }
+          ],
+          "alerts": [
+            "Heavy rain expected in 2 days"
+          ]
+        }
+      }
+    ],
+    "scoring_algorithm": {
+      "formula": "Score = (Climate × 0.30) + (Soil × 0.25) + (Water × 0.25) + (Market × 0.10) + (Tradition × 0.10)",
+      "factors": {
+        "climate": "How well crop matches local climate (temp, rainfall)",
+        "soil": "Compatibility of crop with soil type and nutrients",
+        "water": "Water requirement vs available water",
+        "market": "Market demand and profitability",
+        "tradition": "Local farming tradition and knowledge"
+      },
+      "thresholds": {
+        "highly_suitable": 80,
+        "suitable": 60,
+        "moderately_suitable": 40,
+        "marginally_suitable": 20,
+        "not_suitable": 0
+      }
+    }
+  }
+}

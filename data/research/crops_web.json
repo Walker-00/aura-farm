@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "CRP-001",
+    "names": {
+      "english": "Rice (Paddy)",
+      "myanmar_unicode": "စပါး",
+      "scientific_name": "Oryza sativa"
+    },
+    "classification": {
+      "crop_family": "Poaceae",
+      "crop_category": "Cereal",
+      "crop_type": "Cereal grain"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 55, "max": 95 },
+      "days_to_physiological_maturity": { "min": 105, "max": 150 },
+      "gdd_requirements": { "base_temp_c": 12, "min": 1700, "max": 2500 },
+      "optimal_temp_range": { "min": 20, "max": 35 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 1.05 },
+      { "stage": "mid", "kc": 1.2 },
+      { "stage": "late", "kc": 0.75 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 18, "optimal": 28, "maximum": 38 },
+      "rainfall": { "minimum_mm": 1000, "optimal_mm": 1500, "maximum_mm": 2500 },
+      "humidity": "high",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 5.5, "max": 7.0 },
+      "drainage_requirement": "poor (puddled / flooded)",
+      "fertility_requirement": "medium-high"
+    },
+    "water_requirements": {
+      "water_need_level": "high",
+      "flood_tolerance": "high",
+      "drought_tolerance": "low"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 3.0, "unit": "dS/m", "quality_flag": "V" },
+      "heat_threshold_c": { "max": 35, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 90, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 14.6, "P": 2.7, "K": 15.9 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Sin Thwe Latt",
+        "breeder": "DAR Myanmar (Yezin)",
+        "traits": ["salt tolerant", "flood resilient", "high yielding", "early maturity (gamma mutant)"],
+        "maturity_days": 130,
+        "yield_potential": { "typical": 4.0, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Pyi Myanmar Sein",
+        "breeder": "DAR Myanmar / IRRI (CURE)",
+        "traits": ["salinity tolerant", "high yielding"],
+        "maturity_days": 135,
+        "yield_potential": { "typical": 4.5, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Shwe Asean",
+        "breeder": "DAR Myanmar / IRRI (CURE)",
+        "traits": ["salinity tolerant", "stress-prone environment adapted"],
+        "maturity_days": 135,
+        "yield_potential": { "typical": 4.0, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Yadanar Toe",
+        "breeder": "DAR Myanmar (Yezin)",
+        "traits": ["short duration", "high yielding"],
+        "maturity_days": 115,
+        "yield_potential": { "typical": 4.0, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.85, "confidence": "V", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-IRRI-MM-SALT", "title": "Myanmar partners produce salinity-tolerant rice varieties (Rice Today, IRRI)", "url": "https://ricetoday.irri.org/myanmar-partners-produce-high-yielding-salinity-tolerant-rice-varieties/", "source_tier": 3 },
+      { "ref_id": "REF-FAO56REV-TBASE", "title": "Base and upper temperature thresholds for GDD (FAO56rev review)", "url": "https://www.sciencedirect.com/science/article/pii/S037837742500469X", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-005",
+    "names": {
+      "english": "Maize (Corn)",
+      "myanmar_unicode": "ပြောင်း",
+      "scientific_name": "Zea mays"
+    },
+    "classification": {
+      "crop_family": "Poaceae",
+      "crop_category": "Cereal",
+      "crop_type": "Cereal grain"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 50, "max": 75 },
+      "days_to_physiological_maturity": { "min": 95, "max": 130 },
+      "gdd_requirements": { "base_temp_c": 10, "min": 1300, "max": 1800 },
+      "optimal_temp_range": { "min": 18, "max": 33 },
+      "data_quality_flag": "V"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.3 },
+      { "stage": "mid", "kc": 1.2 },
+      { "stage": "late", "kc": 0.6 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 10, "optimal": 25, "maximum": 38 },
+      "rainfall": { "minimum_mm": 500, "optimal_mm": 800, "maximum_mm": 1200 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 5.5, "max": 7.5 },
+      "drainage_requirement": "well-drained",
+      "fertility_requirement": "high"
+    },
+    "water_requirements": {
+      "water_need_level": "medium",
+      "flood_tolerance": "low",
+      "drought_tolerance": "medium"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 1.7, "unit": "dS/m", "quality_flag": "V" },
+      "heat_threshold_c": { "max": 38, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 3, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 16.4, "P": 2.3, "K": 15.9 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Yezin Hybrid Maize (YHM) series",
+        "breeder": "DAR/Yezin Agricultural University",
+        "traits": ["hybrid", "high yielding", "lowland and upland adapted"],
+        "maturity_days": 110,
+        "yield_potential": { "typical": 6.0, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Sin Shwe Li",
+        "breeder": "DAR Myanmar",
+        "traits": ["composite", "drought adapted", "Central Dry Zone"],
+        "maturity_days": 105,
+        "yield_potential": { "typical": 4.5, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.78, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-FAO56REV-TBASE", "title": "Base and upper temperature thresholds for GDD (FAO56rev review)", "url": "https://www.sciencedirect.com/science/article/pii/S037837742500469X", "source_tier": 4 },
+      { "ref_id": "REF-MAIZE-NPK", "title": "Estimating maize nutrient uptake requirements", "url": "https://www.researchgate.net/publication/223837442_Estimating_maize_nutrient_uptake_requirements", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-010",
+    "names": {
+      "english": "Sesame",
+      "myanmar_unicode": "နှမ်း",
+      "scientific_name": "Sesamum indicum"
+    },
+    "classification": {
+      "crop_family": "Pedaliaceae",
+      "crop_category": "Oilseed",
+      "crop_type": "Oilseed"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 35, "max": 50 },
+      "days_to_physiological_maturity": { "min": 80, "max": 110 },
+      "gdd_requirements": { "base_temp_c": 10, "min": 1300, "max": 1700 },
+      "optimal_temp_range": { "min": 25, "max": 35 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.35 },
+      { "stage": "mid", "kc": 1.1 },
+      { "stage": "late", "kc": 0.25 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 18, "optimal": 30, "maximum": 40 },
+      "rainfall": { "minimum_mm": 300, "optimal_mm": 600, "maximum_mm": 1000 },
+      "humidity": "low-moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 5.5, "max": 8.0 },
+      "drainage_requirement": "well-drained",
+      "fertility_requirement": "low-medium"
+    },
+    "water_requirements": {
+      "water_need_level": "low",
+      "flood_tolerance": "very low",
+      "drought_tolerance": "high"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 1.5, "unit": "dS/m", "quality_flag": "E" },
+      "heat_threshold_c": { "max": 40, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 1, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 35, "P": 7, "K": 30 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Sin Yadanar 3",
+        "breeder": "DAR Myanmar",
+        "traits": ["high yielding", "heat tolerant", "rain tolerant"],
+        "maturity_days": 90,
+        "yield_potential": { "typical": 0.9, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Hnan Hmwe",
+        "breeder": "DAR Myanmar",
+        "traits": ["white seed", "good oil content"],
+        "maturity_days": 85,
+        "yield_potential": { "typical": 0.7, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.72, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-MM-SEED-SESAME", "title": "Myanmar Seed Information Portal - Sesame protocol", "url": "http://www.myanmarseedportal.gov.mm/en/protocol/sesame", "source_tier": 1 },
+      { "ref_id": "REF-FAO56REV-TBASE", "title": "Base and upper temperature thresholds for GDD (FAO56rev review)", "url": "https://www.sciencedirect.com/science/article/pii/S037837742500469X", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-011",
+    "names": {
+      "english": "Groundnut (Peanut)",
+      "myanmar_unicode": "မြေပဲ",
+      "scientific_name": "Arachis hypogaea"
+    },
+    "classification": {
+      "crop_family": "Fabaceae",
+      "crop_category": "Oilseed legume",
+      "crop_type": "Oilseed / pulse"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 25, "max": 40 },
+      "days_to_physiological_maturity": { "min": 95, "max": 130 },
+      "gdd_requirements": { "base_temp_c": 10, "min": 1400, "max": 2000 },
+      "optimal_temp_range": { "min": 25, "max": 32 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.4 },
+      { "stage": "mid", "kc": 1.15 },
+      { "stage": "late", "kc": 0.6 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 18, "optimal": 28, "maximum": 38 },
+      "rainfall": { "minimum_mm": 500, "optimal_mm": 700, "maximum_mm": 1200 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 5.5, "max": 7.0 },
+      "drainage_requirement": "well-drained (sandy loam preferred)",
+      "fertility_requirement": "low-medium"
+    },
+    "water_requirements": {
+      "water_need_level": "medium",
+      "flood_tolerance": "low",
+      "drought_tolerance": "medium-high"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 3.2, "unit": "dS/m", "quality_flag": "E" },
+      "heat_threshold_c": { "max": 38, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 2, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 60, "P": 8, "K": 35 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Sinpadetha series",
+        "breeder": "DAR Myanmar",
+        "traits": ["high yielding", "Spanish bunch type", "good oil content"],
+        "maturity_days": 110,
+        "yield_potential": { "typical": 2.0, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Magway-1 / Magway-2",
+        "breeder": "DAR Myanmar",
+        "traits": ["Central Dry Zone adapted", "drought tolerant"],
+        "maturity_days": 105,
+        "yield_potential": { "typical": 1.8, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.75, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-FAO-GNUT-ICM", "title": "Handbook on integrated crop management of groundnut (FAO)", "url": "https://openknowledge.fao.org/server/api/core/bitstreams/a825f44a-0409-466a-94b4-135e4bc9fd27/content", "source_tier": 3 }
+    ]
+  },
+  {
+    "id": "CRP-012",
+    "names": {
+      "english": "Sunflower",
+      "myanmar_unicode": "နေကြာ",
+      "scientific_name": "Helianthus annuus"
+    },
+    "classification": {
+      "crop_family": "Asteraceae",
+      "crop_category": "Oilseed",
+      "crop_type": "Oilseed"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 50, "max": 70 },
+      "days_to_physiological_maturity": { "min": 90, "max": 120 },
+      "gdd_requirements": { "base_temp_c": 8, "min": 1400, "max": 1700 },
+      "optimal_temp_range": { "min": 20, "max": 28 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.35 },
+      { "stage": "mid", "kc": 1.1 },
+      { "stage": "late", "kc": 0.35 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 15, "optimal": 24, "maximum": 35 },
+      "rainfall": { "minimum_mm": 400, "optimal_mm": 600, "maximum_mm": 1000 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 6.0, "max": 7.5 },
+      "drainage_requirement": "well-drained",
+      "fertility_requirement": "medium"
+    },
+    "water_requirements": {
+      "water_need_level": "medium",
+      "flood_tolerance": "low",
+      "drought_tolerance": "medium-high"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 4.8, "unit": "dS/m", "quality_flag": "E" },
+      "heat_threshold_c": { "max": 35, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 2, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 40, "P": 9, "K": 30 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Yezin-3 / Yezin-4 sunflower",
+        "breeder": "DAR/Yezin Agricultural University",
+        "traits": ["high oil content", "open pollinated", "Dry Zone adapted"],
+        "maturity_days": 95,
+        "yield_potential": { "typical": 1.5, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Sinshwekya hybrid",
+        "breeder": "DAR Myanmar",
+        "traits": ["hybrid", "high yielding"],
+        "maturity_days": 100,
+        "yield_potential": { "typical": 2.0, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.7, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-FAO56REV-TBASE", "title": "Base and upper temperature thresholds for GDD (FAO56rev review)", "url": "https://www.sciencedirect.com/science/article/pii/S037837742500469X", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-020",
+    "names": {
+      "english": "Pigeon Pea",
+      "myanmar_unicode": "ပဲစဉ်းငုံ",
+      "scientific_name": "Cajanus cajan"
+    },
+    "classification": {
+      "crop_family": "Fabaceae",
+      "crop_category": "Pulse",
+      "crop_type": "Grain legume"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 60, "max": 120 },
+      "days_to_physiological_maturity": { "min": 120, "max": 180 },
+      "gdd_requirements": { "base_temp_c": 10, "min": 1800, "max": 2800 },
+      "optimal_temp_range": { "min": 18, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.4 },
+      { "stage": "mid", "kc": 1.15 },
+      { "stage": "late", "kc": 0.35 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 17, "optimal": 26, "maximum": 35 },
+      "rainfall": { "minimum_mm": 400, "optimal_mm": 700, "maximum_mm": 1200 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 5.5, "max": 8.0 },
+      "drainage_requirement": "well-drained (sensitive to waterlogging)",
+      "fertility_requirement": "low"
+    },
+    "water_requirements": {
+      "water_need_level": "low",
+      "flood_tolerance": "very low",
+      "drought_tolerance": "high"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 2.0, "unit": "dS/m", "quality_flag": "E" },
+      "heat_threshold_c": { "max": 35, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 2, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 55, "P": 6, "K": 25 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Shwe Dinga / local long-duration",
+        "breeder": "DAR Myanmar",
+        "traits": ["long duration", "drought tolerant", "intercrop suited"],
+        "maturity_days": 165,
+        "yield_potential": { "typical": 1.2, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "ICPL short-duration (ICRISAT intro)",
+        "breeder": "ICRISAT / DAR Myanmar",
+        "traits": ["short duration", "determinate", "early"],
+        "maturity_days": 130,
+        "yield_potential": { "typical": 1.5, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.7, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-VIKAS-PP", "title": "Pigeon pea package of practices (Vikaspedia)", "url": "https://en.vikaspedia.in/viewcontent/agriculture/crop-production/package-of-practices/pulses/pigeon-pea?lgn=en", "source_tier": 4 },
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 }
+    ]
+  },
+  {
+    "id": "CRP-021",
+    "names": {
+      "english": "Green Gram (Mung Bean)",
+      "myanmar_unicode": "ပဲတီစိမ်း",
+      "scientific_name": "Vigna radiata"
+    },
+    "classification": {
+      "crop_family": "Fabaceae",
+      "crop_category": "Pulse",
+      "crop_type": "Grain legume"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 32, "max": 45 },
+      "days_to_physiological_maturity": { "min": 60, "max": 90 },
+      "gdd_requirements": { "base_temp_c": 10, "min": 1000, "max": 1400 },
+      "optimal_temp_range": { "min": 25, "max": 32 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.4 },
+      { "stage": "mid", "kc": 1.05 },
+      { "stage": "late", "kc": 0.35 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 18, "optimal": 30, "maximum": 40 },
+      "rainfall": { "minimum_mm": 300, "optimal_mm": 600, "maximum_mm": 900 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 6.0, "max": 7.5 },
+      "drainage_requirement": "well-drained",
+      "fertility_requirement": "low-medium"
+    },
+    "water_requirements": {
+      "water_need_level": "low",
+      "flood_tolerance": "very low",
+      "drought_tolerance": "medium-high"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 1.8, "unit": "dS/m", "quality_flag": "E" },
+      "heat_threshold_c": { "max": 40, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 2, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 60, "P": 7, "K": 25 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Yezin-11",
+        "breeder": "DAR/Yezin Agricultural University",
+        "traits": ["high yielding", "uniform maturity", "bold seed"],
+        "maturity_days": 70,
+        "yield_potential": { "typical": 1.4, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Yezin-14",
+        "breeder": "DAR/Yezin Agricultural University",
+        "traits": ["disease resistant", "widely adopted", "high yielding"],
+        "maturity_days": 75,
+        "yield_potential": { "typical": 1.5, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.78, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-MM-MUNG-EFF", "title": "Technical Efficiency of Mung Bean Producers: The Case of Myanmar", "url": "https://www.researchgate.net/publication/356953660_Technical_Efficiency_of_Mung_Bean_Producers_The_Case_of_Myanmar", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-022",
+    "names": {
+      "english": "Black Gram",
+      "myanmar_unicode": "မတ်ပဲ",
+      "scientific_name": "Vigna mungo"
+    },
+    "classification": {
+      "crop_family": "Fabaceae",
+      "crop_category": "Pulse",
+      "crop_type": "Grain legume"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 35, "max": 50 },
+      "days_to_physiological_maturity": { "min": 70, "max": 100 },
+      "gdd_requirements": { "base_temp_c": 10, "min": 1100, "max": 1500 },
+      "optimal_temp_range": { "min": 25, "max": 33 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.4 },
+      { "stage": "mid", "kc": 1.05 },
+      { "stage": "late", "kc": 0.35 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 18, "optimal": 30, "maximum": 40 },
+      "rainfall": { "minimum_mm": 350, "optimal_mm": 650, "maximum_mm": 900 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 6.0, "max": 7.5 },
+      "drainage_requirement": "well-drained (tolerates heavier soils than mung)",
+      "fertility_requirement": "low-medium"
+    },
+    "water_requirements": {
+      "water_need_level": "low",
+      "flood_tolerance": "low",
+      "drought_tolerance": "medium-high"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 1.8, "unit": "dS/m", "quality_flag": "E" },
+      "heat_threshold_c": { "max": 40, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 3, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 60, "P": 7, "K": 25 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Mata Pe (improved selections)",
+        "breeder": "DAR Myanmar",
+        "traits": ["export grade", "delta-adapted", "rice-fallow suited"],
+        "maturity_days": 80,
+        "yield_potential": { "typical": 1.3, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Yezin black gram series",
+        "breeder": "DAR/Yezin Agricultural University",
+        "traits": ["high yielding", "synchronous maturity"],
+        "maturity_days": 85,
+        "yield_potential": { "typical": 1.4, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.7, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients (legumes)", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-FAO-GAP-MM", "title": "Good Agricultural Practices (GAP) Myanmar pulses (FAO)", "url": "https://openknowledge.fao.org/server/api/core/bitstreams/bf36068f-5838-4614-9545-3a458f5a9b95/content", "source_tier": 3 }
+    ]
+  },
+  {
+    "id": "CRP-023",
+    "names": {
+      "english": "Chickpea",
+      "myanmar_unicode": "ကုလားပဲ",
+      "scientific_name": "Cicer arietinum"
+    },
+    "classification": {
+      "crop_family": "Fabaceae",
+      "crop_category": "Pulse",
+      "crop_type": "Grain legume"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 45, "max": 65 },
+      "days_to_physiological_maturity": { "min": 95, "max": 130 },
+      "gdd_requirements": { "base_temp_c": 5, "min": 1300, "max": 1700 },
+      "optimal_temp_range": { "min": 18, "max": 26 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.4 },
+      { "stage": "mid", "kc": 1.0 },
+      { "stage": "late", "kc": 0.35 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 10, "optimal": 22, "maximum": 30 },
+      "rainfall": { "minimum_mm": 300, "optimal_mm": 500, "maximum_mm": 800 },
+      "humidity": "low-moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 6.0, "max": 8.0 },
+      "drainage_requirement": "well-drained",
+      "fertility_requirement": "low"
+    },
+    "water_requirements": {
+      "water_need_level": "low",
+      "flood_tolerance": "very low",
+      "drought_tolerance": "high"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 3.0, "unit": "dS/m", "quality_flag": "E" },
+      "heat_threshold_c": { "max": 32, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 1, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 40, "P": 5, "K": 25 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Yezin-3 / Yezin-6 chickpea",
+        "breeder": "DAR/Yezin Agricultural University (with ICRISAT)",
+        "traits": ["desi type", "wilt resistant", "Dry Zone adapted"],
+        "maturity_days": 100,
+        "yield_potential": { "typical": 1.6, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Shwe Kyaw",
+        "breeder": "DAR Myanmar / ICRISAT",
+        "traits": ["large seed", "high yielding", "rice-fallow suited"],
+        "maturity_days": 110,
+        "yield_potential": { "typical": 1.8, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.75, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients (chickpea)", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-MM-CHICKPEA", "title": "Development and adoption of improved chickpea varieties in Myanmar", "url": "https://www.researchgate.net/publication/228521730_Development_and_adoption_of_improved_chickpea_varieties_in_Myanmar", "source_tier": 4 },
+      { "ref_id": "REF-CHICKPEA-GDD", "title": "A growing degree day model for chickpea genotypes under temperature stress", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11861096/", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-030",
+    "names": {
+      "english": "Cotton",
+      "myanmar_unicode": "ဝါ",
+      "scientific_name": "Gossypium hirsutum"
+    },
+    "classification": {
+      "crop_family": "Malvaceae",
+      "crop_category": "Fibre",
+      "crop_type": "Fibre crop"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 55, "max": 75 },
+      "days_to_physiological_maturity": { "min": 150, "max": 200 },
+      "gdd_requirements": { "base_temp_c": 15.6, "min": 1700, "max": 2300 },
+      "optimal_temp_range": { "min": 21, "max": 32 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.35 },
+      { "stage": "mid", "kc": 1.18 },
+      { "stage": "late", "kc": 0.6 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 15, "optimal": 28, "maximum": 40 },
+      "rainfall": { "minimum_mm": 500, "optimal_mm": 800, "maximum_mm": 1200 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 6.0, "max": 8.0 },
+      "drainage_requirement": "well-drained (deep loams/vertisols)",
+      "fertility_requirement": "medium-high"
+    },
+    "water_requirements": {
+      "water_need_level": "medium-high",
+      "flood_tolerance": "low",
+      "drought_tolerance": "medium"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 7.7, "unit": "dS/m", "quality_flag": "V" },
+      "heat_threshold_c": { "max": 40, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 2, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 30, "P": 5, "K": 14 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Ngwe Chi 6",
+        "breeder": "DAR Myanmar (MOAI)",
+        "traits": ["long staple", "high lint", "wilt tolerant"],
+        "maturity_days": 170,
+        "yield_potential": { "typical": 2.2, "unit": "t/ha seed cotton" }
+      },
+      {
+        "variety_name": "Shwetaung series",
+        "breeder": "DAR Myanmar",
+        "traits": ["medium staple", "Dry Zone adapted"],
+        "maturity_days": 165,
+        "yield_potential": { "typical": 1.8, "unit": "t/ha seed cotton" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.74, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients (cotton)", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-COTTON-FAO56", "title": "Evaluation of FAO-56 crop coefficient procedures for cotton", "url": "https://www.researchgate.net/publication/4876380_Evaluation_of_FAO-56_crop_coefficient_procedures_for_deficit_irrigation_management_of_cotton_in_a_humid_climate", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-040",
+    "names": {
+      "english": "Onion",
+      "myanmar_unicode": "ကြက်သွန်နီ",
+      "scientific_name": "Allium cepa"
+    },
+    "classification": {
+      "crop_family": "Amaryllidaceae",
+      "crop_category": "Vegetable",
+      "crop_type": "Bulb vegetable"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 0, "max": 0 },
+      "days_to_physiological_maturity": { "min": 100, "max": 150 },
+      "gdd_requirements": { "base_temp_c": 6, "min": 1500, "max": 2000 },
+      "optimal_temp_range": { "min": 13, "max": 25 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.7 },
+      { "stage": "mid", "kc": 1.05 },
+      { "stage": "late", "kc": 0.75 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 10, "optimal": 20, "maximum": 35 },
+      "rainfall": { "minimum_mm": 350, "optimal_mm": 600, "maximum_mm": 1000 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 6.0, "max": 7.5 },
+      "drainage_requirement": "well-drained",
+      "fertility_requirement": "high"
+    },
+    "water_requirements": {
+      "water_need_level": "medium",
+      "flood_tolerance": "low",
+      "drought_tolerance": "low-medium"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 1.2, "unit": "dS/m", "quality_flag": "V" },
+      "heat_threshold_c": { "max": 35, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 2, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 3.0, "P": 0.5, "K": 3.0 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Myaung Mya local / Seik Phyu selection",
+        "breeder": "DAR Myanmar (local improved)",
+        "traits": ["short-day", "good storage", "Dry Zone adapted"],
+        "maturity_days": 120,
+        "yield_potential": { "typical": 20.0, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Htaw Bat Wun (red)",
+        "breeder": "DAR Myanmar",
+        "traits": ["red bulb", "pungent", "market preferred"],
+        "maturity_days": 130,
+        "yield_potential": { "typical": 18.0, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.7, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients (onion dry)", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-FAO56-VEG", "title": "Standard single & basal crop coefficients for vegetable crops (FAO56 update)", "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378377419321201", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-041",
+    "names": {
+      "english": "Chili (Hot Pepper)",
+      "myanmar_unicode": "ငရုတ်",
+      "scientific_name": "Capsicum annuum"
+    },
+    "classification": {
+      "crop_family": "Solanaceae",
+      "crop_category": "Vegetable / Spice",
+      "crop_type": "Fruit vegetable"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 45, "max": 65 },
+      "days_to_physiological_maturity": { "min": 120, "max": 180 },
+      "gdd_requirements": { "base_temp_c": 10, "min": 1500, "max": 2200 },
+      "optimal_temp_range": { "min": 20, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.6 },
+      { "stage": "mid", "kc": 1.05 },
+      { "stage": "late", "kc": 0.9 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 15, "optimal": 25, "maximum": 35 },
+      "rainfall": { "minimum_mm": 600, "optimal_mm": 900, "maximum_mm": 1500 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 6.0, "max": 7.0 },
+      "drainage_requirement": "well-drained",
+      "fertility_requirement": "medium-high"
+    },
+    "water_requirements": {
+      "water_need_level": "medium",
+      "flood_tolerance": "low",
+      "drought_tolerance": "medium"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 1.5, "unit": "dS/m", "quality_flag": "E" },
+      "heat_threshold_c": { "max": 35, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 1, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 5.0, "P": 0.8, "K": 6.0 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Sin Taung / Bayint Naung local",
+        "breeder": "DAR Myanmar (local improved)",
+        "traits": ["high pungency", "good drying quality", "Dry Zone adapted"],
+        "maturity_days": 150,
+        "yield_potential": { "typical": 2.0, "unit": "t/ha dry" }
+      },
+      {
+        "variety_name": "Hybrid hot pepper (introduced)",
+        "breeder": "Private / DAR evaluated",
+        "traits": ["high yielding", "uniform fruit", "virus tolerant"],
+        "maturity_days": 140,
+        "yield_potential": { "typical": 3.0, "unit": "t/ha dry" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.68, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients (pepper)", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-FAO56-VEG", "title": "Standard single & basal crop coefficients for vegetable crops (FAO56 update)", "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378377419321201", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-042",
+    "names": {
+      "english": "Tomato",
+      "myanmar_unicode": "ခရမ်းချဉ်သီး",
+      "scientific_name": "Solanum lycopersicum"
+    },
+    "classification": {
+      "crop_family": "Solanaceae",
+      "crop_category": "Vegetable",
+      "crop_type": "Fruit vegetable"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 30, "max": 50 },
+      "days_to_physiological_maturity": { "min": 90, "max": 140 },
+      "gdd_requirements": { "base_temp_c": 10, "min": 1400, "max": 2000 },
+      "optimal_temp_range": { "min": 18, "max": 27 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.6 },
+      { "stage": "mid", "kc": 1.15 },
+      { "stage": "late", "kc": 0.8 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 12, "optimal": 24, "maximum": 35 },
+      "rainfall": { "minimum_mm": 400, "optimal_mm": 700, "maximum_mm": 1200 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 6.0, "max": 7.0 },
+      "drainage_requirement": "well-drained",
+      "fertility_requirement": "high"
+    },
+    "water_requirements": {
+      "water_need_level": "medium-high",
+      "flood_tolerance": "low",
+      "drought_tolerance": "low-medium"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 2.5, "unit": "dS/m", "quality_flag": "V" },
+      "heat_threshold_c": { "max": 35, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 2, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 2.7, "P": 0.6, "K": 4.5 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Inle / Aungban local selections",
+        "breeder": "DAR Myanmar (highland)",
+        "traits": ["determinate", "Shan highland adapted", "fresh market"],
+        "maturity_days": 110,
+        "yield_potential": { "typical": 30.0, "unit": "t/ha" }
+      },
+      {
+        "variety_name": "Hybrid F1 (introduced, DAR evaluated)",
+        "breeder": "Private / DAR evaluated",
+        "traits": ["TYLCV tolerant", "high yielding", "firm fruit"],
+        "maturity_days": 100,
+        "yield_potential": { "typical": 45.0, "unit": "t/ha" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.72, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients (tomato)", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-FAO56-VEG", "title": "Standard single & basal crop coefficients for vegetable crops (FAO56 update)", "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378377419321201", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-060",
+    "names": {
+      "english": "Sugarcane",
+      "myanmar_unicode": "ကြံ",
+      "scientific_name": "Saccharum officinarum"
+    },
+    "classification": {
+      "crop_family": "Poaceae",
+      "crop_category": "Sugar crop",
+      "crop_type": "Industrial / sugar crop"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 0, "max": 0 },
+      "days_to_physiological_maturity": { "min": 300, "max": 420 },
+      "gdd_requirements": { "base_temp_c": 12, "min": 4000, "max": 6000 },
+      "optimal_temp_range": { "min": 22, "max": 32 },
+      "data_quality_flag": "E"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.4 },
+      { "stage": "mid", "kc": 1.25 },
+      { "stage": "late", "kc": 0.75 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 15, "optimal": 28, "maximum": 40 },
+      "rainfall": { "minimum_mm": 1100, "optimal_mm": 1600, "maximum_mm": 2500 },
+      "humidity": "high",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 5.5, "max": 8.0 },
+      "drainage_requirement": "well-drained (tolerates moderate)",
+      "fertility_requirement": "high"
+    },
+    "water_requirements": {
+      "water_need_level": "high",
+      "flood_tolerance": "medium",
+      "drought_tolerance": "medium"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 1.7, "unit": "dS/m", "quality_flag": "V" },
+      "heat_threshold_c": { "max": 40, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 15, "unit": "days", "quality_flag": "E" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 1.1, "P": 0.3, "K": 1.6 }
+    },
+    "varieties": [
+      {
+        "variety_name": "Yezin-1 / Yezin sugarcane series",
+        "breeder": "DAR/Yezin Agricultural University",
+        "traits": ["high sucrose", "ratooning ability", "adapted to mill zones"],
+        "maturity_days": 365,
+        "yield_potential": { "typical": 80.0, "unit": "t/ha cane" }
+      },
+      {
+        "variety_name": "Co (Indian intro) selections",
+        "breeder": "DAR Myanmar (introduced Coimbatore lines)",
+        "traits": ["high yielding", "disease tolerant"],
+        "maturity_days": 360,
+        "yield_potential": { "typical": 90.0, "unit": "t/ha cane" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.7, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO56-KC", "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients (sugarcane)", "url": "https://www.fao.org/4/x0490e/x0490e0b.htm", "source_tier": 3 },
+      { "ref_id": "REF-FAO56REV-TBASE", "title": "Base and upper temperature thresholds for GDD (FAO56rev review)", "url": "https://www.sciencedirect.com/science/article/pii/S037837742500469X", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-070",
+    "names": {
+      "english": "Rubber (Para Rubber)",
+      "myanmar_unicode": "ရာဘာ",
+      "scientific_name": "Hevea brasiliensis"
+    },
+    "classification": {
+      "crop_family": "Euphorbiaceae",
+      "crop_category": "Plantation / Industrial",
+      "crop_type": "Perennial tree (latex)"
+    },
+    "phenological_data": {
+      "days_to_50_flowering": { "min": 0, "max": 0 },
+      "days_to_physiological_maturity": { "min": 2190, "max": 2920 },
+      "gdd_requirements": { "base_temp_c": 18, "min": 0, "max": 0 },
+      "optimal_temp_range": { "min": 22, "max": 30 },
+      "data_quality_flag": "U"
+    },
+    "crop_coefficient_kc": [
+      { "stage": "initial", "kc": 0.95 },
+      { "stage": "mid", "kc": 1.0 },
+      { "stage": "late", "kc": 1.0 }
+    ],
+    "climate_requirements": {
+      "temperature": { "minimum": 18, "optimal": 27, "maximum": 35 },
+      "rainfall": { "minimum_mm": 1800, "optimal_mm": 2200, "maximum_mm": 3500 },
+      "humidity": "high",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": {
+      "ph_range": { "min": 4.5, "max": 6.5 },
+      "drainage_requirement": "well-drained (deep lateritic/Ultisols)",
+      "fertility_requirement": "medium"
+    },
+    "water_requirements": {
+      "water_need_level": "high",
+      "flood_tolerance": "low",
+      "drought_tolerance": "low"
+    },
+    "stress_tolerance": {
+      "salinity_dS_m": { "max": 1.0, "unit": "dS/m", "quality_flag": "U" },
+      "heat_threshold_c": { "max": 35, "unit": "celsius", "quality_flag": "E" },
+      "waterlogging_days_tolerated": { "max": 3, "unit": "days", "quality_flag": "U" }
+    },
+    "fertilizer_management": {
+      "nutrient_removal_kg_per_ton": { "N": 9.0, "P": 1.5, "K": 5.0 }
+    },
+    "varieties": [
+      {
+        "variety_name": "RRIM 600",
+        "breeder": "Rubber Research Institute of Malaysia",
+        "traits": ["most widely planted clone", "high latex yield", "good vigour"],
+        "maturity_days": 2555,
+        "yield_potential": { "typical": 1.5, "unit": "t/ha/yr dry rubber" }
+      },
+      {
+        "variety_name": "RRII 105",
+        "breeder": "Rubber Research Institute of India",
+        "traits": ["high yielding", "humid tropics adapted"],
+        "maturity_days": 2555,
+        "yield_potential": { "typical": 2.0, "unit": "t/ha/yr dry rubber" }
+      }
+    ],
+    "data_quality": { "completeness_score": 0.62, "confidence": "E", "last_verified": "2026-06-19" },
+    "references": [
+      { "ref_id": "REF-FAO-RUBBER", "title": "Rubber tree cultivation (FAO Y0153E)", "url": "https://www.fao.org/4/Y0153E/Y0153E04.htm", "source_tier": 3 },
+      { "ref_id": "REF-RUBBER-MET", "title": "Yield and meteorological parameters of Hevea brasiliensis", "url": "https://www.sciencedirect.com/science/article/abs/pii/S0168192398000513", "source_tier": 4 }
+    ]
+  }
+]

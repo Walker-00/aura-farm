@@ -1,0 +1,288 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://myanmar-agri.kb/schemas/crop_calendar.schema.json",
+  "title": "crop_calendar",
+  "$comment": "Crop x Location operational calendar (join table). v10 source: townships[].crop_calendar + crop_growth_timelines.",
+  "type": "object",
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "description": "Parallel English / Myanmar Unicode text (UTF-8, never Zawgyi).",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "quality_flag": {
+      "type": "string",
+      "enum": [
+        "V",
+        "E",
+        "M",
+        "U"
+      ],
+      "description": "V=Verified, E=Estimated, M=Modeled, U=Unverified"
+    },
+    "measured_value": {
+      "type": "object",
+      "description": "Numeric fact carrying range, unit, quality flag and provenance.",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "typical": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "type": "object",
+      "properties": {
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "conflicting_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "ref_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "url": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "local_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scientific_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^CAL-CRP-\\d{3,}-LOC-[A-Z]{3}-\\d{3,}(-[A-Z0-9_]+)?$"
+    },
+    "crop_id": {
+      "type": "string"
+    },
+    "location_id": {
+      "type": "string"
+    },
+    "season": {
+      "type": "string",
+      "enum": [
+        "monsoon",
+        "summer",
+        "pre_monsoon",
+        "cool"
+      ]
+    },
+    "monthly_activities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "month": {
+            "type": "string"
+          },
+          "expected_growth_stage": {
+            "type": "string"
+          },
+          "weather_window": {
+            "$ref": "#/$defs/bilingual"
+          },
+          "activities": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "land_prep",
+                    "planting",
+                    "fertilizing",
+                    "irrigation",
+                    "pest_monitoring",
+                    "weeding",
+                    "harvesting",
+                    "other"
+                  ]
+                },
+                "description": {
+                  "$ref": "#/$defs/bilingual"
+                },
+                "fertilizer_id": {
+                  "type": "string"
+                },
+                "rate": {
+                  "type": "string"
+                },
+                "growth_stage": {
+                  "type": "string"
+                },
+                "irrigation_mm": {
+                  "type": "number"
+                },
+                "kc_stage": {
+                  "type": "string"
+                },
+                "pest_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "disease_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "scouting_indicator": {
+                  "$ref": "#/$defs/bilingual"
+                },
+                "gdd_trigger": {
+                  "type": "number"
+                },
+                "labor_days_per_acre": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "type"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "month"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "peak_labor_months": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "alternatives": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "data_quality": {
+      "$ref": "#/$defs/data_quality"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "crop_id",
+    "location_id",
+    "season",
+    "monthly_activities",
+    "references"
+  ],
+  "additionalProperties": false
+}

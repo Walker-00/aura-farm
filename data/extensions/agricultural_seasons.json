@@ -1,0 +1,75 @@
+{
+  "source": "open_code",
+  "absorbed": "2026-06-19",
+  "agricultural_seasons": [
+    {
+      "season_id": "SEASON_01",
+      "season_name": {
+        "en": "Hot Season / Summer",
+        "my": "နွေရာသီ"
+      },
+      "months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "rainfall_mm": {
+        "min": 0,
+        "max": 100
+      },
+      "temperature_c": {
+        "min": 25,
+        "max": 42
+      },
+      "characteristics": "Drought stress, irrigation critical, high evaporation"
+    },
+    {
+      "season_id": "SEASON_02",
+      "season_name": {
+        "en": "Rainy Season / Monsoon",
+        "my": "မိုးရာသီ"
+      },
+      "months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "rainfall_mm": {
+        "min": 800,
+        "max": 2500
+      },
+      "temperature_c": {
+        "min": 22,
+        "max": 35
+      },
+      "characteristics": "Peak rainfall, flooding risk, main cropping season"
+    },
+    {
+      "season_id": "SEASON_03",
+      "season_name": {
+        "en": "Cool Season / Winter",
+        "my": "ဆောင်းရာသီ"
+      },
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "rainfall_mm": {
+        "min": 10,
+        "max": 300
+      },
+      "temperature_c": {
+        "min": 12,
+        "max": 30
+      },
+      "characteristics": "Low rainfall, cold nights, good for pulses and vegetables"
+    }
+  ]
+}

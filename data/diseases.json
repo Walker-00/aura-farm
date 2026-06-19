@@ -1,0 +1,3253 @@
+[
+  {
+    "id": "DIS-001",
+    "names": {
+      "english": "Blast Disease",
+      "myanmar_unicode": "ပတ်ရောဂါ",
+      "scientific_name": "Magnaporthe oryzae"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-099",
+        "susceptibility": ""
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Diamond-shaped lesions on leaves with gray centers",
+        "myanmar_unicode": "အလယ်တွင် မီးခိုးရောင်ပါသော စိန်ပုံစံအကွက်များ"
+      },
+      {
+        "english": "Lesions on nodes causing stem breakage",
+        "myanmar_unicode": "ပင်စည်ကျိုးစေသော အဆစ်များပေါ်တွင် အကွက်များ"
+      },
+      {
+        "english": "Panicle blast - neck rot causing white empty panicles",
+        "myanmar_unicode": "ပန်းပွင့်ပတ် - လည်ပင်းပုပ်ပြီး ဖြူသောအစေ့မဲ့ပန်းပွင့်များ"
+      },
+      {
+        "english": "Rapid spread under favorable conditions",
+        "myanmar_unicode": "အခြေအနေကောင်းလျှင် မြန်ဆန်စွာပျံ့နှံ့"
+      }
+    ],
+    "infection_conditions": {
+      "rainfall_dependency": "45-90 days after planting, during high humidity and cool nights",
+      "temperature_range": {
+        "min": 25.0,
+        "max": 28.0
+      },
+      "leaf_wetness_hours": {
+        "min": 6.0,
+        "unit": "hours",
+        "quality_flag": "E"
+      },
+      "humidity_threshold": {
+        "min": 90.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [
+      {
+        "english": "See integrated management"
+      }
+    ],
+    "treatment": {
+      "methods": []
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      },
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.545,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "DIS-002",
+    "names": {
+      "english": "Powdery Mildew",
+      "myanmar_unicode": "မှုန့်ဖုံးမှို",
+      "scientific_name": "Erysiphe cichoracearum / Podosphaera xanthii"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-095",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-094",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-093",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-086",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-101",
+        "susceptibility": ""
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "White powdery fungal growth on leaf surfaces",
+        "myanmar_unicode": "အရွက်မျက်နှာပြင်ပေါ်တွင် ဖြူသောမှုန့်မှို"
+      },
+      {
+        "english": "Yellowing of leaves under fungal growth",
+        "myanmar_unicode": "မှိုအောက်တွင် အရွက်များဝါ"
+      },
+      {
+        "english": "Premature leaf drop",
+        "myanmar_unicode": "အရွက်ကြိုကျ"
+      },
+      {
+        "english": "Reduced fruit size and quality",
+        "myanmar_unicode": "အသီးအရွယ်အစားနှင့် အရည်အသွေးလျော့ကျ"
+      },
+      {
+        "english": "White powder can be wiped off",
+        "myanmar_unicode": "ဖြူသောမှုန့်ကို သုတ်နိုင်"
+      }
+    ],
+    "infection_conditions": {
+      "rainfall_dependency": "30-60 days after planting, during warm dry days and cool nights"
+    },
+    "prevention": [
+      {
+        "english": "See integrated management"
+      }
+    ],
+    "treatment": {
+      "methods": []
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.545,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "DIS-003",
+    "names": {
+      "english": "Anthracnose",
+      "myanmar_unicode": "အန်သရက်နို့စ်မှို",
+      "scientific_name": "Colletotrichum gloeosporioides"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-080",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-086",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-087",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-093",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-081",
+        "susceptibility": ""
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Dark sunken lesions on fruits",
+        "myanmar_unicode": "အသီးများပေါ်တွင် မည်းသောအကွက်များ"
+      },
+      {
+        "english": "Pink or orange spore masses in center of lesions",
+        "myanmar_unicode": "အကွက်အလယ်တွင် ပန်းရောင် သို့မဟုတ် လိမ္မော်ရောင်အမှုန်များ"
+      },
+      {
+        "english": "Fruit rot and premature drop",
+        "myanmar_unicode": "အသီးပုပ်ပြီး ကြိုကျ"
+      },
+      {
+        "english": "Leaf spots with concentric rings",
+        "myanmar_unicode": "စက်ဝိုင်းကွင်းများပါသော အရွက်အကွက်များ"
+      },
+      {
+        "english": "Twig dieback",
+        "myanmar_unicode": "အကိုင်းခြောက်"
+      }
+    ],
+    "infection_conditions": {
+      "rainfall_dependency": "During fruit development and ripening, especially in wet weather",
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      },
+      "humidity_threshold": {
+        "min": 80.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [
+      {
+        "english": "See integrated management"
+      }
+    ],
+    "treatment": {
+      "methods": []
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      },
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.545,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "DIS-004",
+    "names": {
+      "english": "Bacterial Wilt",
+      "myanmar_unicode": "ဘက်တီးရီးယားအမှိုက်",
+      "scientific_name": "Ralstonia solanacearum"
+    },
+    "classification": {
+      "pathogen_type": "bacterial",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-087",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-086",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-067",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-095",
+        "susceptibility": ""
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Sudden wilting of leaves without yellowing",
+        "myanmar_unicode": "အဝါရောင်မပြောင်းဘဲ ရုတ်တရက်အမှိုက်"
+      },
+      {
+        "english": "One-sided wilting initially",
+        "myanmar_unicode": "ကနဦးတွင် တစ်ဖက်တည်းအမှိုက်"
+      },
+      {
+        "english": "Brown discoloration of vascular tissue",
+        "myanmar_unicode": "အတွင်းသယ်ဆောင်ရေးတစ်သျှူးများ အညိုရောင်ပြောင်း"
+      },
+      {
+        "english": "White bacterial ooze from cut stems",
+        "myanmar_unicode": "ဖြတ်သောပင်စည်များမှ ဖြူသောဘက်တီးရီးယားအရည်"
+      },
+      {
+        "english": "Plant death within days",
+        "myanmar_unicode": "ရက်အနည်းငယ်အတွင်း အပင်သေ"
+      }
+    ],
+    "infection_conditions": {
+      "rainfall_dependency": "30-60 days after planting, during hot humid weather"
+    },
+    "prevention": [
+      {
+        "english": "See integrated management"
+      }
+    ],
+    "treatment": {
+      "methods": []
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.545,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "DIS-005",
+    "names": {
+      "english": "Tomato Yellow Leaf Curl Virus",
+      "myanmar_unicode": "ခရမ်းချဉ်သီးအဝါရောင်ရွက်ကွေးဗိုင်းရပ်စ်",
+      "scientific_name": "TYLCV"
+    },
+    "classification": {
+      "pathogen_type": "viral",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-087",
+        "susceptibility": ""
+      },
+      {
+        "crop_id": "CRP-086",
+        "susceptibility": ""
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Upward curling of leaf margins",
+        "myanmar_unicode": "အရွက်အစွန်းများ အပေါ်သို့ကွေး"
+      },
+      {
+        "english": "Yellowing of leaf edges",
+        "myanmar_unicode": "အရွက်အစွန်းများဝါ"
+      },
+      {
+        "english": "Stunted growth and reduced leaf size",
+        "myanmar_unicode": "ကြီးထွားမှုနှောင့်နှေးပြီး အရွက်အရွယ်အစားလျော့ကျ"
+      },
+      {
+        "english": "Flower drop and reduced fruit set",
+        "myanmar_unicode": "ပွင့်ကျပြီး အသီးသီးနှုန်းလျော့ကျ"
+      },
+      {
+        "english": "Severe yield loss",
+        "myanmar_unicode": "အထွက်အလွန်အကျွံလျော့ကျ"
+      }
+    ],
+    "infection_conditions": {
+      "rainfall_dependency": "20-50 days after planting, transmitted by whiteflies"
+    },
+    "prevention": [
+      {
+        "english": "See integrated management"
+      }
+    ],
+    "treatment": {
+      "methods": []
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.545,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "DIS-101",
+    "names": {
+      "english": "Rice Blast",
+      "myanmar_unicode": "စပါးဂုတ်ကျိုးရောဂါ",
+      "scientific_name": "Magnaporthe oryzae (Pyricularia oryzae)",
+      "local_names": [
+        "Saba gok-kyo",
+        "neck blast"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Magnaporthaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "susceptibility": "high",
+        "risk_growth_stage": "tillering and heading (neck blast)"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Diamond/spindle-shaped lesions with grey-white centres and brown margins on leaves; nodes and panicle neck turn black and rot (neck blast), causing whiteheads and unfilled grain.",
+        "myanmar_unicode": "အရွက်ပေါ်တွင် စိန်ပုံအလယ်မီးခိုးရောင်အကွက်များ ပေါ်လာသည်။ ဂုတ်ပိုင်းနက်၍ ကျိုးကျခြင်းကြောင့် နှံဖြူဖြစ်ကာ စေ့မဝင်ပါ။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 17,
+        "max": 28
+      },
+      "leaf_wetness_hours": {
+        "min": 9,
+        "unit": "hours",
+        "quality_flag": "V"
+      },
+      "humidity_threshold": {
+        "min": 90,
+        "unit": "percent",
+        "quality_flag": "V"
+      },
+      "rainfall_dependency": "high; long leaf wetness, dew from cool nights and large day-night temperature swings strongly favour infection"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "conidia on infected stubble, seed and volunteer rice",
+      "latent_period_days": {
+        "min": 4,
+        "max": 7,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "polycyclic"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": true,
+      "soil_borne": false,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Use resistant varieties; avoid excessive nitrogen; split N application; field sanitation and remove infected stubble; avoid late planting.",
+        "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ။ နိုက်ထရိုဂျင် မိုလွန်းခြင်းရှောင်ပါ။ ရောဂါရှိ ကောက်ရိုးများ ဖယ်ရှားပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Apply Tricyclazole (75% WP) preventively, especially before head emergence under high-risk forecast.",
+            "myanmar_unicode": "ဂုတ်ကျိုးမဖြစ်မီ Tricyclazole ကို ကြိုတင်ဖျန်းပါ။"
+          },
+          "efficacy_percent": {
+            "min": 73,
+            "max": 87,
+            "unit": "percent",
+            "quality_flag": "V"
+          },
+          "timing_window": "before head emergence / at first leaf-blast detection",
+          "resistance_risk": "moderate"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "humidity + cool-night dew heuristic; PLASModel/BLASTAM-compatible",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-IRRI-BLAST",
+        "title": "Blast (leaf and collar) - IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/blast-leaf-collar",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-TRICY-EFF",
+        "title": "Efficacy of tricyclazole 75% WP on paddy blast",
+        "url": "https://www.agronomyjournals.com/archives/2025/vol8issue11/PartD/8-10-151-582.pdf",
+        "source_tier": 5,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-102",
+    "names": {
+      "english": "Bacterial Leaf Blight",
+      "myanmar_unicode": "ဘက်တီးရီးယားအရွက်ခြောက်ရောဂါ",
+      "scientific_name": "Xanthomonas oryzae pv. oryzae",
+      "local_names": [
+        "BLB",
+        "kresek"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "bacterial",
+      "family": "Xanthomonadaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "susceptibility": "high",
+        "risk_growth_stage": "seedling (kresek wilt) and maximum tillering"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Water-soaked yellow lesions starting at leaf tips/margins that spread and turn straw-yellow with wavy edges; in seedlings whole plants wilt and die (kresek); milky bacterial ooze on cut leaves.",
+        "myanmar_unicode": "အရွက်ထိပ်နှင့်ဘေးနားမှ ရေစိုဝါကျင်အကွက်များ စပြီး ကောက်ရိုးအဝါရောင်ဖြစ်လာသည်။ ပျိုးပင်များတွင် တစ်ပင်လုံးညှိုးနွမ်းသေဆုံးနိုင်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25,
+        "max": 34
+      },
+      "leaf_wetness_hours": {
+        "min": 6,
+        "unit": "hours",
+        "quality_flag": "E"
+      },
+      "humidity_threshold": {
+        "min": 70,
+        "unit": "percent",
+        "quality_flag": "V"
+      },
+      "rainfall_dependency": "high; spread by strong winds and continuous heavy rain that disperse bacterial ooze; worsened by flooding and high nitrogen"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "bacteria in infected seed, stubble, weeds and irrigation water; enters through wounds and hydathodes",
+      "latent_period_days": {
+        "min": 7,
+        "max": 14,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "polycyclic"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": true,
+      "soil_borne": true,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Plant resistant varieties (Xa4, xa5, xa13, Xa21 genes); use clean seed; avoid clipping seedlings; balanced nitrogen; good drainage; remove weed hosts and stubble.",
+        "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးနှင့် သန့်စင်မျိုးစေ့သုံးပါ။ နိုက်ထရိုဂျင်မျှတအောင်ထည့်ပါ။ ရေထွက်ကောင်းအောင်ပြုလုပ်ပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "No reliably effective curative chemical; copper-based bactericides give partial suppression. Host resistance is the main control.",
+            "myanmar_unicode": "ထိရောက်သော ကုသဆေးမရှိ။ ကြေးနီဓာတ်ပါဆေးဖြင့် တစ်စိတ်တစ်ပိုင်းသာ ထိန်းနိုင်သည်။ ခံနိုင်ရည်ရှိမျိုးသာ အဓိက။"
+          },
+          "efficacy_percent": {
+            "min": 20,
+            "max": 40,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "preventive at early symptom onset",
+          "resistance_risk": "low (copper); manage by gene pyramiding"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "wind+rain event driven; high-N + warm humid trigger",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-IRRI-BLB",
+        "title": "Bacterial blight - IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/decision-tools/rice-doctor/rice-doctor-fact-sheets/item/bacterial-blight",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-MM-XOO",
+        "title": "Marker-assisted enhancement of bacterial blight resistance (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561094/",
+        "source_tier": 5,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "DIS-103",
+    "names": {
+      "english": "Sheath Blight",
+      "myanmar_unicode": "ဖက်ပုပ်ရောဂါ",
+      "scientific_name": "Rhizoctonia solani (Thanatephorus cucumeris)",
+      "local_names": [
+        "ShB"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Ceratobasidiaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "susceptibility": "high",
+        "risk_growth_stage": "tillering to panicle initiation under dense canopy"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Oval, greenish-grey water-soaked lesions on leaf sheath near water line that enlarge with irregular grey-white centres and brown borders; lesions climb up the plant, killing leaves; white-to-brown sclerotia form on lesions.",
+        "myanmar_unicode": "ရေမျက်နှာပြင်အနီး ဖက်ပေါ်တွင် မီးခိုးအစိမ်းရောင် ဘဲဥပုံအကွက်များ ပေါ်လာပြီး အပေါ်သို့ တက်လာသည်။ အကွက်ပေါ်တွင် မှိုဥများ ဖြစ်ပေါ်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 28,
+        "max": 32
+      },
+      "leaf_wetness_hours": {
+        "min": 10,
+        "unit": "hours",
+        "quality_flag": "E"
+      },
+      "humidity_threshold": {
+        "min": 85,
+        "unit": "percent",
+        "quality_flag": "V"
+      },
+      "rainfall_dependency": "high; dense canopy, high humidity (85-100%) within canopy and high nitrogen strongly favour disease"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "sclerotia surviving in soil and crop debris (persist for years)",
+      "latent_period_days": {
+        "min": 3,
+        "max": 5,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "polycyclic"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": false,
+      "soil_borne": true,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Avoid dense planting to improve airflow; avoid excessive nitrogen; balanced fertiliser; remove infected residue and floating sclerotia; crop rotation.",
+        "myanmar_unicode": "ကျဲကျဲစိုက်ပါ။ နိုက်ထရိုဂျင်မိုလွန်းခြင်းရှောင်ပါ။ ရောဂါရှိ အကြွင်းအကျန်နှင့် မှိုဥများ ဖယ်ရှားပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Spray Validamycin (or Hexaconazole) at tillering and at first symptoms.",
+            "myanmar_unicode": "ပင်ပွားချိန်နှင့် ရောဂါစတွေ့ချိန်တွင် Validamycin ဖျန်းပါ။"
+          },
+          "efficacy_percent": {
+            "min": 69,
+            "max": 83,
+            "unit": "percent",
+            "quality_flag": "V"
+          },
+          "timing_window": "tillering and at symptom initiation (two sprays)",
+          "resistance_risk": "moderate"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "canopy humidity + high-N + warm temperature heuristic",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-IRRI-SHB",
+        "title": "Sheath blight - IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/sheath-blight",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-VALID-SHB",
+        "title": "Management of sheath blight in rice through Validamycin, Trichoderma and Pseudomonas",
+        "url": "https://www.researchgate.net/publication/324176229_Management_of_sheath_blight_in_rice_through_application_of_Validamycin_Trichoderma_harzianum_and_Pseudomonas_fluorescence",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "DIS-104",
+    "names": {
+      "english": "Rice Tungro Disease",
+      "myanmar_unicode": "စပါးတန်ဂရိုဗိုင်းရပ်စ်ရောဂါ",
+      "scientific_name": "Rice tungro bacilliform virus (RTBV) + Rice tungro spherical virus (RTSV)",
+      "local_names": [
+        "tungro",
+        "yellow-orange disease"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "viral",
+      "family": "Caulimoviridae (RTBV) / Secoviridae (RTSV)"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "susceptibility": "high",
+        "risk_growth_stage": "seedling to early tillering (early infection most damaging)"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Yellow to orange discoloration of leaves starting from tip; stunting; reduced tillering; delayed flowering; small, partly exserted panicles with sterile or dark-blotched grain.",
+        "myanmar_unicode": "အရွက်ထိပ်မှစ၍ အဝါ-လိမ္မော်ရောင်ပြောင်းခြင်း၊ ပင်ပုခြင်း၊ ပင်ပွားနည်းခြင်း၊ ပန်းပွင့်နောက်ကျခြင်းနှင့် နှံသေးငယ်ကာ စေ့မဝင်ခြင်းတို့ ဖြစ်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25,
+        "max": 35
+      },
+      "humidity_threshold": {
+        "min": 0,
+        "unit": "percent",
+        "quality_flag": "U"
+      },
+      "rainfall_dependency": "indirect; depends on green leafhopper vector population dynamics rather than weather-driven sporulation"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "viruses acquired by leafhoppers from infected plants and ratoon/volunteer rice; semi-persistent, non-circulative transmission",
+      "latent_period_days": {
+        "min": 6,
+        "max": 9,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "depends on vector flights; multiple secondary spread events"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [
+        "PST-110"
+      ],
+      "seed_borne": false,
+      "soil_borne": false,
+      "splash_wind": false
+    },
+    "prevention": [
+      {
+        "english": "Grow tungro/leafhopper-resistant varieties; synchronous planting; remove infected plants (roguing) and ratoons; avoid staggered planting that maintains vector populations.",
+        "myanmar_unicode": "တန်ဂရို/ကျိုင်းကောင်ခံနိုင်ရည်ရှိမျိုးစိုက်ပါ။ တစ်ပြိုင်နက်စိုက်ပါ။ ရောဂါရှိအပင်များနှင့် အမြစ်ပင်များ ဖယ်ရှားပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "No cure for infected plants; manage by controlling green leafhopper vector early and roguing. Insecticides alone are often ineffective because GLH spreads virus during brief feeding.",
+            "myanmar_unicode": "ရောဂါရအပင်ကို ကုသ၍မရ။ ကျိုင်းကောင်ကို စောစီးထိန်းခြင်းနှင့် ရောဂါရအပင်ဖယ်ခြင်းဖြင့်သာ ထိန်းပါ။"
+          },
+          "efficacy_percent": {
+            "min": 0,
+            "max": 0,
+            "unit": "percent",
+            "quality_flag": "U"
+          },
+          "timing_window": "preventive vector management at seedling/early stage",
+          "resistance_risk": "n/a (no curative chemical)"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "green leafhopper population + light-trap catch monitoring",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-IRRI-TUNGRO",
+        "title": "Tungro - IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/tungro",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-105",
+    "names": {
+      "english": "Brown Spot of Rice",
+      "myanmar_unicode": "စပါးအညိုကွက်ရောဂါ",
+      "scientific_name": "Bipolaris oryzae (Cochliobolus miyabeanus)",
+      "local_names": [
+        "sesame leaf spot of rice"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Pleosporaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "susceptibility": "medium",
+        "risk_growth_stage": "seedling and grain-filling, worse on nutrient-stressed soils"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Numerous small circular to oval brown spots on leaves with grey/light centres, dark reddish-brown margins and yellow halo; spots on glumes; severe seedling blight on poor soils.",
+        "myanmar_unicode": "အရွက်ပေါ်တွင် အလယ်မီးခိုး/ဖျော့ရောင်၊ အနားနက်ညိုပြီး အဝါရောင်ဝန်းရှိသော ဝိုင်းသို့မဟုတ်ဘဲဥပုံ အညိုကွက်ငယ်များစွာ ပေါ်လာသည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 16,
+        "max": 36
+      },
+      "leaf_wetness_hours": {
+        "min": 8,
+        "unit": "hours",
+        "quality_flag": "E"
+      },
+      "humidity_threshold": {
+        "min": 86,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "rainfall_dependency": "moderate; airborne; favoured by warm humid weather and especially by nutrient-deficient (low N, low K, low Si) and drought-stressed soils"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "infected seed and crop debris; airborne conidia",
+      "latent_period_days": {
+        "min": 5,
+        "max": 7,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "polycyclic"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": true,
+      "soil_borne": true,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Use clean/treated seed; correct soil nutrient deficiencies (N, K, Si); manage water stress; resistant varieties.",
+        "myanmar_unicode": "သန့်စင်မျိုးစေ့သုံးပါ။ မြေဩဇာ (နိုက်ထရိုဂျင်၊ ပိုတက်ဆီယမ်၊ ဆီလီကွန်) ချို့တဲ့မှုပြင်ဆင်ပါ။ ရေဖိစီးမှုလျှော့ပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Seed treatment and foliar spray with Mancozeb or a triazole (e.g. Propiconazole) where economically justified; correct soil fertility first.",
+            "myanmar_unicode": "မျိုးစေ့ကုသခြင်းနှင့် Mancozeb သို့မဟုတ် Propiconazole ဖျန်းပါ။ မြေဩဇာ အရင်ပြင်ဆင်ပါ။"
+          },
+          "efficacy_percent": {
+            "min": 50,
+            "max": 75,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "seed treatment + early symptom stage",
+          "resistance_risk": "low-moderate"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "warm humid + nutrient-stress heuristic",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-PWKB-BROWNSPOT",
+        "title": "Brown spot on rice: Bipolaris oryzae - Plantwise Plus Knowledge Bank",
+        "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20167800102",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-106",
+    "names": {
+      "english": "Maize Downy Mildew",
+      "myanmar_unicode": "ပြောင်းညှင်းမှိုရောဂါ",
+      "scientific_name": "Peronosclerospora sorghi",
+      "local_names": [
+        "sorghum downy mildew"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "other",
+      "family": "Peronosporaceae (oomycete)"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-005",
+        "susceptibility": "high",
+        "risk_growth_stage": "seedling (systemic infection up to ~3-4 weeks after emergence)"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Chlorotic streaks/stripes on younger leaves, stunting, and a white downy fungal growth on the underside of leaves; systemically infected plants may be white, malformed and sterile.",
+        "myanmar_unicode": "အရွက်ငယ်များတွင် အဝါရောင်အစင်းများ၊ ပင်ပုခြင်းနှင့် အရွက်အောက်ဘက်တွင် အဖြူရောင်မှိုနုထွက်ခြင်း ဖြစ်သည်။ ရောဂါပြင်းပင်များ ဖြူဖျော့၍ စေ့မဝင်ပါ။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 21,
+        "max": 33
+      },
+      "leaf_wetness_hours": {
+        "min": 6,
+        "unit": "hours",
+        "quality_flag": "E"
+      },
+      "humidity_threshold": {
+        "min": 90,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "rainfall_dependency": "high; warm, very humid weather with free moisture / heavy dew favours sporulation and seedling infection"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "oospores in soil/debris and sporangia from infected plants and alternate hosts (sorghum, grasses)",
+      "latent_period_days": {
+        "min": 7,
+        "max": 14,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "primarily systemic seedling infection; some secondary local spread"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": true,
+      "soil_borne": true,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Use resistant hybrids; metalaxyl seed treatment; rogue infected plants early; avoid sowing near infected sorghum; deep ploughing of debris; crop rotation.",
+        "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ။ Metalaxyl ဖြင့် မျိုးစေ့ကုသပါ။ ရောဂါရအပင်များ စောစီးဖယ်ပါ။ အလှည့်ကျစိုက်ပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Metalaxyl seed dressing plus foliar sprays at ~10 and 40 days after emergence; phosphonic acid (e.g. Aliette) foliar spray ~20 days after sowing.",
+            "myanmar_unicode": "Metalaxyl မျိုးစေ့ကုသပြီး အပင်ပေါက်ပြီး ၁၀ ရက်နှင့် ၄၀ ရက်တွင် ဖျန်းပါ။"
+          },
+          "efficacy_percent": {
+            "min": 70,
+            "max": 95,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "seed treatment + early seedling stage",
+          "resistance_risk": "moderate (metalaxyl)"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "seedling-stage humidity/dew heuristic",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-PWKB-DM",
+        "title": "Peronosclerospora sorghi (sorghum downy mildew) - Plantwise Plus Knowledge Bank",
+        "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.species.44643",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-107",
+    "names": {
+      "english": "Maize Northern Leaf Blight (Turcicum Leaf Blight)",
+      "myanmar_unicode": "ပြောင်းအရွက်ခြောက်ရောဂါ",
+      "scientific_name": "Exserohilum turcicum (Setosphaeria turcica)",
+      "local_names": [
+        "NLB",
+        "Turcicum leaf blight"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Pleosporaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-005",
+        "susceptibility": "high",
+        "risk_growth_stage": "vegetative to silking (lesions on lower leaves spread upward)"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Long, elliptical, cigar-shaped grey-green to tan necrotic lesions on leaves that enlarge and coalesce, scorching foliage; lesions begin on lower leaves and move up the plant.",
+        "myanmar_unicode": "အရွက်ပေါ်တွင် ဆေးလိပ်ပုံ ရှည်လျား မီးခိုးအစိမ်း မှ အညိုဖျော့ ခြောက်သွေ့အကွက်များ ပေါ်ပြီး ပေါင်းစပ်ကာ အရွက်များ ခြောက်သွားသည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 17,
+        "max": 28
+      },
+      "leaf_wetness_hours": {
+        "min": 6,
+        "unit": "hours",
+        "quality_flag": "E"
+      },
+      "humidity_threshold": {
+        "min": 70,
+        "unit": "percent",
+        "quality_flag": "V"
+      },
+      "rainfall_dependency": "high; moderate temperatures (20-28C) with high humidity (70-95%) and prolonged leaf wetness favour infection"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "conidia and mycelium on infected maize debris",
+      "latent_period_days": {
+        "min": 7,
+        "max": 12,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "polycyclic"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": false,
+      "soil_borne": true,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Grow resistant hybrids (Ht genes); crop rotation; plough under infected residue; balanced fertility; avoid continuous maize.",
+        "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ။ အလှည့်ကျစိုက်ပါ။ ရောဂါရှိ အကြွင်းအကျန်များ မြှုပ်နှံပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Foliar fungicide (Mancozeb, or a strobilurin+triazole) from early lesion appearance, especially before tasseling on susceptible hybrids.",
+            "myanmar_unicode": "အကွက်စတွေ့ချိန်တွင် Mancozeb သို့မဟုတ် triazole ဖျန်းပါ။"
+          },
+          "efficacy_percent": {
+            "min": 60,
+            "max": 80,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "early lesion stage / before tasseling",
+          "resistance_risk": "moderate (strobilurins)"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "humid + moderate-temperature leaf-wetness heuristic",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CORTEVA-NLB",
+        "title": "Northern leaf blight | Maize Disease Management - Corteva",
+        "url": "https://www.corteva.com/uk/tools-and-advice/disease-management/northern-leaf-blight.html",
+        "source_tier": 4,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-ETURC-TEMP",
+        "title": "Temperature Adaptation of Exserohilum turcicum Isolates (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7913211/",
+        "source_tier": 5,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-108",
+    "names": {
+      "english": "Late Blight (Potato & Tomato)",
+      "myanmar_unicode": "နှောင်းပိုးကျရောဂါ",
+      "scientific_name": "Phytophthora infestans",
+      "local_names": [
+        "potato blight",
+        "tomato late blight"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "other",
+      "family": "Peronosporaceae (oomycete)"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-014",
+        "susceptibility": "high",
+        "risk_growth_stage": "canopy development to tuber bulking"
+      },
+      {
+        "crop_id": "CRP-042",
+        "susceptibility": "high",
+        "risk_growth_stage": "vegetative to fruiting"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Water-soaked dark green to brown-black lesions on leaf tips/margins, rapidly enlarging; white fuzzy sporulation on leaf undersides in humid conditions; brown stem lesions; firm brown rot on tubers/fruit. Whole fields can be defoliated within 3 weeks.",
+        "myanmar_unicode": "အရွက်ထိပ်/အနားတွင် ရေစိုညိုနက်အကွက်များ လျင်မြန်စွာပျံ့ပြီး အရွက်အောက်တွင် အဖြူရောင်မှိုနုထွက်သည်။ ဥ/အသီးများ ညိုပုပ်သည်။ သုံးပတ်အတွင်း လယ်တစ်ကွင်းလုံး ပျက်စီးနိုင်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 10,
+        "max": 27
+      },
+      "leaf_wetness_hours": {
+        "min": 10,
+        "unit": "hours",
+        "quality_flag": "V"
+      },
+      "humidity_threshold": {
+        "min": 90,
+        "unit": "percent",
+        "quality_flag": "V"
+      },
+      "rainfall_dependency": "very high; cool moist weather, dew, fog and rain with RH >90% drive explosive epidemics"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "infected seed tubers, volunteer plants, cull piles; sporangia spread by wind and rain",
+      "latent_period_days": {
+        "min": 3,
+        "max": 7,
+        "unit": "days",
+        "quality_flag": "V"
+      },
+      "cycles_per_season": "polycyclic; very rapid (new cycle every ~5 days in cool wet weather)"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": true,
+      "soil_borne": false,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Plant certified disease-free seed tubers and resistant varieties; destroy cull piles and volunteers; ensure good airflow; avoid overhead irrigation; preventive fungicide schedule under forecast risk.",
+        "myanmar_unicode": "ရောဂါကင်းသော မျိုးဥနှင့် ခံနိုင်ရည်ရှိမျိုးသုံးပါ။ ပစ်ထားသောအဟောင်းပုံများ ဖျက်ပါ။ အပေါ်စီးရေဖျန်းခြင်းရှောင်ပါ။ အန္တရာယ်ရှိချိန် ကြိုတင်ဖျန်းပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Preventive protectant fungicides (Mancozeb, chlorothalonil) every 7-10 days, tightening to 5-7 days in cool wet weather; systemic/translaminar products (e.g. cymoxanil, mandipropamid) under high pressure. Avoid sole reliance on metalaxyl due to widespread resistance.",
+            "myanmar_unicode": "Mancozeb ကဲ့သို့ ကာကွယ်ဆေးကို ၇-၁၀ ရက်ခြား ဖျန်းပါ။ စိုစွတ်အေးချိန် ၅-၇ ရက်ခြားဖျန်းပါ။ Metalaxyl တစ်မျိုးတည်း မမှီခိုပါနှင့်။"
+          },
+          "efficacy_percent": {
+            "min": 70,
+            "max": 95,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "preventive, before/at first risk period",
+          "resistance_risk": "high (metalaxyl/phenylamides)"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "BLIGHTSIM / Smith period / temperature-humidity DSS",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-UCIPM-LB",
+        "title": "Late Blight / Potato - UC IPM Pest Management Guidelines",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/late-blight/",
+        "source_tier": 4,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-BLIGHTSIM",
+        "title": "BLIGHTSIM: late blight model with temperature and humidity (PMC)",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7459445/",
+        "source_tier": 5,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-109",
+    "names": {
+      "english": "Early Blight (Tomato & Potato)",
+      "myanmar_unicode": "စောပိုးကျရောဂါ",
+      "scientific_name": "Alternaria solani",
+      "local_names": [
+        "target spot",
+        "Alternaria blight"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Pleosporaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-042",
+        "susceptibility": "high",
+        "risk_growth_stage": "after fruit set / plant maturity, stressed plants"
+      },
+      {
+        "crop_id": "CRP-014",
+        "susceptibility": "medium",
+        "risk_growth_stage": "tuber bulking to senescence"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Dark brown to black angular leaf spots with characteristic concentric rings (target-board pattern) and yellow halo, usually starting on older lower leaves; sunken leathery lesions on fruit near the stem; stem lesions.",
+        "myanmar_unicode": "အောက်ခြေအိုရွက်များမှစ၍ စက်ဝိုင်းအလွှာများ (ပစ်မှတ်ပုံ) နှင့် အဝါရောင်ဝန်းပါသော ညိုနက် ထောင့်ကွက်များ ပေါ်လာသည်။ အသီးတွင် ချိုင့်နက်အကွက်များ ဖြစ်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 15,
+        "max": 30
+      },
+      "leaf_wetness_hours": {
+        "min": 6,
+        "unit": "hours",
+        "quality_flag": "E"
+      },
+      "humidity_threshold": {
+        "min": 80,
+        "unit": "percent",
+        "quality_flag": "V"
+      },
+      "rainfall_dependency": "moderate; warm weather with heavy dew, alternating wet-dry periods, and nitrogen-stressed/aging plants favour disease"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "conidia and mycelium overwintering in infected crop residue, soil, seed and volunteers",
+      "latent_period_days": {
+        "min": 3,
+        "max": 6,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "polycyclic"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": true,
+      "soil_borne": true,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Use resistant cultivars; crop rotation; remove/bury residue; mulch and drip irrigate to keep foliage dry; adequate nitrogen and balanced nutrition; stake plants for airflow.",
+        "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ။ အလှည့်ကျစိုက်ပါ။ အကြွင်းအကျန်ဖယ်ပါ။ မြေဖုံးနှင့် စက်ရေသွင်းသုံးပါ။ မြေဩဇာမျှတအောင်ထည့်ပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Protectant fungicides (Mancozeb, chlorothalonil) or copper for organic; alternate with translaminar products (e.g. azoxystrobin, difenoconazole) on a 7-10 day schedule from first symptoms.",
+            "myanmar_unicode": "Mancozeb/copper ကာကွယ်ဆေး သို့မဟုတ် azoxystrobin/difenoconazole ကို ၇-၁၀ ရက်ခြား ဖျန်းပါ။"
+          },
+          "efficacy_percent": {
+            "min": 60,
+            "max": 85,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "from first symptoms, repeat",
+          "resistance_risk": "moderate (QoI strobilurins)"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "TOM-CAST / P-Day disease severity value model",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-UMN-EB",
+        "title": "Early blight in tomato and potato - UMN Extension",
+        "url": "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato",
+        "source_tier": 4,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "DIS-110",
+    "names": {
+      "english": "Anthracnose (Chili & Mango)",
+      "myanmar_unicode": "အသီးပုပ်ရောဂါ (အန်သရက်နို့စ်)",
+      "scientific_name": "Colletotrichum gloeosporioides / C. acutatum / C. capsici",
+      "local_names": [
+        "fruit rot",
+        "die-back",
+        "ripe rot"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Glomerellaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-041",
+        "susceptibility": "high",
+        "risk_growth_stage": "fruit development to ripening"
+      },
+      {
+        "crop_id": "CRP-025",
+        "susceptibility": "high",
+        "risk_growth_stage": "flowering, fruit set and postharvest ripening"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Sunken, circular dark lesions with concentric rings of pink-orange spore masses on fruit; on mango, black spots on leaves, blossom blight, twig die-back and tear-stain streaks on fruit; ripening fruit develops spreading rot.",
+        "myanmar_unicode": "အသီးပေါ်တွင် ချိုင့်ဝင်သော ဝိုင်းပုံ ညိုနက်အကွက်များနှင့် ပန်းရောင်-လိမ္မော်ရောင် မှိုမှုန့်အလွှာများ ပေါ်သည်။ သရက်တွင် အရွက်အမည်းကွက်၊ ပန်းခြောက်နှင့် အကိုင်းသေခြင်း ဖြစ်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25,
+        "max": 30
+      },
+      "leaf_wetness_hours": {
+        "min": 12,
+        "unit": "hours",
+        "quality_flag": "E"
+      },
+      "humidity_threshold": {
+        "min": 90,
+        "unit": "percent",
+        "quality_flag": "V"
+      },
+      "rainfall_dependency": "high; warm wet weather with RH >90% and frequent rain during flowering/fruit set is ideal; latent (quiescent) infections express at ripening"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "conidia in infected plant debris, mummified fruit, twigs and seed; rain-splash dispersed",
+      "latent_period_days": {
+        "min": 4,
+        "max": 9,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "polycyclic; with quiescent infections until fruit ripening"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": true,
+      "soil_borne": false,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Use clean/treated seed and healthy planting material; prune for airflow; remove mummified fruit and infected debris; resistant chili varieties; harvest before over-ripening; postharvest hot-water treatment for mango.",
+        "myanmar_unicode": "သန့်စင်မျိုးစေ့သုံးပါ။ လေဝင်လေထွက်ကောင်းအောင် ကိုင်းဖြတ်ပါ။ ရောဂါရအသီးအကြွင်းများ ဖယ်ပါ။ သရက်အတွက် ရိတ်ပြီး ရေနွေးဖြင့်ကုသပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Protectant (Mancozeb, copper) and systemic (azoxystrobin, difenoconazole, carbendazim) fungicide sprays from flowering through fruit development; postharvest hot water (mango).",
+            "myanmar_unicode": "ပန်းပွင့်ချိန်မှ အသီးကြီးချိန်အထိ Mancozeb/azoxystrobin/difenoconazole ဖျန်းပါ။"
+          },
+          "efficacy_percent": {
+            "min": 60,
+            "max": 85,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "flowering and fruit-set, repeat through fruiting",
+          "resistance_risk": "moderate-high (benzimidazoles, QoI)"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "warm + wet flowering/fruiting period heuristic",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CHILLI-ANTH",
+        "title": "Chilli Anthracnose: The Epidemiology and Management (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5044472/",
+        "source_tier": 5,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-MANGO-ANTH",
+        "title": "Mango anthracnose disease: current situation and future research - Frontiers",
+        "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1168203/full",
+        "source_tier": 5,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-111",
+    "names": {
+      "english": "Powdery Mildew",
+      "myanmar_unicode": "မှိုဖြူရောဂါ",
+      "scientific_name": "Erysiphe / Leveillula / Podosphaera / Oidium spp.",
+      "local_names": [
+        "white mildew"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Erysiphaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-041",
+        "susceptibility": "medium",
+        "risk_growth_stage": "vegetative to flowering"
+      },
+      {
+        "crop_id": "CRP-042",
+        "susceptibility": "medium",
+        "risk_growth_stage": "vegetative to fruiting"
+      },
+      {
+        "crop_id": "CRP-023",
+        "susceptibility": "medium",
+        "risk_growth_stage": "vegetative to podding"
+      },
+      {
+        "crop_id": "CRP-025",
+        "susceptibility": "high",
+        "risk_growth_stage": "flowering panicle and young fruit"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "White to greyish powdery fungal growth on upper (and sometimes lower) leaf surfaces, shoots and flowers; affected leaves yellow, curl and drop; on mango, white powder coats panicles causing flower/fruit drop.",
+        "myanmar_unicode": "အရွက်အပေါ်ပိုင်းတွင် အဖြူ-မီးခိုးရောင် မှုန့်မှိုအလွှာ ဖုံးလွှမ်းသည်။ အရွက်များ ဝါ၍ ကွေးကာ ကြွေကျသည်။ သရက်ပန်းများ ကြွေကျစေသည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 15,
+        "max": 28
+      },
+      "leaf_wetness_hours": {
+        "min": 0,
+        "unit": "hours",
+        "quality_flag": "V"
+      },
+      "humidity_threshold": {
+        "min": 70,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "rainfall_dependency": "low; unusual among fungi - free water is NOT required for germination; favoured by warm days, cool nights, high ambient humidity but dry leaf surfaces; heavy rain suppresses it"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "conidia and cleistothecia/chasmothecia on host residue and perennial hosts",
+      "latent_period_days": {
+        "min": 3,
+        "max": 7,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "polycyclic; rapid"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": false,
+      "soil_borne": false,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Plant resistant cultivars; ensure spacing and airflow; avoid excess nitrogen; remove infected debris; preventive sulfur or potassium bicarbonate; neem oil.",
+        "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ။ လေဝင်လေထွက်ကောင်းအောင် ကွာအောင်စိုက်ပါ။ ကန့်ဆေး သို့မဟုတ် တမာဆီ ကြိုတင်ဖျန်းပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Sulfur or potassium bicarbonate (best applied preventively, before symptoms); systemic fungicides (e.g. triadimefon, myclobutanil, difenoconazole) under pressure; neem oil.",
+            "myanmar_unicode": "ကန့်ဆေး/ပိုတက်ဆီယမ်ဘိုက်ကာဗွန်နိတ် ကို ရောဂါမတွေ့မီ ကြိုတင်ဖျန်းပါ။ ပြင်းထန်ပါက triazole ဖျန်းပါ။"
+          },
+          "efficacy_percent": {
+            "min": 70,
+            "max": 90,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "preventive / at first symptoms",
+          "resistance_risk": "moderate-high (DMI, QoI)"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "warm-day/cool-night + dry-leaf humidity heuristic",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-UCIPM-PM",
+        "title": "Powdery Mildew on Vegetables - UC IPM",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/powdery-mildew-on-vegetables/",
+        "source_tier": 4,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-112",
+    "names": {
+      "english": "Sesame Phyllody",
+      "myanmar_unicode": "နှမ်းပန်းရွက်ပြောင်းရောဂါ",
+      "scientific_name": "Candidatus Phytoplasma asteris (16SrI / 16SrII group)",
+      "local_names": [
+        "sesame witches' broom",
+        "little leaf"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "phytoplasma",
+      "family": "Acholeplasmataceae (Candidatus Phytoplasma)"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-010",
+        "susceptibility": "high",
+        "risk_growth_stage": "vegetative to flowering"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Floral parts transform into green leafy structures (phyllody/virescence); flower sterility; little-leaf and witches'-broom shoot proliferation; capsules malformed, split open or replaced by leafy shoots; yellowing.",
+        "myanmar_unicode": "ပန်းပွင့်များ အစိမ်းရောင်အရွက်အဖြစ် ပြောင်းလဲခြင်း (ဖီးလော်ဒီ)၊ ပန်းမသီးခြင်း၊ ရွက်ငယ်ထွက်ခြင်း၊ ကိုင်းနုပွားများထွက်ခြင်းနှင့် တောင့်များ ကွဲအက်ခြင်း ဖြစ်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25,
+        "max": 35
+      },
+      "humidity_threshold": {
+        "min": 0,
+        "unit": "percent",
+        "quality_flag": "U"
+      },
+      "rainfall_dependency": "indirect; disease incidence tracks leafhopper vector population, which rises in warm dry weather"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "phytoplasma in infected plants and weed reservoirs; acquired and transmitted persistently by leafhoppers",
+      "latent_period_days": {
+        "min": 14,
+        "max": 30,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "depends on vector activity; secondary spread within season"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [
+        "PST-111"
+      ],
+      "seed_borne": false,
+      "soil_borne": false,
+      "splash_wind": false
+    },
+    "prevention": [
+      {
+        "english": "Rogue infected plants early; control leafhopper vectors (Orosius albicinctus, Hishimonas phycitis); remove weed reservoirs; adjust sowing time to avoid peak vector; use tolerant lines.",
+        "myanmar_unicode": "ရောဂါရအပင်များ စောစီးဖယ်ရှားပါ။ ပိုးဟပ်ကောင်ဖျက်များ ထိန်းချုပ်ပါ။ ပေါင်းပင်များ ရှင်းပါ။ ပိုးများသောအချိန် ရှောင်ပြီးစိုက်ပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "No cure for infected plants; manage by vector (leafhopper) control with insecticides (e.g. imidacloprid) and roguing; tetracycline gives only temporary remission and is not field-practical.",
+            "myanmar_unicode": "ရောဂါရအပင်ကို ကုသ၍မရ။ ပိုးဟပ်ကောင်ကို imidacloprid ဖြင့်ထိန်းခြင်းနှင့် ရောဂါရအပင်ဖယ်ခြင်းဖြင့်သာ စီမံပါ။"
+          },
+          "efficacy_percent": {
+            "min": 0,
+            "max": 0,
+            "unit": "percent",
+            "quality_flag": "U"
+          },
+          "timing_window": "preventive vector control from early vegetative stage",
+          "resistance_risk": "n/a"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "leafhopper population + weather (ARIMAX-type) model",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-MM-PHYLLODY",
+        "title": "Phyllody Phytoplasma infecting Sesame (Sesamum indicum) in Myanmar",
+        "url": "https://www.researchgate.net/publication/262552063_Phyllody_Phytoplasma_infecting_Sesame_Sesamum_indicum_in_Myanmar",
+        "source_tier": 5,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-PHYLLODY-REV",
+        "title": "Comprehensive review on sesame phyllody, vectors and management - Plant Science Today",
+        "url": "https://horizonepublishing.com/journals/index.php/PST/article/view/9473",
+        "source_tier": 5,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-113",
+    "names": {
+      "english": "Sesame Charcoal Rot / Root Rot",
+      "myanmar_unicode": "နှမ်းအမြစ်ပုပ်ရောဂါ (မီးသွေးပုပ်)",
+      "scientific_name": "Macrophomina phaseolina",
+      "local_names": [
+        "charcoal rot",
+        "stem and root rot",
+        "ash stem blight"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Botryosphaeriaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-010",
+        "susceptibility": "high",
+        "risk_growth_stage": "flowering to maturity, worse under heat and drought stress"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Sudden wilting; dark brown to black lesions on stem base and roots; shredded/ashy bark with numerous tiny black microsclerotia under epidermis (charcoal dusting); pre-emergence seed rot and seedling damping-off; premature drying.",
+        "myanmar_unicode": "ရုတ်တရက်ညှိုးနွမ်းခြင်း၊ ပင်ခြေနှင့်အမြစ်တွင် ညိုနက်အကွက်များ၊ အခေါက်ပြာကျ၍ အောက်တွင် မီးသွေးအမည်း မှိုဥငယ်များ ပြည့်နှက်နေခြင်း၊ မကြီးထွားမီ ပျက်စီးခြောက်သွေ့ခြင်း ဖြစ်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 28,
+        "max": 38
+      },
+      "humidity_threshold": {
+        "min": 0,
+        "unit": "percent",
+        "quality_flag": "U"
+      },
+      "rainfall_dependency": "low; strongly favoured by high soil temperature and drought / moisture stress at flowering-maturity"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "microsclerotia surviving in soil and crop debris and on seed (persist for years)",
+      "latent_period_days": {
+        "min": 7,
+        "max": 20,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "primarily monocyclic from soil inoculum"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": true,
+      "soil_borne": true,
+      "splash_wind": false
+    },
+    "prevention": [
+      {
+        "english": "Use clean/tolerant seed and treat seed; avoid moisture/heat stress (timely irrigation); crop rotation with non-hosts; soil solarization; organic amendments and Trichoderma; avoid late sowing.",
+        "myanmar_unicode": "သန့်စင်/ကုသပြီးမျိုးစေ့သုံးပါ။ ရေဖိစီးမှုရှောင်ရန် အချိန်မီ ရေပေးပါ။ အလှည့်ကျစိုက်ပါ။ မြေနေပူကင်ဆေးခြင်းနှင့် Trichoderma သုံးပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Seed treatment with carbendazim or Trichoderma; soil solarization combined with Trichoderma/organic amendments markedly reduces incidence; no strong curative for established root infection.",
+            "myanmar_unicode": "Carbendazim သို့မဟုတ် Trichoderma ဖြင့် မျိုးစေ့ကုသပါ။ မြေနေပူကင်ဆေးခြင်းနှင့် Trichoderma ပေါင်းသုံးပါ။"
+          },
+          "efficacy_percent": {
+            "min": 60,
+            "max": 91,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "seed treatment + pre-sowing soil management",
+          "resistance_risk": "moderate"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "high soil-temperature + drought-stress heuristic",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-SESAME-CR",
+        "title": "Management of Sesame Charcoal Rot caused by Macrophomina phaseolina",
+        "url": "https://www.researchgate.net/publication/275335333_Management_of_Sesame_Sesamum_indicum_L_Charcoal_Rot_Caused_by_Macrophomina_phaseolina_Tassi_Goid_through_the_Application_of_Different_Control_Measure",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "DIS-114",
+    "names": {
+      "english": "Groundnut Leaf Spot (Tikka Disease)",
+      "myanmar_unicode": "မြေပဲအရွက်ကွက်ရောဂါ (တစ်ကာ)",
+      "scientific_name": "Passalora arachidicola (Cercospora arachidicola) & Nothopassalora personata (Cercosporidium personatum)",
+      "local_names": [
+        "tikka",
+        "early leaf spot",
+        "late leaf spot"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Mycosphaerellaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-011",
+        "susceptibility": "high",
+        "risk_growth_stage": "from ~30 days after sowing through pod fill (lower leaves first)"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Early leaf spot: dark brown circular spots with yellow halo on upper leaf surface (lower leaves first). Late leaf spot: darker, nearly black spots on the lower surface with little/no halo. Severe spotting causes heavy defoliation and yield loss.",
+        "myanmar_unicode": "စောအရွက်ကွက်: အရွက်အပေါ်ဘက်တွင် အဝါရောင်ဝန်းပါသော ညိုနက်ဝိုင်းကွက်များ။ နှောင်းအရွက်ကွက်: အရွက်အောက်ဘက်တွင် ပိုမည်းသောအကွက်များ။ ပြင်းထန်ပါက အရွက်များ ကြွေကျသည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 20,
+        "max": 30
+      },
+      "leaf_wetness_hours": {
+        "min": 10,
+        "unit": "hours",
+        "quality_flag": "E"
+      },
+      "humidity_threshold": {
+        "min": 85,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "rainfall_dependency": "high; warm humid weather with prolonged leaf wetness/dew and frequent rain favour spotting"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "conidia on infected crop debris and volunteer groundnut; rain/wind dispersed",
+      "latent_period_days": {
+        "min": 10,
+        "max": 14,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "polycyclic"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": false,
+      "soil_borne": true,
+      "splash_wind": true
+    },
+    "prevention": [
+      {
+        "english": "Grow resistant/tolerant varieties; crop rotation; remove and destroy crop debris; deep ploughing; balanced nutrition; timely sowing; carbendazim seed treatment.",
+        "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ။ အလှည့်ကျစိုက်ပါ။ ရောဂါရှိ အကြွင်းအကျန်များ ဖျက်ဆီးပါ။ Carbendazim ဖြင့် မျိုးစေ့ကုသပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "Foliar fungicide - Mancozeb, carbendazim, hexaconazole, tebuconazole or propiconazole - from first spots, repeated at 10-15 day intervals; carbendazim seed treatment gives >75% control.",
+            "myanmar_unicode": "အကွက်စတွေ့ချိန်မှ Mancozeb/Tebuconazole/Propiconazole ကို ၁၀-၁၅ ရက်ခြား ဖျန်းပါ။"
+          },
+          "efficacy_percent": {
+            "min": 70,
+            "max": 85,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "first symptoms, repeat",
+          "resistance_risk": "moderate (carbendazim, DMI)"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "leaf-wetness + temperature leaf-spot advisory (e.g. rule-based DSV)",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-GNUT-TIKKA",
+        "title": "Management of Cercospora Leaf Spot of Groundnut through Systemic Fungicides",
+        "url": "https://www.researchgate.net/publication/308076754_Management_of_Cercospora_Leaf_Spot_of_Groundnut_Cercospora_Arachidicola_Cercosporidium_Personatum_Through_the_use_of_Systemic_Fungicides",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "DIS-115",
+    "names": {
+      "english": "Chickpea Fusarium Wilt",
+      "myanmar_unicode": "ကုလားပဲ ဖူဆာရီယမ်ညှိုးရောဂါ",
+      "scientific_name": "Fusarium oxysporum f. sp. ciceris",
+      "local_names": [
+        "chickpea wilt",
+        "gram wilt"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Nectriaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-023",
+        "susceptibility": "high",
+        "risk_growth_stage": "seedling (early wilt) and flowering/podding (late wilt)"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Drooping, yellowing and wilting of leaves; whole plant or single side collapses; internal browning/discoloration of root and stem vascular tissue (xylem); seedling death in early wilt. Up to 100% loss in heavily infested fields.",
+        "myanmar_unicode": "အရွက်များ ငိုက်စိုက်ကျ၍ ဝါကာ ညှိုးနွမ်းခြင်း၊ တစ်ပင်လုံး သို့မဟုတ် တစ်ဖက်ပြိုလဲခြင်း၊ အမြစ်နှင့်ပင်စည်အတွင်း ရေပို့ကြောများ ညိုပြောင်းခြင်း ဖြစ်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 22,
+        "max": 30
+      },
+      "humidity_threshold": {
+        "min": 0,
+        "unit": "percent",
+        "quality_flag": "U"
+      },
+      "rainfall_dependency": "low; soil-borne; favoured by warm soil (~25C) and moderate soil moisture; worse on early sowing in warm soils"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "chlamydospores in soil and infected debris; survives in soil for several years; seed-borne",
+      "latent_period_days": {
+        "min": 14,
+        "max": 25,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "monocyclic (single soil infection per crop)"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": true,
+      "soil_borne": true,
+      "splash_wind": false
+    },
+    "prevention": [
+      {
+        "english": "Grow resistant varieties (the main control); use certified pathogen-free seed; long crop rotation; adjust sowing date (later/cooler sowing reduces wilt); soil solarization; deep summer ploughing.",
+        "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ (အဓိက)။ ရောဂါကင်းမျိုးစေ့သုံးပါ။ ရှည်ကြာသော အလှည့်ကျစိုက်ပါ။ စိုက်ချိန်ညှိပါ။ မြေနေပူကင်ဆေးပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "No effective curative for infected plants; seed treatment with carbendazim + Trichoderma reduces seedling infection; biocontrol (Trichoderma, Pseudomonas) as soil/seed treatment.",
+            "myanmar_unicode": "ရောဂါရအပင် ကုသ၍မရ။ Carbendazim + Trichoderma ဖြင့် မျိုးစေ့ကုသခြင်းဖြင့် ပျိုးပင်ကူးစက်မှု လျှော့နိုင်သည်။"
+          },
+          "efficacy_percent": {
+            "min": 40,
+            "max": 70,
+            "unit": "percent",
+            "quality_flag": "E"
+          },
+          "timing_window": "seed treatment before sowing",
+          "resistance_risk": "moderate"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "soil-temperature + inoculum-density risk index",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CABI-FOC",
+        "title": "Fusarium oxysporum f.sp. ciceris (Fusarium wilt of chickpea) - CABI Compendium",
+        "url": "https://www.cabidigitallibrary.org/doi/abs/10.1079/cabicompendium.24627",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-116",
+    "names": {
+      "english": "Banana Panama Wilt (Fusarium Wilt)",
+      "myanmar_unicode": "ငှက်ပျော ဖူဆာရီယမ်ညှိုးရောဂါ (ပနားမားညှိုး)",
+      "scientific_name": "Fusarium oxysporum f. sp. cubense (incl. Tropical Race 4)",
+      "local_names": [
+        "Panama disease",
+        "Fusarium wilt of banana",
+        "TR4"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": "Nectriaceae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-024",
+        "susceptibility": "high",
+        "risk_growth_stage": "all stages; symptoms most visible from late vegetative to bunching"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Progressive yellowing of older leaves (blades and petioles) that collapse and hang dead around the pseudostem like a skirt; longitudinal splitting of the pseudostem base; internal vascular discoloration (yellow to reddish-brown/black streaks); eventual plant death.",
+        "myanmar_unicode": "အောက်ခြေအိုရွက်များ တဖြည်းဖြည်းဝါ၍ ပြိုကျကာ ပင်စည်ပတ်လည် ထီးဖွင့်သကဲ့သို့ တွဲလောင်းသေဆုံးခြင်း၊ ပင်စည်ခြေ ဒေါင်လိုက်ကွဲခြင်းနှင့် အတွင်းပိုက်များ ညိုနီ-အမည်းရောင် ပြောင်းခြင်း ဖြစ်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25,
+        "max": 32
+      },
+      "humidity_threshold": {
+        "min": 0,
+        "unit": "percent",
+        "quality_flag": "U"
+      },
+      "rainfall_dependency": "low; soil-borne root infection; spread by infected planting material, soil, water and equipment rather than weather"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "chlamydospores in soil that survive 30+ years; infected suckers/rhizomes; contaminated soil, water and tools",
+      "latent_period_days": {
+        "min": 30,
+        "max": 90,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "monocyclic per plant; long-term soil persistence"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [],
+      "seed_borne": false,
+      "soil_borne": true,
+      "splash_wind": false
+    },
+    "prevention": [
+      {
+        "english": "Use clean tissue-cultured planting material and resistant cultivars (esp. against TR4); strict farm biosecurity (clean tools, footwear, restrict soil/water movement); avoid moving infected suckers; destroy and isolate infected mats; good drainage.",
+        "myanmar_unicode": "ရောဂါကင်း တစ်ရှူးကယ်ချာ ပျိုးပင်နှင့် ခံနိုင်ရည်ရှိမျိုးသုံးပါ။ ဇီဝလုံခြုံရေး တင်းကြပ်ပါ (ကိရိယာ၊ ဖိနပ်သန့်ရှင်းရေး)။ ရောဂါရအပင်များ ဖျက်ဆီးပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "No effective curative chemical/cure once a plant is infected; management is preventive (resistant cultivars, biosecurity, quarantine, removing infected plants). Soil cannot be economically disinfested.",
+            "myanmar_unicode": "ရောဂါရပြီးသော အပင်ကို ကုသ၍မရ။ ခံနိုင်ရည်ရှိမျိုး၊ ဇီဝလုံခြုံရေးနှင့် ရောဂါရအပင်ဖယ်ရှားခြင်းဖြင့်သာ ကာကွယ်ပါ။"
+          },
+          "efficacy_percent": {
+            "min": 0,
+            "max": 0,
+            "unit": "percent",
+            "quality_flag": "U"
+          },
+          "timing_window": "preventive only",
+          "resistance_risk": "n/a"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "not weather-based; inoculum presence + cultivar susceptibility risk mapping",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-PWKB-FOC",
+        "title": "Fusarium oxysporum f.sp. cubense (Panama disease) - Plantwise Plus Knowledge Bank",
+        "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.species.24621",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-FOC-EPI",
+        "title": "The Epidemiology of Fusarium Wilt of Banana - Frontiers in Plant Science",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01395/full",
+        "source_tier": 5,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-117",
+    "names": {
+      "english": "Citrus Greening (Huanglongbing)",
+      "myanmar_unicode": "လိမ္မော် HLB (အစိမ်းရောင်ရောဂါ)",
+      "scientific_name": "Candidatus Liberibacter asiaticus",
+      "local_names": [
+        "HLB",
+        "huanglongbing",
+        "yellow dragon disease",
+        "citrus greening"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "bacterial",
+      "family": "Rhizobiaceae (Candidatus Liberibacter)"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-052",
+        "susceptibility": "high",
+        "risk_growth_stage": "all stages; young flush most attractive to vector"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Blotchy asymmetric leaf mottling/yellowing (not following the midrib), yellow shoots, corky/raised veins; lopsided, small, bitter fruit that stays green at the bottom with aborted dark seeds; twig dieback and decline; eventual tree death.",
+        "myanmar_unicode": "အရွက်များ မညီညာ အဝါစက်ကွက်ထခြင်း (အလယ်ကြောမလိုက်)၊ အကိုင်းဝါခြင်း၊ အသီးငယ်စောင်း၍ ခါး၍ အောက်ခြေစိမ်းနေခြင်း၊ မျိုးစေ့ပျက်ခြင်းနှင့် အကိုင်းသေ၍ အပင်ဆုတ်ယုတ်ခြင်း ဖြစ်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25,
+        "max": 30
+      },
+      "humidity_threshold": {
+        "min": 0,
+        "unit": "percent",
+        "quality_flag": "U"
+      },
+      "rainfall_dependency": "indirect; depends on Asian citrus psyllid vector activity, which peaks on new flush in warm weather"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "bacteria in infected trees and in viruliferous psyllids; persistent, propagative transmission by psyllid; also via infected budwood/grafting",
+      "latent_period_days": {
+        "min": 90,
+        "max": 365,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "chronic systemic infection; spread tracks vector generations"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [
+        "PST-112"
+      ],
+      "seed_borne": false,
+      "soil_borne": false,
+      "splash_wind": false
+    },
+    "prevention": [
+      {
+        "english": "Plant certified HLB-free nursery stock; aggressively control Asian citrus psyllid (Diaphorina citri) with rotated insecticides and biocontrol (Tamarixia radiata); remove and destroy infected trees promptly; area-wide coordinated management; screen nurseries.",
+        "myanmar_unicode": "ရောဂါကင်း မျိုးပင်သုံးပါ။ စီးထရပ်ဆိုက်လစ်ပိုး (Diaphorina citri) ကို ပြင်းပြင်းထန်ထန် ထိန်းချုပ်ပါ။ ရောဂါရအပင်များ ချက်ချင်းဖျက်ဆီးပါ။ ဒေသတစ်ခုလုံး ပူးပေါင်းစီမံပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "No cure for infected trees; manage by removing infected trees and controlling the psyllid vector (insecticides with rotation to avoid resistance; biocontrol). Antibiotic injections give only partial, temporary suppression.",
+            "myanmar_unicode": "ရောဂါရအပင် ကုသ၍မရ။ ရောဂါရအပင်ဖယ်ရှားခြင်းနှင့် ဆိုက်လစ်ပိုးထိန်းခြင်းဖြင့်သာ စီမံပါ။"
+          },
+          "efficacy_percent": {
+            "min": 0,
+            "max": 0,
+            "unit": "percent",
+            "quality_flag": "U"
+          },
+          "timing_window": "preventive vector control on each flush",
+          "resistance_risk": "high (psyllid insecticide resistance)"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "psyllid population + flush-timing monitoring",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-HLB-ECOL",
+        "title": "Ecological Aspects of Citrus Greening (HLB): Asian Citrus Psyllid (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6681385/",
+        "source_tier": 5,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-HLB-MGMT",
+        "title": "Huanglongbing Pandemic: Current Challenges and Emerging Management Strategies (PMC)",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9824665/",
+        "source_tier": 5,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "DIS-118",
+    "names": {
+      "english": "Chili Leaf Curl Virus Disease",
+      "myanmar_unicode": "ငရုတ် အရွက်ကောက်ဗိုင်းရပ်စ်ရောဂါ",
+      "scientific_name": "Chilli leaf curl virus (ChiLCV, Begomovirus)",
+      "local_names": [
+        "leaf curl",
+        "ChiLCD",
+        "murda complex"
+      ]
+    },
+    "classification": {
+      "pathogen_type": "viral",
+      "family": "Geminiviridae"
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-041",
+        "susceptibility": "high",
+        "risk_growth_stage": "seedling to vegetative (early infection most damaging)"
+      },
+      {
+        "crop_id": "CRP-042",
+        "susceptibility": "medium",
+        "risk_growth_stage": "seedling to vegetative"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Upward curling and crinkling of leaves, vein clearing/banding, leaf size reduction, yellow leaf margins, shortened internodes and petioles, bunchy stunted plants with few or deformed fruit.",
+        "myanmar_unicode": "အရွက်များ အပေါ်သို့ကောက်ကွေး၍ ကြွပ်ခြင်း၊ အကြောကြည်လင်/အစင်းထခြင်း၊ အရွက်ငယ်ခြင်း၊ အကိုင်းကြားတိုခြင်းနှင့် အပင်ပု၍ အသီးနည်း/ပုံပျက်ခြင်း ဖြစ်သည်။"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25,
+        "max": 35
+      },
+      "humidity_threshold": {
+        "min": 0,
+        "unit": "percent",
+        "quality_flag": "U"
+      },
+      "rainfall_dependency": "indirect; depends on whitefly (Bemisia tabaci) vector, abundant year-round in warm dry weather"
+    },
+    "infection_cycle": {
+      "primary_inoculum": "virus in infected crops and weed reservoir hosts; transmitted persistently (circulative) by whitefly Bemisia tabaci",
+      "latent_period_days": {
+        "min": 10,
+        "max": 21,
+        "unit": "days",
+        "quality_flag": "E"
+      },
+      "cycles_per_season": "depends on whitefly population; rapid secondary spread"
+    },
+    "spread_mechanism": {
+      "vector_pest_ids": [
+        "PST-113"
+      ],
+      "seed_borne": false,
+      "soil_borne": false,
+      "splash_wind": false
+    },
+    "prevention": [
+      {
+        "english": "Raise seedlings under 50-60 mesh insect-proof net; use tolerant/resistant varieties; rogue infected plants early; control whitefly vector; remove weed reservoirs; use reflective mulch and border crops.",
+        "myanmar_unicode": "ပျိုးပင်များကို ၅၀-၆၀ မက်ရှ် ပိုးကာဇကာအောက်တွင် ပျိုးပါ။ ခံနိုင်ရည်ရှိမျိုးသုံးပါ။ ရောဂါရအပင်များ စောစီးဖယ်ပါ။ ဗိုလ်ဖလိုင်းပိုးထိန်းပါ။ ပေါင်းပင်များ ရှင်းပါ။"
+      }
+    ],
+    "treatment": {
+      "methods": [
+        {
+          "method": {
+            "english": "No cure for infected plants; manage by controlling whitefly vector (imidacloprid or other rotated insecticides; azadirachtin/neem as dose-dependent support) and roguing. Net nurseries are key.",
+            "myanmar_unicode": "ရောဂါရအပင် ကုသ၍မရ။ ဗိုလ်ဖလိုင်းပိုးကို imidacloprid/တမာဆေး ဖြင့်ထိန်းခြင်းနှင့် ရောဂါရအပင်ဖယ်ခြင်းဖြင့်သာ စီမံပါ။"
+          },
+          "efficacy_percent": {
+            "min": 0,
+            "max": 0,
+            "unit": "percent",
+            "quality_flag": "U"
+          },
+          "timing_window": "preventive vector control from nursery/seedling stage",
+          "resistance_risk": "high (whitefly insecticide resistance)"
+        }
+      ]
+    },
+    "resistant_variety_ids": [],
+    "forecasting_model": "whitefly population + migration/contact-rate epidemic model",
+    "data_quality": {
+      "completeness_score": 0.909,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CHILCV",
+        "title": "An Overview of Chili Leaf Curl Disease: Mechanisms, Impact and Management in Indian Subcontinent (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9277185/",
+        "source_tier": 5,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "DIS-201",
+    "names": {
+      "english": "Sheath Blight",
+      "myanmar_unicode": "စပါးညွှန့်ခြောက်ရောဂါ",
+      "scientific_name": "Rhizoctonia solani"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Oval lesions on sheaths"
+      },
+      {
+        "english": "Sheath rot and decay"
+      },
+      {
+        "english": "Pinhead sclerotia"
+      },
+      {
+        "english": "Browning of lower stems"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 28.0,
+        "max": 32.0
+      },
+      "humidity_threshold": {
+        "min": 95.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-202",
+    "names": {
+      "english": "Rice Tungro Disease",
+      "myanmar_unicode": "စပါးတုန်ဂရိုးရောဂါ",
+      "scientific_name": "Rice tungro spherical virus + Rice tungro bacilliform virus"
+    },
+    "classification": {
+      "pathogen_type": "viral",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Yellow-orange discoloration"
+      },
+      {
+        "english": "Stunting"
+      },
+      {
+        "english": "Reduced tillering"
+      },
+      {
+        "english": "Partial grain filling"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-203",
+    "names": {
+      "english": "False Smut",
+      "myanmar_unicode": "အတုပ်ရောဂါ",
+      "scientific_name": "Ustilaginoidea virens"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Orange-green spore balls on grains"
+      },
+      {
+        "english": "Replacing panicle branches"
+      },
+      {
+        "english": "Chalky grains"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 28.0,
+        "max": 32.0
+      },
+      "humidity_threshold": {
+        "min": 90.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-204",
+    "names": {
+      "english": "Pigeonpea Wilt",
+      "myanmar_unicode": "ပဲစင်းငုံမြစ်ခြောက်ရောဂါ",
+      "scientific_name": "Fusarium oxysporum f.sp. udum"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-000"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Wilting of plants"
+      },
+      {
+        "english": "Vascular discoloration"
+      },
+      {
+        "english": "Yellowing of leaves"
+      },
+      {
+        "english": "Plant death"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-205",
+    "names": {
+      "english": "Pigeonpea Sterility Mosaic",
+      "myanmar_unicode": "ပဲစင်းငုံပွင့်မပွင့်ရောဂါ",
+      "scientific_name": "Pigeonpea sterility mosaic virus"
+    },
+    "classification": {
+      "pathogen_type": "viral",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-000"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Mosaic pattern on leaves"
+      },
+      {
+        "english": "Sterility of flowers"
+      },
+      {
+        "english": "Reduced pod formation"
+      },
+      {
+        "english": "Stunting"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-206",
+    "names": {
+      "english": "Groundnut Rust",
+      "myanmar_unicode": "မြေပဲပြာရောဂါ",
+      "scientific_name": "Puccinia arachidis"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-003"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Orange-brown pustules on leaves"
+      },
+      {
+        "english": "Premature defoliation"
+      },
+      {
+        "english": "Reduced pod filling"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 20.0,
+        "max": 25.0
+      },
+      "humidity_threshold": {
+        "min": 80.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-207",
+    "names": {
+      "english": "Cotton Leaf Curl Virus",
+      "myanmar_unicode": "ဖျင်ပင်ခေါင်းကွေးရောဂါ",
+      "scientific_name": "Cotton leaf curl virus"
+    },
+    "classification": {
+      "pathogen_type": "viral",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-030"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Upward leaf curling"
+      },
+      {
+        "english": "Vein thickening"
+      },
+      {
+        "english": "Enations on leaves"
+      },
+      {
+        "english": "Stunting"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-208",
+    "names": {
+      "english": "Chili Anthracnose",
+      "myanmar_unicode": "ငရုတ်မီးညိုရောဂါ",
+      "scientific_name": "Colletotrichum capsici"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-086"
+      },
+      {
+        "crop_id": "CRP-041"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Sunken lesions on fruits"
+      },
+      {
+        "english": "Concentric rings in lesions"
+      },
+      {
+        "english": "Fruit rot and drop"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      },
+      "humidity_threshold": {
+        "min": 80.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-209",
+    "names": {
+      "english": "Sesame Leaf Spot",
+      "myanmar_unicode": "နှမ်းရွက်ဖျက်ရောဂါ",
+      "scientific_name": "Cercospora sesami"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-010"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Circular brown spots on leaves"
+      },
+      {
+        "english": "Premature defoliation"
+      },
+      {
+        "english": "Reduced seed quality"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      },
+      "humidity_threshold": {
+        "min": 80.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-210",
+    "names": {
+      "english": "Rice Brown Spot",
+      "myanmar_unicode": "စပါးအညိုရောဂါ",
+      "scientific_name": "Bipolaris oryzae"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Oval brown spots on leaves"
+      },
+      {
+        "english": "Spots with gray centers"
+      },
+      {
+        "english": "Premature leaf drying"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      },
+      "humidity_threshold": {
+        "min": 80.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-211",
+    "names": {
+      "english": "Rice Narrow Brown Leaf Spot",
+      "myanmar_unicode": "စပါးအမြီးရှည်ရောဂါ",
+      "scientific_name": "Cercospora janseana"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Narrow brown lesions on leaves"
+      },
+      {
+        "english": "Parallel to leaf veins"
+      },
+      {
+        "english": "Severe defoliation"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      },
+      "humidity_threshold": {
+        "min": 80.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-212",
+    "names": {
+      "english": "Rice Bacterial Leaf Streak",
+      "myanmar_unicode": "စပါးအရွက်ကြားရောဂါ",
+      "scientific_name": "Xanthomonas oryzae pv. oryzicola"
+    },
+    "classification": {
+      "pathogen_type": "other",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Water-soaked streaks on leaves"
+      },
+      {
+        "english": "Yellow streaks"
+      },
+      {
+        "english": "Leaf drying"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      },
+      "humidity_threshold": {
+        "min": 80.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-213",
+    "names": {
+      "english": "Pigeonpea Leaf Spot",
+      "myanmar_unicode": "ပဲစင်းငုံရွက်ဖျက်ရောဂါ",
+      "scientific_name": "Alternaria alternata"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-000"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Brown leaf spots"
+      },
+      {
+        "english": "Concentric rings in spots"
+      },
+      {
+        "english": "Premature defoliation"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      },
+      "humidity_threshold": {
+        "min": 80.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-214",
+    "names": {
+      "english": "Chickpea Ascochyta Blight",
+      "myanmar_unicode": "မတ်ပဲအမည်းရွက်ပြာရောဂါ",
+      "scientific_name": "Ascochyta rabiei"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-023"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Circular brown spots on leaves"
+      },
+      {
+        "english": "Pod lesions"
+      },
+      {
+        "english": "Seed discoloration"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 20.0,
+        "max": 25.0
+      },
+      "humidity_threshold": {
+        "min": 80.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-215",
+    "names": {
+      "english": "Cucurbit Powdery Mildew",
+      "myanmar_unicode": "သခွားဖြူရောဂါ",
+      "scientific_name": "Erysiphe cichoracearum"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-095"
+      },
+      {
+        "crop_id": "CRP-094"
+      },
+      {
+        "crop_id": "CRP-093"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "White powdery spots on leaves"
+      },
+      {
+        "english": "Leaf yellowing"
+      },
+      {
+        "english": "Reduced photosynthesis"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 20.0,
+        "max": 30.0
+      },
+      "humidity_threshold": {
+        "min": 50.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-216",
+    "names": {
+      "english": "Mango Powdery Mildew",
+      "myanmar_unicode": "သရက်ဖြူရောဂါ",
+      "scientific_name": "Oidium mangiferae"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-080"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "White powdery growth on flowers"
+      },
+      {
+        "english": "Flower drop"
+      },
+      {
+        "english": "Fruit distortion"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 20.0,
+        "max": 30.0
+      },
+      "humidity_threshold": {
+        "min": 50.0,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "DIS-217",
+    "names": {
+      "english": "Banana Panama Disease",
+      "myanmar_unicode": "ငှက်ပျောမြစ်ခြောက်ရောဂါ",
+      "scientific_name": "Fusarium oxysporum f.sp. cubense"
+    },
+    "classification": {
+      "pathogen_type": "fungal",
+      "family": ""
+    },
+    "affected_crops": [
+      {
+        "crop_id": "CRP-079"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Leaf yellowing"
+      },
+      {
+        "english": "Vascular discoloration"
+      },
+      {
+        "english": "Plant wilting"
+      },
+      {
+        "english": "Corm rot"
+      }
+    ],
+    "infection_conditions": {
+      "temperature_range": {
+        "min": 25.0,
+        "max": 30.0
+      }
+    },
+    "prevention": [],
+    "treatment": {},
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.455,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  }
+]

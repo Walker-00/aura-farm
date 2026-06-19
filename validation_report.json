@@ -1,0 +1,36 @@
+{
+  "gate_a": {},
+  "gate_b": {},
+  "gate_c": {},
+  "encoding": {},
+  "completeness": {
+    "crops": 0.667,
+    "locations": 0.695,
+    "pests": 0.586,
+    "diseases": 0.671,
+    "soils": 0.643,
+    "weather_profiles": 0.565,
+    "fertilizers": 0.433,
+    "pesticides": 0.34,
+    "crop_calendar": 0.667,
+    "irrigation": 0.459,
+    "market_prices": 0.708,
+    "farming_practices": 0.546,
+    "images_labels": 0.2
+  },
+  "counts": {
+    "crops": 107,
+    "locations": 129,
+    "pests": 60,
+    "diseases": 40,
+    "soils": 17,
+    "weather_profiles": 27,
+    "fertilizers": 21,
+    "pesticides": 1980,
+    "crop_calendar": 21,
+    "irrigation": 12,
+    "market_prices": 60,
+    "farming_practices": 22,
+    "images_labels": 11
+  }
+}

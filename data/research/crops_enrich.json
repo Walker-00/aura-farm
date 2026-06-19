@@ -1,0 +1,882 @@
+[
+  {
+    "id": "CRP-096",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 3,
+        "optimal": 25,
+        "maximum": 32
+      },
+      "rainfall": {
+        "minimum_mm": 250,
+        "optimal_mm": 600,
+        "maximum_mm": 1750
+      },
+      "humidity": "Moderate; cool, relatively dry conditions favored; high humidity at grain-fill raises disease risk",
+      "sunlight_requirement": "Full sun; long-day photoperiod response in many varieties"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 7.5
+      },
+      "drainage_requirement": "Well-drained",
+      "fertility_requirement": "Medium to high; responsive to N fertilization"
+    },
+    "water_requirements": {
+      "water_need_level": "Medium",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Moderate"
+    },
+    "references": [
+      {
+        "ref_id": "REF-WHEAT-ECOCROP",
+        "title": "FAO EcoCrop / GAEZ crop environmental requirements (wheat) and FAO crop water info",
+        "url": "https://gaez.fao.org/pages/ecocrop",
+        "source_tier": 1
+      },
+      {
+        "ref_id": "REF-WHEAT-AGRI",
+        "title": "Optimal Conditions for Wheat Cultivation - Agriculture.Institute",
+        "url": "https://agriculture.institute/agriculture-fundamentals/optimal-conditions-wheat-cultivation/",
+        "source_tier": 3
+      }
+    ]
+  },
+  {
+    "id": "CRP-005",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 10,
+        "optimal": 27,
+        "maximum": 45
+      },
+      "rainfall": {
+        "minimum_mm": 400,
+        "optimal_mm": 700,
+        "maximum_mm": 1800
+      },
+      "humidity": "Moderate; sensitive to drought and high humidity at silking",
+      "sunlight_requirement": "Full sun; C4 plant, high light requirement"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.5,
+        "max": 7.5
+      },
+      "drainage_requirement": "Well-drained",
+      "fertility_requirement": "High; heavy N and K feeder"
+    },
+    "water_requirements": {
+      "water_need_level": "Medium to high",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Low to moderate (sensitive at flowering)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-MAIZE-GAEZ",
+        "title": "GAEZ v4 Crop Profile: Maize (FAO Global Agro-Ecological Zoning)",
+        "url": "https://gaez.fao.org/pages/ecocrop",
+        "source_tier": 1
+      },
+      {
+        "ref_id": "REF-MAIZE-FAO56",
+        "title": "FAO Crop water requirements (Irrigation & Drainage Paper, maize Kc/ET)",
+        "url": "https://www.fao.org/4/s8376e/s8376e.pdf",
+        "source_tier": 1
+      }
+    ]
+  },
+  {
+    "id": "CRP-010",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 15,
+        "optimal": 30,
+        "maximum": 40
+      },
+      "rainfall": {
+        "minimum_mm": 300,
+        "optimal_mm": 600,
+        "maximum_mm": 1000
+      },
+      "humidity": "Low to moderate; intolerant of high humidity and waterlogging",
+      "sunlight_requirement": "Full sun"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.5,
+        "max": 8.0
+      },
+      "drainage_requirement": "Well-drained (intolerant of waterlogging)",
+      "fertility_requirement": "Low to medium; tolerates poor soils"
+    },
+    "water_requirements": {
+      "water_need_level": "Low",
+      "flood_tolerance": "Very low",
+      "drought_tolerance": "High (one of the most drought-tolerant oilseeds)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-SESAME-TAMU",
+        "title": "Sesame Production Guide - Texas A&M AgriLife",
+        "url": "https://sanangelo.tamu.edu/agronomy/agronomy-publications/sesame-production-guide/",
+        "source_tier": 2
+      },
+      {
+        "ref_id": "REF-SESAME-ECHO",
+        "title": "Sesame - ECHOcommunity resource",
+        "url": "https://www.echocommunity.org/en/resources/f90d2207-434c-4850-8553-937a0b49d217",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-011",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 18,
+        "optimal": 28,
+        "maximum": 34
+      },
+      "rainfall": {
+        "minimum_mm": 500,
+        "optimal_mm": 600,
+        "maximum_mm": 1200
+      },
+      "humidity": "Moderate",
+      "sunlight_requirement": "Full sun"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.5,
+        "max": 7.0
+      },
+      "drainage_requirement": "Well-drained (light, friable for pegging)",
+      "fertility_requirement": "Low to medium; N-fixing legume, needs Ca for pod fill"
+    },
+    "water_requirements": {
+      "water_need_level": "Medium",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Moderate to high"
+    },
+    "references": [
+      {
+        "ref_id": "REF-GNUT-ICRISAT",
+        "title": "Growth and Production of Groundnut - ICRISAT",
+        "url": "https://oar.icrisat.org/5776/2/E1-05A-19-00.pdf",
+        "source_tier": 2
+      },
+      {
+        "ref_id": "REF-GNUT-MAP",
+        "title": "Groundnut Crop Guide - Map My Crop",
+        "url": "https://mapmycrop.com/groundnut-crop-guide/",
+        "source_tier": 3
+      }
+    ]
+  },
+  {
+    "id": "CRP-012",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 6,
+        "optimal": 25,
+        "maximum": 35
+      },
+      "rainfall": {
+        "minimum_mm": 300,
+        "optimal_mm": 600,
+        "maximum_mm": 1200
+      },
+      "humidity": "Moderate; high humidity favors head rot",
+      "sunlight_requirement": "Full sun; heliotropic"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.7,
+        "max": 8.0
+      },
+      "drainage_requirement": "Well-drained",
+      "fertility_requirement": "Medium; deep rooting extracts subsoil nutrients"
+    },
+    "water_requirements": {
+      "water_need_level": "Medium",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Moderate to high"
+    },
+    "references": [
+      {
+        "ref_id": "REF-SUNF-PFAF",
+        "title": "Helianthus annuus - Plants For A Future database",
+        "url": "https://pfaf.org/user/plant.aspx?LatinName=Helianthus+annuus",
+        "source_tier": 3
+      },
+      {
+        "ref_id": "REF-SUNF-OCL",
+        "title": "Evaluation of drought-tolerant sunflower hybrids under semi-arid rainfed conditions - OCL Journal",
+        "url": "https://www.ocl-journal.org/articles/ocl/full_html/2021/01/ocl200111/ocl200111.html",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-020",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 18,
+        "optimal": 30,
+        "maximum": 40
+      },
+      "rainfall": {
+        "minimum_mm": 400,
+        "optimal_mm": 800,
+        "maximum_mm": 1400
+      },
+      "humidity": "Moderate; tolerates hot humid areas",
+      "sunlight_requirement": "Full sun"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.0,
+        "max": 7.0
+      },
+      "drainage_requirement": "Well-drained (deep-rooted, intolerant of waterlogging)",
+      "fertility_requirement": "Low; N-fixing, tolerates poor soils"
+    },
+    "water_requirements": {
+      "water_need_level": "Low to medium",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "High (deep taproot)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-PPEA-FEED",
+        "title": "Pigeon pea (Cajanus cajan) seeds - Feedipedia",
+        "url": "https://www.feedipedia.org/node/329",
+        "source_tier": 2
+      },
+      {
+        "ref_id": "REF-PPEA-ATTRA",
+        "title": "Pigeon Pea: A Cover Crop for Hot and Humid Areas - ATTRA/NCAT",
+        "url": "https://attra.ncat.org/publication/pigeon-pea-cajanus-cajun/",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-021",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 15,
+        "optimal": 30,
+        "maximum": 40
+      },
+      "rainfall": {
+        "minimum_mm": 400,
+        "optimal_mm": 750,
+        "maximum_mm": 1250
+      },
+      "humidity": "Moderate; high humidity at maturity favors disease",
+      "sunlight_requirement": "Full sun"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.2,
+        "max": 7.2
+      },
+      "drainage_requirement": "Well-drained (sensitive to waterlogging)",
+      "fertility_requirement": "Low to medium; N-fixing"
+    },
+    "water_requirements": {
+      "water_need_level": "Low",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Moderate to high (short duration escapes drought)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-MUNG-FEED",
+        "title": "Mung bean (Vigna radiata) - Feedipedia",
+        "url": "https://www.feedipedia.org/node/235",
+        "source_tier": 2
+      },
+      {
+        "ref_id": "REF-MUNG-PFAF",
+        "title": "Vigna radiata Mung Bean - Plants For A Future",
+        "url": "https://pfaf.org/user/Plant.aspx?LatinName=Vigna+radiata",
+        "source_tier": 3
+      }
+    ]
+  },
+  {
+    "id": "CRP-022",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 15,
+        "optimal": 30,
+        "maximum": 40
+      },
+      "rainfall": {
+        "minimum_mm": 400,
+        "optimal_mm": 700,
+        "maximum_mm": 1000
+      },
+      "humidity": "Moderate",
+      "sunlight_requirement": "Full sun"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 7.5
+      },
+      "drainage_requirement": "Well-drained (very poor waterlogging tolerance)",
+      "fertility_requirement": "Low to medium; N-fixing, grows on black vertisols and loams"
+    },
+    "water_requirements": {
+      "water_need_level": "Low",
+      "flood_tolerance": "Very low",
+      "drought_tolerance": "Moderate (once established)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-BGRAM-FEED",
+        "title": "Black gram (Vigna mungo) - Feedipedia",
+        "url": "https://www.feedipedia.org/node/236",
+        "source_tier": 2
+      },
+      {
+        "ref_id": "REF-BGRAM-ECHO",
+        "title": "Black Gram (Vigna mungo) - ECHOcommunity resource",
+        "url": "https://www.echocommunity.org/resources/759594b3-3c1f-4bdf-b52c-5fe6bc5632ff",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-023",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 10,
+        "optimal": 24,
+        "maximum": 35
+      },
+      "rainfall": {
+        "minimum_mm": 300,
+        "optimal_mm": 500,
+        "maximum_mm": 1000
+      },
+      "humidity": "Low to moderate; cool dry season crop, high humidity favors blight",
+      "sunlight_requirement": "Full sun"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.0,
+        "max": 8.0
+      },
+      "drainage_requirement": "Well-drained (avoid salinity/sodicity)",
+      "fertility_requirement": "Low to medium; N-fixing, often on residual moisture"
+    },
+    "water_requirements": {
+      "water_need_level": "Low",
+      "flood_tolerance": "Very low",
+      "drought_tolerance": "High (deep roots, terminal-drought adapted)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CHICK-FEED",
+        "title": "Chickpea (Cicer arietinum) - Feedipedia",
+        "url": "https://www.feedipedia.org/node/319",
+        "source_tier": 2
+      },
+      {
+        "ref_id": "REF-CHICK-REV",
+        "title": "Chickpea breeding for abiotic stress tolerance and climate resilience (review)",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9223724/",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-030",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 15,
+        "optimal": 28,
+        "maximum": 40
+      },
+      "rainfall": {
+        "minimum_mm": 500,
+        "optimal_mm": 900,
+        "maximum_mm": 1300
+      },
+      "humidity": "Moderate; dry sunny period needed for boll opening/harvest",
+      "sunlight_requirement": "Full sun; high light requirement"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.8,
+        "max": 8.0
+      },
+      "drainage_requirement": "Well-drained (waterlogging after sowing harmful)",
+      "fertility_requirement": "Medium to high"
+    },
+    "water_requirements": {
+      "water_need_level": "Medium",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Moderate to high; salt-tolerant (threshold ~7.7 dS/m)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-COTTON-FAO",
+        "title": "FAO Land & Water crop information: Cotton",
+        "url": "https://www.fao.org/land-water/databases-and-software/crop-information/cotton/en/",
+        "source_tier": 1
+      },
+      {
+        "ref_id": "REF-COTTON-FARM",
+        "title": "Best Climate For Growing Cotton: Temperature & Rainfall Guide - Farmonaut",
+        "url": "https://farmonaut.com/blogs/cotton-cultivation-optimal-temperature-and-rainfall-requirements-for-successful-crop-growth",
+        "source_tier": 3
+      }
+    ]
+  },
+  {
+    "id": "CRP-040",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 10,
+        "optimal": 20,
+        "maximum": 30
+      },
+      "rainfall": {
+        "minimum_mm": 350,
+        "optimal_mm": 650,
+        "maximum_mm": 1000
+      },
+      "humidity": "Low to moderate; excess rain causes thick necks and poor curing",
+      "sunlight_requirement": "Full sun; bulbing is photoperiod-sensitive"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 6.8
+      },
+      "drainage_requirement": "Well-drained",
+      "fertility_requirement": "Medium to high; responsive to N and K"
+    },
+    "water_requirements": {
+      "water_need_level": "Medium (seasonal ET ~350-550 mm; Kc mid ~1.05-1.20)",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Low (shallow roots)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-ONION-FAO",
+        "title": "FAO Land & Water crop information: Onion",
+        "url": "https://www.fao.org/land-water/databases-and-software/crop-information/onion/en/",
+        "source_tier": 1
+      },
+      {
+        "ref_id": "REF-ONION-LYS",
+        "title": "Single and dual crop coefficients and water requirements for onion under semiarid conditions",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S037837740900033X",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-041",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 15,
+        "optimal": 25,
+        "maximum": 35
+      },
+      "rainfall": {
+        "minimum_mm": 600,
+        "optimal_mm": 1000,
+        "maximum_mm": 1500
+      },
+      "humidity": "Moderate; high humidity favors anthracnose and fungal disease",
+      "sunlight_requirement": "Full sun"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.0,
+        "max": 7.0
+      },
+      "drainage_requirement": "Well-drained (sensitive to waterlogging)",
+      "fertility_requirement": "Medium to high; rich in organic matter"
+    },
+    "water_requirements": {
+      "water_need_level": "Medium",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Low to moderate (stress at flowering causes drop)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CHILI-GARD",
+        "title": "Capsicum annuum: Pepper Types, Growing & Care - Gardenia",
+        "url": "https://www.gardenia.net/plant/capsicum-annuum",
+        "source_tier": 3
+      },
+      {
+        "ref_id": "REF-CHILI-UMN",
+        "title": "Growing peppers - University of Minnesota Extension",
+        "url": "https://extension.umn.edu/vegetables/growing-peppers",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-042",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 13,
+        "optimal": 24,
+        "maximum": 34
+      },
+      "rainfall": {
+        "minimum_mm": 400,
+        "optimal_mm": 700,
+        "maximum_mm": 1300
+      },
+      "humidity": "Moderate (60-70%); high humidity favors blight, low favors blossom-end issues",
+      "sunlight_requirement": "Full sun"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 6.2,
+        "max": 6.8
+      },
+      "drainage_requirement": "Well-drained",
+      "fertility_requirement": "High; heavy feeder, needs Ca to avoid blossom-end rot"
+    },
+    "water_requirements": {
+      "water_need_level": "Medium to high",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Low (not drought-tolerant; needs steady moisture)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-TOM-ICL",
+        "title": "Growing Tomato - crop guide (pH, nutrition) - ICL",
+        "url": "https://icl-growingsolutions.com/en-us/agriculture/crops/tomato/",
+        "source_tier": 3
+      },
+      {
+        "ref_id": "REF-TOM-AGRR",
+        "title": "Tomato Comprehensive Temperature Requirements by Growth Stage - AGRR",
+        "url": "https://agrr.net/research/en/research_reports/tomato/01_environmental_requirements/temperature_requirements.html",
+        "source_tier": 3
+      }
+    ]
+  },
+  {
+    "id": "CRP-014",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 7,
+        "optimal": 18,
+        "maximum": 30
+      },
+      "rainfall": {
+        "minimum_mm": 350,
+        "optimal_mm": 600,
+        "maximum_mm": 1200
+      },
+      "humidity": "Moderate; high humidity favors late blight",
+      "sunlight_requirement": "Full sun; tuber initiation favored by cool nights"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.0,
+        "max": 6.5
+      },
+      "drainage_requirement": "Well-drained, friable/aerated",
+      "fertility_requirement": "High; heavy K and N feeder"
+    },
+    "water_requirements": {
+      "water_need_level": "Medium (crop water req ~440-620 mm)",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Low (shallow roots, sensitive at tuber bulking)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-POT-FAO",
+        "title": "FAO Land & Water crop information: Potato",
+        "url": "https://www.fao.org/land-water/databases-and-software/crop-information/potato/en/",
+        "source_tier": 1
+      },
+      {
+        "ref_id": "REF-POT-MDPI",
+        "title": "Optimising Potato Cultivation by Selection of Proper Soils - MDPI Agriculture",
+        "url": "https://www.mdpi.com/2077-0472/10/5/155",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-025",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 15,
+        "optimal": 27,
+        "maximum": 42
+      },
+      "rainfall": {
+        "minimum_mm": 500,
+        "optimal_mm": 1000,
+        "maximum_mm": 2500
+      },
+      "humidity": "Moderate; dry weather at flowering needed (high humidity favors anthracnose/powdery mildew)",
+      "sunlight_requirement": "Full sun"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.5,
+        "max": 7.5
+      },
+      "drainage_requirement": "Well-drained, deep (no impermeable layer)",
+      "fertility_requirement": "Medium; tolerates a wide range of soils"
+    },
+    "water_requirements": {
+      "water_need_level": "Low to medium (dry spell needed to trigger flowering)",
+      "flood_tolerance": "Low to moderate (tolerates occasional flooding)",
+      "drought_tolerance": "High (deep taproot)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-MANGO-WAC",
+        "title": "Mangifera indica - World Agroforestry (Agroforestry Tree Database)",
+        "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Mangifera_indica.PDF",
+        "source_tier": 2
+      },
+      {
+        "ref_id": "REF-MANGO-ITF",
+        "title": "Mango Agronomy - International Tropical Fruits Network (TFNet)",
+        "url": "https://www.itfnet.org/v1/2016/05/mango-agronomy/",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-024",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 16,
+        "optimal": 27,
+        "maximum": 38
+      },
+      "rainfall": {
+        "minimum_mm": 1200,
+        "optimal_mm": 2000,
+        "maximum_mm": 2500
+      },
+      "humidity": "High (>=60% preferred)",
+      "sunlight_requirement": "Full sun; wind-sheltered"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.0,
+        "max": 7.0
+      },
+      "drainage_requirement": "Well-drained but high water-holding capacity",
+      "fertility_requirement": "High; very heavy K feeder, deep loam preferred"
+    },
+    "water_requirements": {
+      "water_need_level": "High (1200-2200 mm/yr)",
+      "flood_tolerance": "Low (shallow roots, intolerant of waterlogging)",
+      "drought_tolerance": "Low"
+    },
+    "references": [
+      {
+        "ref_id": "REF-BAN-FAO",
+        "title": "FAO Land & Water crop information: Banana",
+        "url": "https://www.fao.org/land-water/databases-and-software/crop-information/banana/en/",
+        "source_tier": 1
+      },
+      {
+        "ref_id": "REF-BAN-ITF",
+        "title": "Banana Agronomy - International Tropical Fruits Network (TFNet)",
+        "url": "https://www.itfnet.org/v1/2016/03/banana-agronomy/",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-060",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 20,
+        "optimal": 30,
+        "maximum": 38
+      },
+      "rainfall": {
+        "minimum_mm": 1000,
+        "optimal_mm": 1500,
+        "maximum_mm": 2500
+      },
+      "humidity": "Moderate to high during growth; dry sunny cool ripening period preferred",
+      "sunlight_requirement": "Full sun; high radiation (C4)"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.0,
+        "max": 8.5
+      },
+      "drainage_requirement": "Well-drained but moisture-retentive",
+      "fertility_requirement": "High; heavy N and K feeder"
+    },
+    "water_requirements": {
+      "water_need_level": "High",
+      "flood_tolerance": "Moderate (tolerates short waterlogging better than most)",
+      "drought_tolerance": "Low to moderate (deficit at tillering reduces yield)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CANE-FAO",
+        "title": "FAO Land & Water crop information: Sugarcane",
+        "url": "https://www.fao.org/land-water/databases-and-software/crop-information/sugarcane/en/",
+        "source_tier": 1
+      },
+      {
+        "ref_id": "REF-CANE-TNAU",
+        "title": "Sugarcane Crop Production Guide - Tamil Nadu Agriculture",
+        "url": "https://tnagriculture.in/dashboard/CPG/07_Sugarcane.pdf",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-070",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 15,
+        "optimal": 27,
+        "maximum": 35
+      },
+      "rainfall": {
+        "minimum_mm": 1500,
+        "optimal_mm": 2500,
+        "maximum_mm": 4000
+      },
+      "humidity": "High; relative humidity ~70-80% preferred",
+      "sunlight_requirement": "Full sun at maturity; tolerates light shade when young"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 4.0,
+        "max": 6.5
+      },
+      "drainage_requirement": "Well-drained, deep (>=1 m), good moisture storage",
+      "fertility_requirement": "Medium; tolerates acidic and poor lateritic soils"
+    },
+    "water_requirements": {
+      "water_need_level": "High",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Low to moderate (dry season reduces latex flow)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-RUB-FEED",
+        "title": "Rubber (Hevea brasiliensis) - Feedipedia",
+        "url": "https://www.feedipedia.org/node/39",
+        "source_tier": 2
+      },
+      {
+        "ref_id": "REF-RUB-RNGR",
+        "title": "Hevea brasiliensis Tropical Tree Seed Manual - USDA/RNGR",
+        "url": "https://rngr.net/publications/ttsm/species/PDF.2004-03-03.4103/at_download/file",
+        "source_tier": 2
+      }
+    ]
+  },
+  {
+    "id": "CRP-019",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 14,
+        "optimal": 20,
+        "maximum": 30
+      },
+      "rainfall": {
+        "minimum_mm": 1000,
+        "optimal_mm": 1800,
+        "maximum_mm": 2700
+      },
+      "humidity": "Moderate to high; distinct wet/dry seasons for flowering",
+      "sunlight_requirement": "Partial shade preferred (Arabica); tolerates filtered light"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 5.0,
+        "max": 6.5
+      },
+      "drainage_requirement": "Well-drained, deep loam rich in organic matter",
+      "fertility_requirement": "Medium to high"
+    },
+    "water_requirements": {
+      "water_need_level": "Medium to high",
+      "flood_tolerance": "Low",
+      "drought_tolerance": "Low to moderate (Arabica sensitive to prolonged drought)"
+    },
+    "references": [
+      {
+        "ref_id": "REF-COF-FRONT",
+        "title": "Climate Change and Coffee Quality: systematic review (Coffea arabica/canephora) - Frontiers",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.708013/full",
+        "source_tier": 2
+      },
+      {
+        "ref_id": "REF-COF-AGRI",
+        "title": "Establish and Manage Organic Coffee Plantations - Agriculture.Institute",
+        "url": "https://agriculture.institute/crop-production-technology/establish-manage-organic-coffee-plantations/",
+        "source_tier": 3
+      }
+    ]
+  },
+  {
+    "id": "CRP-018",
+    "climate_requirements": {
+      "temperature": {
+        "minimum": 13,
+        "optimal": 22,
+        "maximum": 32
+      },
+      "rainfall": {
+        "minimum_mm": 1200,
+        "optimal_mm": 2000,
+        "maximum_mm": 3000
+      },
+      "humidity": "High (80-90% preferred)",
+      "sunlight_requirement": "Partial shade to full sun; light shade improves quality"
+    },
+    "soil_requirements": {
+      "ph_range": {
+        "min": 4.5,
+        "max": 5.5
+      },
+      "drainage_requirement": "Well-drained, deep, light; intolerant of waterlogging",
+      "fertility_requirement": "Medium to high; requires acidic, humus-rich soil"
+    },
+    "water_requirements": {
+      "water_need_level": "High",
+      "flood_tolerance": "Very low (needs free drainage on slopes)",
+      "drought_tolerance": "Low"
+    },
+    "references": [
+      {
+        "ref_id": "REF-TEA-CTAHR",
+        "title": "Small-scale Tea Growing and Processing in Hawaii - CTAHR (Univ. of Hawaii)",
+        "url": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/nph-9.pdf",
+        "source_tier": 2
+      },
+      {
+        "ref_id": "REF-TEA-FRONT",
+        "title": "Screening Tea Cultivars for Novel Climates - Frontiers in Plant Science",
+        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2020.00280/full",
+        "source_tier": 2
+      }
+    ]
+  }
+]

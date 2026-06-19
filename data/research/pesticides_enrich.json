@@ -1,0 +1,546 @@
+[
+  {
+    "id": "PCD-201",
+    "active_ingredient": "Tricyclazole",
+    "category": "fungicide",
+    "mode_of_action_group": "FRAC 16.1",
+    "crop_ids": ["CRP-001"],
+    "pre_harvest_interval_days": 21,
+    "dosage": "Tricyclazole 75% WP @ 120-300 g a.i./ha (approx. 0.6 g/L spray; 100-300 g product/acre)",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "PPDB-660", "title": "Tricyclazole (Ref: EL 291) - PPDB, University of Hertfordshire", "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/660.htm", "source_tier": 1},
+      {"ref_id": "FRAC-2025", "title": "FRAC Code List 2025 (MBI-R, melanin biosynthesis inhibitor, code 16.1)", "url": "https://www.frac.info/media/ljsi3qrv/frac-code-list-2025.pdf", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-202",
+    "active_ingredient": "Glyphosate",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 9 (legacy G)",
+    "crop_ids": ["CRP-005", "CRP-060", "CRP-019", "CRP-025", "CRP-205"],
+    "pre_harvest_interval_days": 14,
+    "dosage": "360-1080 g a.e./ha; non-selective, e.g. 1-2 L/acre of 41% SL for inter-row/pre-plant weed control",
+    "safety": {
+      "toxicity_class": "WHO Class U (unlikely to present acute hazard)",
+      "bee_toxicity": "Practically non-toxic to honey bees"
+    },
+    "references": [
+      {"ref_id": "HRAC-G9", "title": "HRAC Global Classification - Group 9 EPSP synthase inhibitors", "url": "https://hracglobal.com/tools/classification-lookup", "source_tier": 1},
+      {"ref_id": "WSSA-SOA", "title": "WSSA/HRAC Herbicide Site of Action Classification", "url": "https://www.weedscience.org/Pages/SOADescription.aspx", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-203",
+    "active_ingredient": "Isoprothiolane",
+    "category": "fungicide",
+    "mode_of_action_group": "FRAC 6 (lipid synthesis / phospholipid biosynthesis)",
+    "crop_ids": ["CRP-001"],
+    "pre_harvest_interval_days": 21,
+    "dosage": "Isoprothiolane 40% EC @ 500-1000 ml/ha (approx. 300 g a.i./ha) in 750 L water for rice blast",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "FRAC-2025", "title": "FRAC Code List 2025 (organophosphorus lipid-synthesis inhibitor, code 6)", "url": "https://www.frac.info/media/ljsi3qrv/frac-code-list-2025.pdf", "source_tier": 1},
+      {"ref_id": "ISOPRO-LBL", "title": "Isoprothiolane 40% EC systemic fungicide for rice blast - product technical", "url": "https://www.smagrichem.com/fungicide/isoprothiolane-40-ec/", "source_tier": 4}
+    ]
+  },
+  {
+    "id": "PCD-204",
+    "active_ingredient": "Sulfur",
+    "category": "fungicide",
+    "mode_of_action_group": "FRAC M2 (multi-site contact)",
+    "crop_ids": ["CRP-041", "CRP-042", "CRP-025", "CRP-019", "CRP-018"],
+    "pre_harvest_interval_days": 1,
+    "dosage": "Sulfur 80% WP/WG @ 2-3 kg/ha (approx. 1.5-2.5 g/L) for powdery mildew and mites",
+    "safety": {
+      "toxicity_class": "WHO Class U (unlikely to present acute hazard)",
+      "bee_toxicity": "Low toxicity to honey bees; OMRI-class multisite, also acaricidal"
+    },
+    "references": [
+      {"ref_id": "FRAC-2025", "title": "FRAC Code List 2025 (sulphur, multi-site contact, code M2)", "url": "https://www.frac.info/media/ljsi3qrv/frac-code-list-2025.pdf", "source_tier": 1},
+      {"ref_id": "FUNG-MOA", "title": "Fungicide Mode of Action Table - Oklahoma State Extension (M2 multi-site)", "url": "https://extension.okstate.edu/programs/pesticide-safety-education/site-files/documents/fungicide-moa.pdf", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-205",
+    "active_ingredient": "Pretilachlor",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 15 (legacy K3; VLCFA inhibitor, chloroacetamide)",
+    "crop_ids": ["CRP-001"],
+    "pre_harvest_interval_days": 60,
+    "dosage": "Pretilachlor 50% EC @ 500-600 ml/ha (approx. 500 ml in 200 L/acre); pre-emergence 0-5 days after transplant",
+    "safety": {
+      "toxicity_class": "WHO Class III (slightly hazardous)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "HRAC-K3", "title": "HRAC Global Classification Lookup - Group 15 VLCFA inhibitors (chloroacetamide)", "url": "https://hracglobal.com/tools/classification-lookup", "source_tier": 1},
+      {"ref_id": "PRETI-LBL", "title": "Pretilachlor 50% EC pre-emergence rice herbicide - Dhanuka Craze label", "url": "https://www.dhanuka.com/herbicide/craze", "source_tier": 4}
+    ]
+  },
+  {
+    "id": "PCD-206",
+    "active_ingredient": "Gibberellic Acid",
+    "category": "biopesticide",
+    "mode_of_action_group": "Plant growth regulator (gibberellin; not an IRAC/FRAC/HRAC target)",
+    "crop_ids": ["CRP-001", "CRP-060", "CRP-205", "CRP-024", "CRP-025"],
+    "pre_harvest_interval_days": 7,
+    "dosage": "GA3 @ 10-75 mg/L (ppm) foliar spray; e.g. 20-50 ppm for fruit set / elongation",
+    "safety": {
+      "toxicity_class": "WHO Class U (unlikely to present acute hazard) - PLANT GROWTH REGULATOR, not a conventional pesticide",
+      "bee_toxicity": "Practically non-toxic to honey bees"
+    },
+    "references": [
+      {"ref_id": "GA3-PGR", "title": "Effects of BAP and gibberellic acid on growth and yield (PGR roles)", "url": "https://www.nature.com/articles/s41598-025-27667-6", "source_tier": 2},
+      {"ref_id": "GA3-RICE", "title": "Roles of plant growth regulators in super hybrid rice", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4883720/", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-207",
+    "active_ingredient": "Profenofos",
+    "category": "insecticide",
+    "mode_of_action_group": "IRAC 1B (organophosphate, AChE inhibitor)",
+    "crop_ids": ["CRP-030", "CRP-041", "CRP-042", "CRP-014"],
+    "pre_harvest_interval_days": 21,
+    "dosage": "Profenofos 50% EC @ 1-2 L/ha (approx. 2 ml/L; 400-800 ml/acre) for lepidopteran/sucking pests",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous; reclassified 2009)",
+      "bee_toxicity": "Highly toxic to honey bees - do not apply during bloom/foraging"
+    },
+    "references": [
+      {"ref_id": "PPDB-538", "title": "Profenofos (Ref: OMS 2004) - PPDB, University of Hertfordshire", "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/538.htm", "source_tier": 1},
+      {"ref_id": "JMPR-PROF", "title": "Profenofos - WHO/FAO JMPR 2007 evaluation", "url": "https://apps.who.int/pesticide-residues-jmpr-database/Document/123", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-208",
+    "active_ingredient": "Dimethomorph",
+    "category": "fungicide",
+    "mode_of_action_group": "FRAC 40 (CAA - carboxylic acid amides; cellulose synthase)",
+    "crop_ids": ["CRP-014", "CRP-042", "CRP-040", "CRP-041"],
+    "pre_harvest_interval_days": 5,
+    "dosage": "Dimethomorph 50% WDG @ 450-600 g/ha (or 80% WDG @ 255-375 g/ha) for downy mildew / late blight",
+    "safety": {
+      "toxicity_class": "WHO Class U / III (low acute toxicity, categories III-IV)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "PPDB-245", "title": "Dimethomorph (Ref: CME 151) - PPDB, University of Hertfordshire", "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/245.htm", "source_tier": 1},
+      {"ref_id": "FRAC-CAA", "title": "FRAC CAA Fungicides Working Group (code 40)", "url": "https://www.frac.info/frac-teams/working-groups/caa-fungicides/", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-209",
+    "active_ingredient": "Phoxim",
+    "category": "insecticide",
+    "mode_of_action_group": "IRAC 1B (organophosphate, AChE inhibitor)",
+    "crop_ids": ["CRP-001", "CRP-005", "CRP-060"],
+    "pre_harvest_interval_days": 14,
+    "dosage": "Phoxim 40% EC @ 1-1.5 L/ha for soil and foliar lepidopteran/soil pests",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous)",
+      "bee_toxicity": "Highly toxic to honey bees - apply away from bloom; photolabile (often soil-applied)"
+    },
+    "references": [
+      {"ref_id": "IRAC-1B", "title": "IRAC Mode of Action Classification (organophosphates, group 1B)", "url": "https://irac-online.org/documents/moa-classification/", "source_tier": 1},
+      {"ref_id": "PHOX-TOX", "title": "Phoxim neurotoxicity and intestinal damage study (AChE inhibitor)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12722516/", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-210",
+    "active_ingredient": "Emamectin Benzoate + Indoxacarb",
+    "category": "insecticide",
+    "mode_of_action_group": "IRAC 6 + 22A (avermectin GluCl allosteric modulator + oxadiazine sodium channel blocker)",
+    "crop_ids": ["CRP-005", "CRP-041", "CRP-042", "CRP-030", "CRP-203"],
+    "pre_harvest_interval_days": 7,
+    "dosage": "Combination product (e.g. Emamectin 5% + Indoxacarb) @ 100-200 g/ha for lepidopteran larvae (e.g. fall armyworm, pod borer)",
+    "safety": {
+      "toxicity_class": "WHO Class II (indoxacarb moderately hazardous; emamectin benzoate Class II)",
+      "bee_toxicity": "Moderately to highly toxic to bees (emamectin highly toxic on contact) - avoid bloom"
+    },
+    "references": [
+      {"ref_id": "IRAC-MOA", "title": "IRAC Mode of Action Classification (emamectin grp 6, indoxacarb grp 22A)", "url": "https://irac-online.org/documents/moa-classification/", "source_tier": 1},
+      {"ref_id": "BASF-IRAC", "title": "Complete IRAC Classification of Insecticide Modes of Action", "url": "https://download.basf.com/p1/8a8082587fd4b608017fe077e2ff6305/en/Complete_IRAC_Classification_of_Insecticide_Modes_of_Action", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-211",
+    "active_ingredient": "2,4-D Acid",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 4 (legacy O; synthetic auxin)",
+    "crop_ids": ["CRP-001", "CRP-005", "CRP-060"],
+    "pre_harvest_interval_days": 30,
+    "dosage": "2,4-D @ 500-1000 g a.e./ha post-emergence for broadleaf/sedge control in cereals",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous)",
+      "bee_toxicity": "Low to moderate toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "HRAC-G4", "title": "HRAC Global Group 4 - Auxin Mimics", "url": "https://hracglobal.com/who-we-are/working-groups/group-4-auxin-mimics", "source_tier": 1},
+      {"ref_id": "WSSA-SOA", "title": "WSSA/HRAC Site of Action Classification", "url": "https://www.weedscience.org/Pages/SOADescription.aspx", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-212",
+    "active_ingredient": "2,4-D Amine",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 4 (legacy O; synthetic auxin)",
+    "crop_ids": ["CRP-001", "CRP-005", "CRP-060"],
+    "pre_harvest_interval_days": 30,
+    "dosage": "2,4-D amine salt @ 500-1000 g a.e./ha (approx. 1-1.5 L/acre of 58% SL) post-emergence for broadleaf weeds",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous)",
+      "bee_toxicity": "Low to moderate toxicity to honey bees; amine salts low volatility"
+    },
+    "references": [
+      {"ref_id": "HRAC-G4", "title": "HRAC Global Group 4 - Auxin Mimics", "url": "https://hracglobal.com/who-we-are/working-groups/group-4-auxin-mimics", "source_tier": 1},
+      {"ref_id": "WSSA-SOA", "title": "WSSA/HRAC Site of Action Classification", "url": "https://www.weedscience.org/Pages/SOADescription.aspx", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-213",
+    "active_ingredient": "2,4-D Dimethyl Amine",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 4 (legacy O; synthetic auxin)",
+    "crop_ids": ["CRP-001", "CRP-005", "CRP-060"],
+    "pre_harvest_interval_days": 30,
+    "dosage": "2,4-D dimethylamine salt @ 500-1000 g a.e./ha post-emergence for broadleaf/sedge weeds in rice and maize",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous)",
+      "bee_toxicity": "Low to moderate toxicity to honey bees; low-volatility amine salt"
+    },
+    "references": [
+      {"ref_id": "HRAC-G4", "title": "HRAC Global Group 4 - Auxin Mimics", "url": "https://hracglobal.com/who-we-are/working-groups/group-4-auxin-mimics", "source_tier": 1},
+      {"ref_id": "WSSA-SOA", "title": "WSSA/HRAC Site of Action Classification", "url": "https://www.weedscience.org/Pages/SOADescription.aspx", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-214",
+    "active_ingredient": "2,4-D Dimethyl Amine",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 4 (legacy O; synthetic auxin)",
+    "crop_ids": ["CRP-001", "CRP-005", "CRP-060"],
+    "pre_harvest_interval_days": 30,
+    "dosage": "2,4-D dimethylamine salt @ 500-1000 g a.e./ha post-emergence for broadleaf/sedge weeds in rice and maize",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous)",
+      "bee_toxicity": "Low to moderate toxicity to honey bees; low-volatility amine salt"
+    },
+    "references": [
+      {"ref_id": "HRAC-G4", "title": "HRAC Global Group 4 - Auxin Mimics", "url": "https://hracglobal.com/who-we-are/working-groups/group-4-auxin-mimics", "source_tier": 1},
+      {"ref_id": "WSSA-SOA", "title": "WSSA/HRAC Site of Action Classification", "url": "https://www.weedscience.org/Pages/SOADescription.aspx", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-215",
+    "active_ingredient": "Hexaconazole",
+    "category": "fungicide",
+    "mode_of_action_group": "FRAC 3 (DMI / SBI - triazole)",
+    "crop_ids": ["CRP-001", "CRP-041", "CRP-025", "CRP-018", "CRP-019"],
+    "pre_harvest_interval_days": 30,
+    "dosage": "Hexaconazole 5% EC @ 1-2 ml/L (approx. 400-500 ml/acre; 100-125 g a.i./ha) for sheath blight, rust, powdery mildew",
+    "safety": {
+      "toxicity_class": "WHO Class III (slightly hazardous)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "FRAC-2025", "title": "FRAC Code List 2025 (DMI triazole, code 3)", "url": "https://www.frac.info/media/ljsi3qrv/frac-code-list-2025.pdf", "source_tier": 1},
+      {"ref_id": "FRAC-G3", "title": "Understanding FRAC Group 3 (DMI/SBI) fungicides - Rutgers", "url": "https://plant-pest-advisory.rutgers.edu/understanding-the-strobilurin-fungicides-frac-group-11-2015-2/", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-216",
+    "active_ingredient": "Zinc Phosphide",
+    "category": "insecticide",
+    "mode_of_action_group": "Rodenticide - acute metabolic toxicant (phosphine gas release); not an IRAC target",
+    "crop_ids": ["CRP-001", "CRP-005", "CRP-060"],
+    "pre_harvest_interval_days": 0,
+    "dosage": "RODENTICIDE: 2% bait (zinc phosphide 2% in grain/cereal bait); place 5-10 g bait per active burrow",
+    "safety": {
+      "toxicity_class": "WHO Class Ib (highly hazardous) - RODENTICIDE, not an insecticide; releases toxic phosphine gas on contact with stomach acid",
+      "bee_toxicity": "Not applicable (bait, not sprayed); high secondary-poisoning hazard to non-target mammals and birds"
+    },
+    "references": [
+      {"ref_id": "NPIC-ZNP", "title": "Zinc Phosphide General Fact Sheet - NPIC, Oregon State University", "url": "https://npic.orst.edu/factsheets/znpgen.html", "source_tier": 1},
+      {"ref_id": "APHIS-ZNP", "title": "The Use of Zinc Phosphide in Wildlife Damage Management - USDA APHIS", "url": "https://www.aphis.usda.gov/sites/default/files/10-zinc-phosphide.pdf", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-217",
+    "active_ingredient": "2,4-D Amine",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 4 (legacy O; synthetic auxin)",
+    "crop_ids": ["CRP-001", "CRP-005", "CRP-060"],
+    "pre_harvest_interval_days": 30,
+    "dosage": "2,4-D amine salt @ 500-1000 g a.e./ha post-emergence for broadleaf/sedge weeds",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous)",
+      "bee_toxicity": "Low to moderate toxicity to honey bees; low-volatility amine salt"
+    },
+    "references": [
+      {"ref_id": "HRAC-G4", "title": "HRAC Global Group 4 - Auxin Mimics", "url": "https://hracglobal.com/who-we-are/working-groups/group-4-auxin-mimics", "source_tier": 1},
+      {"ref_id": "WSSA-SOA", "title": "WSSA/HRAC Site of Action Classification", "url": "https://www.weedscience.org/Pages/SOADescription.aspx", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-218",
+    "active_ingredient": "2,4-D Dimethylamine",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 4 (legacy O; synthetic auxin)",
+    "crop_ids": ["CRP-001", "CRP-005", "CRP-060"],
+    "pre_harvest_interval_days": 30,
+    "dosage": "2,4-D dimethylamine salt @ 500-1000 g a.e./ha post-emergence for broadleaf/sedge weeds",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous)",
+      "bee_toxicity": "Low to moderate toxicity to honey bees; low-volatility amine salt"
+    },
+    "references": [
+      {"ref_id": "HRAC-G4", "title": "HRAC Global Group 4 - Auxin Mimics", "url": "https://hracglobal.com/who-we-are/working-groups/group-4-auxin-mimics", "source_tier": 1},
+      {"ref_id": "WSSA-SOA", "title": "WSSA/HRAC Site of Action Classification", "url": "https://www.weedscience.org/Pages/SOADescription.aspx", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-219",
+    "active_ingredient": "Carbosulfan",
+    "category": "insecticide",
+    "mode_of_action_group": "IRAC 1A (carbamate, AChE inhibitor)",
+    "crop_ids": ["CRP-001", "CRP-005", "CRP-030", "CRP-060", "CRP-014", "CRP-019"],
+    "pre_harvest_interval_days": 21,
+    "dosage": "Carbosulfan 25% EC @ 1-2 L/ha for rice stem borer, gall midge, sucking pests; granular soil forms also used",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous; EC25 formulation)",
+      "bee_toxicity": "Highly toxic to honey bees (carbamate) - do not apply during foraging"
+    },
+    "references": [
+      {"ref_id": "PPDB-121", "title": "Carbosulfan (Ref: OMS 3022) - PPDB, University of Hertfordshire", "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/121.htm", "source_tier": 1},
+      {"ref_id": "IRAC-1A", "title": "IRAC Mode of Action Classification (carbamates, group 1A)", "url": "https://irac-online.org/documents/moa-classification/", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-220",
+    "active_ingredient": "Fosetyl-aluminium",
+    "category": "fungicide",
+    "mode_of_action_group": "FRAC 33 (phosphonate; host defence induction / oomycete)",
+    "crop_ids": ["CRP-205", "CRP-025", "CRP-024", "CRP-042", "CRP-014"],
+    "pre_harvest_interval_days": 14,
+    "dosage": "Fosetyl-Al 80% WP/WG @ 2-2.5 g/L (2-4 kg/ha) for Phytophthora, downy mildew",
+    "safety": {
+      "toxicity_class": "WHO Class U (unlikely to present acute hazard)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "PPDB-363", "title": "Fosetyl-aluminium (Ref: RP 32545) - PPDB, University of Hertfordshire", "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/Reports/363.htm", "source_tier": 1},
+      {"ref_id": "JMPR-FOS", "title": "Fosetyl-aluminium / Phosphonic acid - FAO/WHO JMPR 2017", "url": "https://www.fao.org/fileadmin/templates/agphome/documents/Pests_Pesticides/JMPR/Evaluation2017/FOSETYL-ALUMINIUM__302___PHOSPHONIC_ACID__301_.pdf", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-221",
+    "active_ingredient": "Emamectin Benzoate",
+    "category": "insecticide",
+    "mode_of_action_group": "IRAC 6 (avermectin; glutamate-gated chloride channel allosteric modulator)",
+    "crop_ids": ["CRP-005", "CRP-041", "CRP-042", "CRP-030", "CRP-020", "CRP-203"],
+    "pre_harvest_interval_days": 7,
+    "dosage": "Emamectin benzoate 5% SG @ 100-220 g/ha (approx. 0.4-0.5 g/L; 8.4-2 g a.i./ha effective) for lepidopteran larvae incl. fall armyworm",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous; technical)",
+      "bee_toxicity": "Highly toxic to honey bees on direct contact; low residual after spray dries"
+    },
+    "references": [
+      {"ref_id": "IRAC-MOA", "title": "IRAC Mode of Action Classification (avermectins, group 6)", "url": "https://irac-online.org/documents/moa-classification/", "source_tier": 1},
+      {"ref_id": "BASF-IRAC", "title": "Complete IRAC Classification of Insecticide Modes of Action", "url": "https://download.basf.com/p1/8a8082587fd4b608017fe077e2ff6305/en/Complete_IRAC_Classification_of_Insecticide_Modes_of_Action", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-222",
+    "active_ingredient": "Tebuconazole + Trifloxystrobin",
+    "category": "fungicide",
+    "mode_of_action_group": "FRAC 3 + 11 (DMI triazole + QoI strobilurin)",
+    "crop_ids": ["CRP-001", "CRP-005", "CRP-011", "CRP-042", "CRP-025"],
+    "pre_harvest_interval_days": 21,
+    "dosage": "Tebuconazole 50% + Trifloxystrobin 25% WG @ 0.4 g/L (approx. 150-200 g/acre) for sheath blight, rust, leaf spots",
+    "safety": {
+      "toxicity_class": "WHO Class II (tebuconazole moderately hazardous); trifloxystrobin Class U",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "FRAC-2025", "title": "FRAC Code List 2025 (triazole code 3, QoI code 11)", "url": "https://www.frac.info/media/ljsi3qrv/frac-code-list-2025.pdf", "source_tier": 1},
+      {"ref_id": "FRAC-G11", "title": "FRAC Group 11 strobilurin (QoI) fungicides - Rutgers", "url": "https://plant-pest-advisory.rutgers.edu/understanding-the-strobilurin-fungicides-frac-group-11-2015-2/", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-223",
+    "active_ingredient": "Pymetrozine",
+    "category": "insecticide",
+    "mode_of_action_group": "IRAC 9B (pyridine azomethine; chordotonal organ TRPV modulator - feeding blocker)",
+    "crop_ids": ["CRP-001", "CRP-041", "CRP-042", "CRP-030", "CRP-040"],
+    "pre_harvest_interval_days": 14,
+    "dosage": "Pymetrozine 25% WP @ 150-300 g/ha for planthoppers, aphids, whiteflies (sucking pests)",
+    "safety": {
+      "toxicity_class": "WHO Class U / III (low acute toxicity, categories III-IV)",
+      "bee_toxicity": "Low toxicity to honey bees (adult oral LD50 >117 ug/bee); selective, spares natural enemies"
+    },
+    "references": [
+      {"ref_id": "IRAC-PYM", "title": "Pymetrozine - IRAC active ingredient (group 9B)", "url": "https://irac-online.org/active-ingredient/pymetrozine/", "source_tier": 1},
+      {"ref_id": "PYM-LBL", "title": "Pymetrozine Group 9B Insecticide (Endeavor) label", "url": "https://www.davey.com/media/u0fbphjv/endeavor_label.pdf", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-224",
+    "active_ingredient": "Bensulfuron-methyl + Quinclorac",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 2 + 4 (ALS inhibitor sulfonylurea + synthetic auxin)",
+    "crop_ids": ["CRP-001"],
+    "pre_harvest_interval_days": 60,
+    "dosage": "Bensulfuron-methyl + Quinclorac combination @ approx. 4 g a.i./ha bensulfuron + 250-375 g a.i./ha quinclorac for rice (barnyardgrass + broadleaf/sedge)",
+    "safety": {
+      "toxicity_class": "WHO Class U (both components low acute toxicity)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "HRAC-LOOKUP", "title": "HRAC Global Classification Lookup (sulfonylurea ALS code 2; auxin code 4)", "url": "https://hracglobal.com/tools/classification-lookup", "source_tier": 1},
+      {"ref_id": "WSSA-SOA", "title": "WSSA/HRAC Site of Action Classification", "url": "https://www.weedscience.org/Pages/SOADescription.aspx", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-225",
+    "active_ingredient": "Dinotefuran",
+    "category": "insecticide",
+    "mode_of_action_group": "IRAC 4A (neonicotinoid; nAChR competitive modulator)",
+    "crop_ids": ["CRP-001", "CRP-041", "CRP-042", "CRP-030", "CRP-040"],
+    "pre_harvest_interval_days": 14,
+    "dosage": "Dinotefuran 20% SG @ 20-40 g a.i./ha for rice planthoppers (BPH/WBPH), aphids, leafhoppers",
+    "safety": {
+      "toxicity_class": "WHO Class II (moderately hazardous)",
+      "bee_toxicity": "Highly toxic to honey bees (neonicotinoid, systemic) - do not apply during flowering"
+    },
+    "references": [
+      {"ref_id": "IRAC-4A", "title": "IRAC Mode of Action Classification (neonicotinoids, group 4A)", "url": "https://irac-online.org/documents/moa-classification/", "source_tier": 1},
+      {"ref_id": "EPA-DINO", "title": "Dinotefuran Proposed Interim Decision - US EPA", "url": "https://www.epa.gov/sites/default/files/2020-01/documents/dinotefuran_pid_signed_1.22.2020.pdf", "source_tier": 1}
+    ]
+  },
+  {
+    "id": "PCD-226",
+    "active_ingredient": "6-Benzylaminopurine",
+    "category": "biopesticide",
+    "mode_of_action_group": "Plant growth regulator (cytokinin; not an IRAC/FRAC/HRAC target)",
+    "crop_ids": ["CRP-001", "CRP-042", "CRP-024", "CRP-205"],
+    "pre_harvest_interval_days": 7,
+    "dosage": "6-BAP @ 15-100 mg/L (ppm) foliar spray for cell division, fruit set, tillering / grain filling",
+    "safety": {
+      "toxicity_class": "WHO Class U (unlikely to present acute hazard) - PLANT GROWTH REGULATOR (cytokinin), not a conventional pesticide",
+      "bee_toxicity": "Practically non-toxic to honey bees"
+    },
+    "references": [
+      {"ref_id": "BAP-PGR", "title": "Effects of BAP and gibberellic acid on growth and yield", "url": "https://www.nature.com/articles/s41598-025-27667-6", "source_tier": 2},
+      {"ref_id": "BAP-GRAIN", "title": "Exogenous 6-benzylaminopurine enhances grain filling", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9647130/", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-227",
+    "active_ingredient": "Pyrazosulfuron-ethyl",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 2 (legacy B; ALS / AHAS inhibitor - sulfonylurea)",
+    "crop_ids": ["CRP-001"],
+    "pre_harvest_interval_days": 60,
+    "dosage": "Pyrazosulfuron-ethyl 10% WP @ 20 g a.i./ha (approx. 80-90 g product/ha) pre/early post-emergence in rice",
+    "safety": {
+      "toxicity_class": "WHO Class U (unlikely to present acute hazard)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "HRAC-G2", "title": "HRAC Global Classification Lookup - Group 2 ALS inhibitors (sulfonylurea)", "url": "https://hracglobal.com/tools/classification-lookup", "source_tier": 1},
+      {"ref_id": "PADDY-RES", "title": "Dissipation and residue of herbicides in paddy fields (HPLC-MS/MS)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6352214/", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-228",
+    "active_ingredient": "Bispyribac-sodium",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 2 (legacy B; ALS / AHAS inhibitor - pyrimidinyl-benzoate)",
+    "crop_ids": ["CRP-001"],
+    "pre_harvest_interval_days": 60,
+    "dosage": "Bispyribac-sodium 10% SC @ 20-25 g a.i./ha (approx. 200-250 ml/ha) post-emergence in direct-seeded rice",
+    "safety": {
+      "toxicity_class": "WHO Class U (unlikely to present acute hazard)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "HRAC-G2", "title": "HRAC Global Classification Lookup - Group 2 ALS inhibitors (pyrimidinyl benzoate)", "url": "https://hracglobal.com/tools/classification-lookup", "source_tier": 1},
+      {"ref_id": "BISP-LBL", "title": "Bispyribac-sodium 10% SC dose in rice", "url": "https://www.awiner.com/product/bispyribac-sodium-10-sc/", "source_tier": 4}
+    ]
+  },
+  {
+    "id": "PCD-229",
+    "active_ingredient": "Atrazine",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 5 (legacy C1; PSII inhibitor - triazine)",
+    "crop_ids": ["CRP-005", "CRP-060"],
+    "pre_harvest_interval_days": 60,
+    "dosage": "Atrazine 50% WP @ 1-2 kg a.i./ha (400-800 g/acre) pre/early post-emergence in maize and sugarcane",
+    "safety": {
+      "toxicity_class": "WHO Class III (slightly hazardous)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "HRAC-G5", "title": "HRAC Global Classification Lookup - Group 5 PSII inhibitors (triazine)", "url": "https://hracglobal.com/tools/classification-lookup", "source_tier": 1},
+      {"ref_id": "ATRA-LBL", "title": "Atrazine 500 SC label - UPL", "url": "https://za.uplcorp.com/download_links/jnVlYPvUYGeqzLjADvY2fYFw6JtAxYkOoHmQFtAh.pdf", "source_tier": 3}
+    ]
+  },
+  {
+    "id": "PCD-230",
+    "active_ingredient": "Fomesafen",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 14 (legacy E; PPO inhibitor - diphenyl ether)",
+    "crop_ids": ["CRP-203", "CRP-011", "CRP-020", "CRP-021", "CRP-022", "CRP-023"],
+    "pre_harvest_interval_days": 60,
+    "dosage": "Fomesafen 25% SL @ 250-375 g a.i./ha post-emergence for broadleaf weeds in soybean/legumes",
+    "safety": {
+      "toxicity_class": "WHO Class U (unlikely to present acute hazard)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "HRAC-G14", "title": "HRAC Global Classification Lookup - Group 14 PPO inhibitors (diphenyl ether)", "url": "https://hracglobal.com/tools/classification-lookup", "source_tier": 1},
+      {"ref_id": "FOME-MOA", "title": "Fomesafen PPO-inhibitor characterization", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6843476/", "source_tier": 2}
+    ]
+  },
+  {
+    "id": "PCD-231",
+    "active_ingredient": "Quizalofop-P-ethyl",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 1 (legacy A; ACCase inhibitor - aryloxyphenoxypropionate 'fop')",
+    "crop_ids": ["CRP-203", "CRP-011", "CRP-030", "CRP-020", "CRP-021", "CRP-022"],
+    "pre_harvest_interval_days": 60,
+    "dosage": "Quizalofop-P-ethyl 5% EC @ 40-60 g a.i./ha (approx. 1 L/ha of 5% EC) post-emergence for annual/perennial grasses in broadleaf crops",
+    "safety": {
+      "toxicity_class": "WHO Class U (unlikely to present acute hazard)",
+      "bee_toxicity": "Low toxicity to honey bees"
+    },
+    "references": [
+      {"ref_id": "HRAC-G1", "title": "HRAC Global Classification Lookup - Group 1 ACCase inhibitors (FOP)", "url": "https://hracglobal.com/tools/classification-lookup", "source_tier": 1},
+      {"ref_id": "QUIZ-LBL", "title": "Quizalofop-P-ethyl 5% EC selective herbicide - product technical", "url": "https://www.hb-p.com/article/quizalofop-p-ethyl-herbicide-in-soybean-fields/", "source_tier": 4}
+    ]
+  },
+  {
+    "id": "PCD-232",
+    "active_ingredient": "Bensulfuron-methyl + Bispyribac-Sodium",
+    "category": "herbicide",
+    "mode_of_action_group": "HRAC 2 (both ALS / AHAS inhibitors - sulfonylurea + pyrimidinyl-benzoate)",
+    "crop_ids": ["CRP-001"],
+    "pre_harvest_interval_days": 60,
+    "dosage": "Bensulfuron-methyl + Bispyribac-sodium combination @ approx. 4 g a.i./ha bensulfuron + 20 g a.i./ha bispyribac for broad-spectrum weed control in rice",
+    "safety": {
+      "toxicity_class": "WHO Class U (both components low acute toxicity)",
+      "bee_toxicity": "Low toxicity to honey bees; NOTE both AIs share ALS site - elevated resistance-selection risk"
+    },
+    "references": [
+      {"ref_id": "HRAC-G2", "title": "HRAC Global Classification Lookup - Group 2 ALS inhibitors", "url": "https://hracglobal.com/tools/classification-lookup", "source_tier": 1},
+      {"ref_id": "ALS-XRES", "title": "Cross-resistance to bispyribac-sodium and bensulfuron-methyl (ALS)", "url": "https://www.academia.edu/3823524/Cross_resistance_to_bispyribac_sodium_and_bensulfuron_methyl_in_Echinochloa_phyllopogon_and_Cyperus_difformis", "source_tier": 2}
+    ]
+  }
+]

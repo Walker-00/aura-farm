@@ -1,0 +1,275 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://myanmar-agri.kb/schemas/irrigation.schema.json",
+  "title": "irrigation",
+  "$comment": "Irrigation source/system profiles. v10 source: irrigation_scheduling + water_resources.",
+  "type": "object",
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "description": "Parallel English / Myanmar Unicode text (UTF-8, never Zawgyi).",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "quality_flag": {
+      "type": "string",
+      "enum": [
+        "V",
+        "E",
+        "M",
+        "U"
+      ],
+      "description": "V=Verified, E=Estimated, M=Modeled, U=Unverified"
+    },
+    "measured_value": {
+      "type": "object",
+      "description": "Numeric fact carrying range, unit, quality flag and provenance.",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "typical": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "type": "object",
+      "properties": {
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "conflicting_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "ref_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "url": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "local_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scientific_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^IRR-\\d{3,}$"
+    },
+    "names": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "water_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "availability_by_month": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "month": {
+            "type": "string"
+          },
+          "availability": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "irrigation_systems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "type": "string"
+          },
+          "system_efficiency_percent": {
+            "type": "number"
+          },
+          "capex_mmk": {
+            "type": "number"
+          },
+          "opex_mmk_per_acre": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "water_quality": {
+      "type": "object",
+      "properties": {
+        "salinity_dS_m": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "ph": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "sodium_hazard": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "energy_source": {
+      "type": "string"
+    },
+    "energy_cost_mmk": {
+      "type": "number"
+    },
+    "command_area_acres": {
+      "type": "number"
+    },
+    "reliability": {
+      "type": "string"
+    },
+    "groundwater_depth_m": {
+      "$ref": "#/$defs/measured_value"
+    },
+    "compatible_crop_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "location_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cost": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/bilingual"
+      }
+    },
+    "data_quality": {
+      "$ref": "#/$defs/data_quality"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "names",
+    "water_sources",
+    "irrigation_systems",
+    "compatible_crop_ids",
+    "references"
+  ],
+  "additionalProperties": false
+}

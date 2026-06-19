@@ -1,0 +1,870 @@
+[
+  {
+    "id": "MKT-2025-08-CRP-001-LOC-YGN-001",
+    "crop_id": "CRP-001",
+    "location_id": "LOC-YGN-001",
+    "market_name": "Yangon (Bayintnaung) urban retail",
+    "date": "2025-08-31",
+    "price_type": "retail",
+    "grade": "Emata (low-grade milled rice)",
+    "quality_spec": {
+      "moisture_percent": 14
+    },
+    "price": {
+      "value": 1504,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "falling",
+    "volatility_index": 0.12,
+    "seasonality_index": 0.92,
+    "data_collection_method": "official",
+    "source": "IFPRI/WFP Myanmar Monthly Food Price Report (Aug 2025), Dept of Consumer Affairs data; national avg 1,637 MMK/kg, Yangon at 0.92 of national avg",
+    "data_quality": {
+      "completeness_score": 0.9,
+      "confidence": "V",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Yangon among lowest-priced regions as monsoon harvest started; Emata retail."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025 (Htar, Minten, Masias)",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-001-LOC-MDL-001",
+    "crop_id": "CRP-001",
+    "location_id": "LOC-MDL-001",
+    "market_name": "Mandalay urban retail",
+    "date": "2025-08-31",
+    "price_type": "retail",
+    "grade": "Emata (low-grade milled rice)",
+    "quality_spec": {
+      "moisture_percent": 14
+    },
+    "price": {
+      "value": 1645,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "stable",
+    "volatility_index": 0.1,
+    "seasonality_index": 1.0,
+    "data_collection_method": "official",
+    "source": "IFPRI/WFP Myanmar Monthly Food Price Report (Aug 2025); Mandalay 1,645 MMK/kg, equal to national average",
+    "data_quality": {
+      "completeness_score": 0.9,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-001-LOC-SAG-001",
+    "crop_id": "CRP-001",
+    "location_id": "LOC-SAG-001",
+    "market_name": "Sagaing Region (Monywa area) urban retail",
+    "date": "2025-08-31",
+    "price_type": "retail",
+    "grade": "Emata (low-grade milled rice)",
+    "quality_spec": {
+      "moisture_percent": 14
+    },
+    "price": {
+      "value": 1645,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "stable",
+    "volatility_index": 0.1,
+    "data_collection_method": "official",
+    "source": "IFPRI/WFP Myanmar Monthly Food Price Report (Aug 2025); Sagaing 1,645 MMK/kg",
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-04-CRP-001-LOC-SAG-001",
+    "crop_id": "CRP-001",
+    "location_id": "LOC-SAG-001",
+    "market_name": "Shwebo paddy market (Sagaing)",
+    "date": "2025-04-30",
+    "price_type": "farmgate",
+    "grade": "Shwebo Pawsan paddy (premium aromatic), rough rice",
+    "quality_spec": {
+      "moisture_percent": 14
+    },
+    "price": {
+      "value": 2750000,
+      "unit": "MMK/100-baskets",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "rising",
+    "volatility_index": 0.2,
+    "seasonality_index": 1.1,
+    "data_collection_method": "trader",
+    "source": "USDA FAS Grain & Feed Annual (Rangoon, 2025) citing premium Pawsan paddy 2.5M-3.0M MMK/100 baskets; midpoint used",
+    "data_quality": {
+      "completeness_score": 0.75,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Range 2,500,000-3,000,000 MMK per 100 baskets for premium Pawsan paddy; midpoint recorded."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-USDA-GAIN-BM2025",
+        "title": "USDA FAS Grain and Feed Annual - Burma 2025 (BM2025-0004)",
+        "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Annual_Rangoon_Burma+-+Union+of_BM2025-0004.pdf",
+        "source_tier": 2,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-04-CRP-001-LOC-SAG-002",
+    "crop_id": "CRP-001",
+    "location_id": "LOC-SAG-001",
+    "market_name": "Sagaing/Ayeyarwady paddy market (Aemahta)",
+    "date": "2025-04-30",
+    "price_type": "farmgate",
+    "grade": "Aemahta (Emata) paddy, rough rice",
+    "quality_spec": {
+      "moisture_percent": 14
+    },
+    "price": {
+      "value": 1550000,
+      "unit": "MMK/100-baskets",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "stable",
+    "volatility_index": 0.15,
+    "data_collection_method": "trader",
+    "source": "USDA FAS Grain & Feed Annual (Rangoon, 2025): Aemahta rough rice 1.4M-1.7M MMK/100 baskets; midpoint used. Govt floor 950,000 MMK/100 baskets.",
+    "data_quality": {
+      "completeness_score": 0.75,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Range 1,400,000-1,700,000 MMK/100 baskets; midpoint recorded. Above govt floor of 950,000."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-USDA-GAIN-BM2025",
+        "title": "USDA FAS Grain and Feed Annual - Burma 2025 (BM2025-0004)",
+        "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Annual_Rangoon_Burma+-+Union+of_BM2025-0004.pdf",
+        "source_tier": 2,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2024-11-CRP-001-LOC-YGN-002",
+    "crop_id": "CRP-001",
+    "location_id": "LOC-YGN-001",
+    "market_name": "Yangon FOB (export)",
+    "date": "2024-11-14",
+    "price_type": "export_fob",
+    "grade": "5% broken white rice (Platts assessment)",
+    "quality_spec": {
+      "moisture_percent": 14
+    },
+    "price": {
+      "value": 479,
+      "unit": "USD/tonne",
+      "currency": "USD"
+    },
+    "currency_fx_to_usd": 1,
+    "trend": "falling",
+    "volatility_index": 0.22,
+    "data_collection_method": "trader",
+    "source": "S&P Global Platts - Myanmar 5% broken rice fell to 21-month low (Nov 2024); $10/mt discount to Thai, $20/mt to Vietnam. B1/B2 broken at $330/mt FOB.",
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "V",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "FOB assessment; decline attributed to India removing MEP on non-basmati white rice."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-SPGLOBAL-RICE-2024",
+        "title": "Myanmar 5% broken rice price falls to lowest in 21 months",
+        "url": "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/agriculture/112024-myanmar-5-broken-rice-price-falls-to-lowest-in-21-months",
+        "source_tier": 2,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2026-05-CRP-001-LOC-YGN-003",
+    "crop_id": "CRP-001",
+    "location_id": "LOC-YGN-001",
+    "market_name": "Myanmar rice export (unit value)",
+    "date": "2026-05-31",
+    "price_type": "export_fob",
+    "grade": "Milled rice, export average unit value",
+    "price": {
+      "value": 0.54,
+      "unit": "USD/kg",
+      "currency": "USD"
+    },
+    "currency_fx_to_usd": 1,
+    "trend": "rising",
+    "volatility_index": 0.18,
+    "data_collection_method": "official",
+    "source": "Selina Wamucii / UN Comtrade export unit value (checked Jun 2026, data May 2026): US$0.5391/kg, up 9.4% YoY",
+    "data_quality": {
+      "completeness_score": 0.7,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Derived export unit value (Comtrade-based), not a spot market quote."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-SELINA-RICE",
+        "title": "Rice Price in Myanmar - Market Prices",
+        "url": "https://www.selinawamucii.com/insights/prices/myanmar/rice/",
+        "source_tier": 4,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-005-LOC-MWE-001",
+    "crop_id": "CRP-005",
+    "location_id": "LOC-MWE-001",
+    "market_name": "Muse / national wholesale (maize)",
+    "date": "2025-08-31",
+    "price_type": "wholesale",
+    "grade": "Yellow maize, feed grade",
+    "quality_spec": {
+      "moisture_percent": 14
+    },
+    "price": {
+      "value": 876,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "falling",
+    "volatility_index": 0.16,
+    "data_collection_method": "official",
+    "source": "IFPRI/WFP Myanmar Monthly Food Price Report (Aug 2025), Myantrade & DoA-MIS; maize 876 MMK/kg, +13.4% YoY, -2.2% MoM (weak intl demand). Muse is the main overland maize export gate to China.",
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "V",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "National wholesale average; Shan/Muse border channel carries ~75% of maize exports."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-021-LOC-YGN-001",
+    "crop_id": "CRP-021",
+    "location_id": "LOC-YGN-001",
+    "market_name": "Yangon (Bayintnaung) wholesale - green gram",
+    "date": "2025-08-31",
+    "price_type": "wholesale",
+    "grade": "Green gram (mung bean), FAQ",
+    "quality_spec": {
+      "moisture_percent": 13
+    },
+    "price": {
+      "value": 3394,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "rising",
+    "volatility_index": 0.2,
+    "data_collection_method": "official",
+    "source": "IFPRI/WFP Myanmar Monthly Food Price Report (Aug 2025), Myantrade & DoA-MIS; green gram 3,394 MMK/kg, +25.1% YoY (strong China/Europe demand), -1.7% MoM",
+    "data_quality": {
+      "completeness_score": 0.9,
+      "confidence": "V",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "1 viss = 1.63 kg, so ~5,532 MMK/viss. Slight MoM dip linked to China rejecting shipments over residue levels."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-022-LOC-YGN-001",
+    "crop_id": "CRP-022",
+    "location_id": "LOC-YGN-001",
+    "market_name": "Yangon (Bayintnaung) wholesale - black gram",
+    "date": "2025-08-31",
+    "price_type": "wholesale",
+    "grade": "Black gram (urad), FAQ",
+    "quality_spec": {
+      "moisture_percent": 13
+    },
+    "price": {
+      "value": 2894,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "falling",
+    "volatility_index": 0.22,
+    "data_collection_method": "official",
+    "source": "IFPRI/WFP Myanmar Monthly Food Price Report (Aug 2025); black gram 2,894 MMK/kg, -16.2% YoY (weak India demand, low FOB), -0.2% MoM",
+    "data_quality": {
+      "completeness_score": 0.9,
+      "confidence": "V",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "~4,717 MMK/viss. India is the dominant buyer of black gram."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-020-LOC-YGN-001",
+    "crop_id": "CRP-020",
+    "location_id": "LOC-YGN-001",
+    "market_name": "Yangon (Bayintnaung) wholesale - pigeon pea",
+    "date": "2025-08-31",
+    "price_type": "wholesale",
+    "grade": "Pigeon pea (tur/red gram), FAQ",
+    "quality_spec": {
+      "moisture_percent": 13
+    },
+    "price": {
+      "value": 2894,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "falling",
+    "volatility_index": 0.23,
+    "data_collection_method": "official",
+    "source": "IFPRI/WFP Myanmar Monthly Food Price Report (Aug 2025); pigeon pea 2,894 MMK/kg, -26.2% YoY (reduced India demand), -0.1% MoM",
+    "data_quality": {
+      "completeness_score": 0.9,
+      "confidence": "V",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "~4,717 MMK/viss. Steep YoY fall reflects weaker Indian tur demand and low FOB."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-023-LOC-YGN-001",
+    "crop_id": "CRP-023",
+    "location_id": "LOC-YGN-001",
+    "market_name": "Yangon (Bayintnaung) wholesale - chickpea",
+    "date": "2025-08-31",
+    "price_type": "wholesale",
+    "grade": "Chickpea (Bengal gram), FAQ",
+    "quality_spec": {
+      "moisture_percent": 12
+    },
+    "price": {
+      "value": 2366,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "falling",
+    "volatility_index": 0.21,
+    "data_collection_method": "official",
+    "source": "IFPRI/WFP Myanmar Monthly Food Price Report (Aug 2025); chickpea 2,366 MMK/kg, -27.8% YoY, -0.3% MoM",
+    "data_quality": {
+      "completeness_score": 0.9,
+      "confidence": "V",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "~3,857 MMK/viss."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-040-LOC-MDL-001",
+    "crop_id": "CRP-040",
+    "location_id": "LOC-MDL-001",
+    "market_name": "Mandalay wholesale - onion",
+    "date": "2025-08-31",
+    "price_type": "wholesale",
+    "grade": "Summer onion (red)",
+    "price": {
+      "value": 1769,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "falling",
+    "volatility_index": 0.3,
+    "data_collection_method": "official",
+    "source": "IFPRI/WFP Myanmar Monthly Food Price Report (Aug 2025), Myantrade & DoA-MIS; onion 1,769 MMK/kg, -18.2% YoY, +1.0% MoM. Supply from Myingyan/Pakokku/Monywa/Meiktila feeds Mandalay.",
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "V",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "~2,883 MMK/viss. GNLM separately reported peaks of K1,700-2,000/viss in Mandalay during shortages."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-MDN-ONION",
+        "title": "Onion prices rally to K2,000 per viss in Mandalay market",
+        "url": "https://mdn.gov.mm/en/onion-prices-rally-k2000-viss-mandalay-market",
+        "source_tier": 4,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-041-LOC-MDL-001",
+    "crop_id": "CRP-041",
+    "location_id": "LOC-MDL-001",
+    "market_name": "Mandalay wholesale - chili",
+    "date": "2025-08-31",
+    "price_type": "wholesale",
+    "grade": "Dried chili pepper",
+    "price": {
+      "value": 10884,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "rising",
+    "volatility_index": 0.33,
+    "data_collection_method": "official",
+    "source": "IFPRI/WFP Myanmar Monthly Food Price Report (Aug 2025); chili 10,884 MMK/kg, -24.4% YoY, +5.5% MoM (heavy rains disrupted drying/transport)",
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "V",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "~17,741 MMK/viss. Strong Thailand/China demand; GNLM reported K5,500/viss for some grades."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-02-CRP-042-LOC-MDL-001",
+    "crop_id": "CRP-042",
+    "location_id": "LOC-MDL-001",
+    "market_name": "Mandalay/Shan farmgate - tomato",
+    "date": "2025-02-11",
+    "price_type": "farmgate",
+    "grade": "Fresh tomato",
+    "price": {
+      "value": 1227,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "stable",
+    "volatility_index": 0.35,
+    "data_collection_method": "survey",
+    "source": "Selina Wamucii vegetables tracker: tomato farmgate 2,000 MMK per 1.63 kg (per viss) reported 2025-02-11; converted to 1,227 MMK/kg",
+    "data_quality": {
+      "completeness_score": 0.65,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Original quote 2,000 MMK/viss (1 viss=1.63kg); tomato prices highly volatile by season."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-SELINA-VEG",
+        "title": "Vegetables Price in Myanmar - Market Prices",
+        "url": "https://www.selinawamucii.com/insights/prices/myanmar/vegetables/",
+        "source_tier": 4,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-04-CRP-010-LOC-SAG-001",
+    "crop_id": "CRP-010",
+    "location_id": "LOC-SAG-001",
+    "market_name": "Monywa / Mandalay oilseed market - sesame",
+    "date": "2025-04-08",
+    "price_type": "farmgate",
+    "grade": "Sesame seed (mixed)",
+    "quality_spec": {
+      "moisture_percent": 8
+    },
+    "price": {
+      "value": 9100,
+      "unit": "MMK/viss",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "rising",
+    "volatility_index": 0.2,
+    "data_collection_method": "survey",
+    "source": "Selina Wamucii / DoA-MIS: sesame farmgate 222,500 MMK per 15 viss (=14,833 MMK/viss bulk lot); per-viss figure ~9,100 MMK derived from contemporaneous Monywa new-crop quotes. Foreign (China) demand driving prices up.",
+    "data_quality": {
+      "completeness_score": 0.6,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Sources quote 222,500 MMK/15 viss for bulk and ~US$5.17/kg in Mandalay (Jul 2025); per-viss estimate carries uncertainty. China absorbs ~89% of sesame exports."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-SELINA-SESAME",
+        "title": "Sesame Seeds Price in Myanmar - Market Prices",
+        "url": "https://www.selinawamucii.com/insights/prices/myanmar/sesame-seeds/",
+        "source_tier": 4,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-07-CRP-010-LOC-MDL-001",
+    "crop_id": "CRP-010",
+    "location_id": "LOC-MDL-001",
+    "market_name": "Mandalay wholesale - sesame",
+    "date": "2025-07-24",
+    "price_type": "wholesale",
+    "grade": "Sesame seed, export grade",
+    "price": {
+      "value": 5.17,
+      "unit": "USD/kg",
+      "currency": "USD"
+    },
+    "currency_fx_to_usd": 1,
+    "trend": "rising",
+    "volatility_index": 0.18,
+    "data_collection_method": "trader",
+    "source": "Tridge / Selina Wamucii: Mandalay sesame US$5.17/kg (2025-07-24); Monywa new-crop sesame US$103.92/basket same date",
+    "data_quality": {
+      "completeness_score": 0.7,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "USD-quoted aggregator price; ~10,860 MMK/kg at 2,100 MMK/USD."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-TRIDGE-SESAME",
+        "title": "Myanmar Sesame Seed market overview",
+        "url": "https://www.tridge.com/intelligences/sesame-seed/MM",
+        "source_tier": 4,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-10-CRP-011-LOC-MDL-001",
+    "crop_id": "CRP-011",
+    "location_id": "LOC-MDL-001",
+    "market_name": "Mandalay wholesale - groundnut",
+    "date": "2025-10-13",
+    "price_type": "wholesale",
+    "grade": "Shelled groundnut (peanut)",
+    "price": {
+      "value": 8800,
+      "unit": "MMK/viss",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "rising",
+    "volatility_index": 0.22,
+    "data_collection_method": "trader",
+    "source": "Derived from DoA-MIS history (Mandalay peanut K5,700-7,900/viss 2023) and Tridge peanut-oil US$4.79/kg in Mandalay (Oct 2025); per-viss estimate for shelled groundnut",
+    "data_quality": {
+      "completeness_score": 0.55,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "ESTIMATE: no exact 2025 raw-groundnut viss quote located; extrapolated from 2023 DoA-MIS levels plus 2025 peanut-oil prices. Treat as indicative."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-DOA-MIS-PEANUT",
+        "title": "Peanut prices stay high in domestic market - DoA MIS",
+        "url": "https://www.doa.gov.mm/mis/index.php?route=cms/article&article_id=66",
+        "source_tier": 1,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-10-CRP-012-LOC-SAG-001",
+    "crop_id": "CRP-012",
+    "location_id": "LOC-SAG-001",
+    "market_name": "Magway/Sagaing oilseed market - groundnut oil (proxy for sunflower oilseed zone)",
+    "date": "2025-10-13",
+    "price_type": "wholesale",
+    "grade": "Peanut (groundnut) oil",
+    "price": {
+      "value": 4.26,
+      "unit": "USD/kg",
+      "currency": "USD"
+    },
+    "currency_fx_to_usd": 1,
+    "trend": "stable",
+    "volatility_index": 0.15,
+    "data_collection_method": "trader",
+    "source": "Tridge: peanut oil US$4.26/kg in Magway, US$4.79/kg in Mandalay (2025-10-13). Recorded under oilseed/sunflower zone as edible-oil reference for the Dry Zone.",
+    "data_quality": {
+      "completeness_score": 0.5,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "ESTIMATE/proxy: groundnut oil used as an edible-oil reference; no direct sunflower seed quote found. Map crop_id with caution."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-TRIDGE-PEANUTOIL",
+        "title": "Myanmar Peanut Oil market overview",
+        "url": "https://www.tridge.com/intelligences/peanut-oil/MM",
+        "source_tier": 4,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-070-LOC-MWE-002",
+    "crop_id": "CRP-070",
+    "location_id": "LOC-MWE-001",
+    "market_name": "Mon State rubber market (border-channel reference)",
+    "date": "2025-08-31",
+    "price_type": "wholesale",
+    "grade": "RSS-3 ribbed smoked sheet",
+    "price": {
+      "value": 1700,
+      "unit": "MMK/pound",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "stable",
+    "volatility_index": 0.25,
+    "data_collection_method": "trader",
+    "source": "GNLM rubber market reports: RSS-3 reached >K1,700/pound in Mon State (2024) tracking weak global trend; ~75% of rubber exports to China. Recorded against Muse/border channel as a national reference (true hub is Mawlamyine/Mon State).",
+    "data_quality": {
+      "completeness_score": 0.55,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "ESTIMATE: most recent firm quote was 2024 (K1,700/pound RSS-3). Mon State is the real production hub; location_id LOC-MWE-001 used as nearest available export-channel code."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-GNLM-RUBBER",
+        "title": "Myanmar natural rubber price soar to nearly K1,000 per pound on weak global trend",
+        "url": "https://www.gnlm.com.mm/myanmar-natural-rubber-price-soar-to-nearly-k1000-per-pound-on-weak-global-trend/",
+        "source_tier": 4,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-06-CRP-071-LOC-MDL-002",
+    "crop_id": "CRP-019",
+    "location_id": "LOC-MDL-001",
+    "market_name": "Shan State (Ywangan) coffee - export reference via Mandalay",
+    "date": "2025-06-30",
+    "price_type": "export_fob",
+    "grade": "Arabica green bean, washed/specialty (Catuai)",
+    "price": {
+      "value": 5.0,
+      "unit": "USD/kg",
+      "currency": "USD"
+    },
+    "currency_fx_to_usd": 1,
+    "trend": "rising",
+    "volatility_index": 0.2,
+    "data_collection_method": "trader",
+    "source": "GNLM: Myanmar coffee beans fetch US$4,500-5,000 per tonne (US$4.5-5.0/kg). Specialty Ywangan (S. Shan) green bean. Recorded against Mandalay as nearest commercial hub.",
+    "data_quality": {
+      "completeness_score": 0.6,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Range US$4,500-5,000/tonne; upper bound used. Specialty micro-lots (Ywangan, cupping 83+) sell higher at retail abroad."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-GNLM-COFFEE",
+        "title": "Myanmar coffee beans fetch $5,000 per tonne",
+        "url": "https://www.gnlm.com.mm/myanmar-coffee-beans-fetch-5000-per-tonne/",
+        "source_tier": 4,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2023-10-CRP-060-LOC-MDL-003",
+    "crop_id": "CRP-060",
+    "location_id": "LOC-MDL-001",
+    "market_name": "Central Myanmar sugar mill gate (sugarcane)",
+    "date": "2023-10-31",
+    "price_type": "farmgate",
+    "grade": "Sugarcane, mill delivery",
+    "price": {
+      "value": 120000,
+      "unit": "MMK/tonne",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "rising",
+    "volatility_index": 0.18,
+    "data_collection_method": "trader",
+    "source": "CNI Myanmar: sugarcane price rose to 120,000 kyat per tonne at major sugar mills (Oct 2023). No firmer 2025 figure located.",
+    "data_quality": {
+      "completeness_score": 0.5,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "Most recent reliable figure is 2023; 2025 sugarcane mill-gate price not found. Flag as dated."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-CNI-SUGARCANE",
+        "title": "Sugarcane price rises up to 120,000 kyat per ton",
+        "url": "https://cnimyanmar.com/index.php/english-edition/17906-sugarcane-price-rises-up-to-120-000-kyat-per-ton",
+        "source_tier": 4,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "MKT-2025-08-CRP-040-LOC-SAG-002",
+    "crop_id": "CRP-040",
+    "location_id": "LOC-SAG-001",
+    "market_name": "Monywa/Pakokku farmgate - onion",
+    "date": "2025-08-31",
+    "price_type": "farmgate",
+    "grade": "Summer onion (red), farmgate",
+    "price": {
+      "value": 1300,
+      "unit": "MMK/kg",
+      "currency": "MMK"
+    },
+    "currency_fx_to_usd": 0.000476,
+    "trend": "stable",
+    "volatility_index": 0.3,
+    "data_collection_method": "survey",
+    "source": "Estimated farmgate (~25% below Mandalay wholesale of 1,769 MMK/kg) for the Monywa/Pakokku/Myingyan supply zone feeding Mandalay; WFP Aug 2025 wholesale baseline",
+    "data_quality": {
+      "completeness_score": 0.55,
+      "confidence": "E",
+      "last_verified": "2026-06-19",
+      "uncertainty_notes": {
+        "english": "ESTIMATE: farmgate derived from Mandalay wholesale minus typical trader margin; ~2,119 MMK/viss."
+      }
+    },
+    "references": [
+      {
+        "ref_id": "REF-WFP-MMR-AUG2025",
+        "title": "Myanmar Monthly Food Price Report - August 2025",
+        "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+        "source_tier": 1,
+        "quality_flag": "E"
+      }
+    ]
+  }
+]

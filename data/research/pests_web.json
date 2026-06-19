@@ -1,0 +1,2896 @@
+[
+  {
+    "id": "PST-101",
+    "names": {
+      "english": "Fall Armyworm",
+      "myanmar_unicode": "မြေပဲဖွာပိုး (ပြောင်းဖူးဖွာပိုး)",
+      "scientific_name": "Spodoptera frugiperda",
+      "local_names": [
+        "Fall armyworm",
+        "ပြောင်းဖူးဖွာပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Noctuidae",
+      "order": "Lepidoptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 24,
+        "max": 40
+      },
+      "generations_per_year": {
+        "min": 4,
+        "max": 8,
+        "quality_flag": "E"
+      },
+      "host_range": "polyphagous; >350 host plants, strongly prefers maize, also sorghum, rice, sugarcane, cotton, vegetables",
+      "overwintering_stage": "no true diapause; survives year-round in tropics as larvae/pupae",
+      "active_periods": [
+        "whorl stage of maize",
+        "vegetative stage"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 20,
+        "opt": 28,
+        "max": 30
+      },
+      "preferred_humidity": "moderate-high",
+      "degree_day_model": {
+        "base_temp_c": 10,
+        "dd_per_generation": 559
+      },
+      "active_months": [
+        "May",
+        "June",
+        "July",
+        "August",
+        "September"
+      ]
+    },
+    "migratory": true,
+    "spread_mechanism": "long-distance adult flight (can fly 100+ km per night); larvae spread by wind and transported plant material",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-005",
+        "damage_level": "severe",
+        "affected_growth_stage": "vegetative/whorl",
+        "economic_threshold": "5% damaged whorls (seedling) / 20% damaged whorls (mid-whorl) or 12% damaged plants",
+        "economic_injury_level": "~20% defoliation"
+      },
+      {
+        "crop_id": "CRP-001",
+        "damage_level": "moderate",
+        "affected_growth_stage": "vegetative",
+        "economic_threshold": "scout for windowing on young leaves"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Ragged holes and windowing (papery patches) on leaves; sawdust-like frass in whorl.",
+        "myanmar_unicode": "အရွက်များတွင် ပေါက်ပြဲများနှင့် ပြူတင်းပေါက်ပုံ စားကျက်အမှတ်များ၊ အလယ်ရွက်တွင် ချေးမှုန့်များ။"
+      },
+      {
+        "english": "Larva with inverted Y on head and four dark spots in a square on the second-last segment.",
+        "myanmar_unicode": "ပိုးကောင်ဦးခေါင်းတွင် Y ပုံနှင့် နောက်ဆုံးအပိုင်းတွင် အစက်အပြောက်လေးစက်။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Inspect 10 plants in 5 spots (W-pattern) weekly; check whorls for frass and larvae.",
+        "myanmar_unicode": "တစ်ပတ်လျှင် W ပုံစံ ၅ နေရာတွင် အပင် ၁၀ ပင်စီ စစ်ဆေးပါ။"
+      },
+      "frequency": "weekly from emergence",
+      "trap_type": "pheromone (bucket/delta) traps"
+    },
+    "natural_enemies": [
+      "Trichogramma spp.",
+      "Telenomus remus",
+      "Cotesia marginiventris",
+      "earwigs",
+      "ladybird beetles",
+      "Metarhizium / Beauveria fungi"
+    ],
+    "resistance_status": "documented resistance to some pyrethroids, carbamates and organophosphates",
+    "damage": {
+      "description": {
+        "english": "Whorl and ear feeding by larvae reduces photosynthesis and yield; first detected on maize in Myanmar (Mandalay & Ayeyarwady) Dec 2018-Jan 2019.",
+        "myanmar_unicode": "ပိုးကောင်များ အလယ်ရွက်နှင့် အသီးကို စားသဖြင့် အထွက်နှုန်းကျဆင်းသည်။ ၂၀၁၈-၂၀၁၉ တွင် မြန်မာတွင် ပထမဆုံးတွေ့ရှိ။"
+      },
+      "economic_impact": "high; major threat to maize production in Myanmar and SE Asia",
+      "yield_loss_percentage": {
+        "min": 15,
+        "max": 50,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Early and synchronous planting; crop rotation; deep ploughing to expose pupae.",
+          "myanmar_unicode": "စောစီးညီညာ စိုက်ပျိုးခြင်း၊ အလှည့်ကျစိုက်ပျိုးခြင်း၊ မြေနက်ထွန်ယက်ခြင်း။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Neem-based sprays; apply sand/ash or Bt to whorl; conserve natural enemies; egg-mass handpicking.",
+          "myanmar_unicode": "တမာဆေးဖျန်းခြင်း၊ အလယ်ရွက်ထဲ သဲ/ပြာထည့်ခြင်း၊ ဥအစုများ လက်ဖြင့်ဖယ်ရှားခြင်း။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Spinetoram",
+          "application_method": "foliar spray into whorl",
+          "dosage": "per label (~60 ml/acre)"
+        },
+        {
+          "active_ingredient": "Chlorantraniliprole",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Emamectin benzoate",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-RELIEFWEB-FAW-MM",
+        "title": "First Detection Report of Fall Armyworm Spodoptera frugiperda on Maize in Myanmar",
+        "url": "https://reliefweb.int/report/myanmar/first-detection-report-fall-armyworm-spodoptera-frugiperda-lepidoptra-noctuidae-maize",
+        "source_tier": 2,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-FAO-FAW-MANUAL",
+        "title": "FAO Manual on Integrated Fall Armyworm Management",
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/9b3b2198-00ef-4484-91e6-fc8c87a505c5/content",
+        "source_tier": 1,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-SD-FAW-THRESH",
+        "title": "Global crop impacts, yield losses and action thresholds for fall armyworm: a review",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261219421001113",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-102",
+    "names": {
+      "english": "Brown Planthopper",
+      "myanmar_unicode": "ကျိုင်းညိုပိုး (စပါးကျိုင်းညို)",
+      "scientific_name": "Nilaparvata lugens",
+      "local_names": [
+        "BPH",
+        "ကျိုင်းညို"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Delphacidae",
+      "order": "Hemiptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 18,
+        "max": 30
+      },
+      "generations_per_year": {
+        "min": 8,
+        "max": 12,
+        "quality_flag": "E"
+      },
+      "host_range": "monophagous on rice (Oryza sativa) and wild rice",
+      "overwintering_stage": "adults/eggs; persists year-round in tropics, migrates seasonally",
+      "active_periods": [
+        "tillering",
+        "booting",
+        "maturity"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 25,
+        "opt": 28,
+        "max": 30
+      },
+      "preferred_humidity": "high (>80%)",
+      "active_months": [
+        "June",
+        "July",
+        "August",
+        "September",
+        "October"
+      ]
+    },
+    "migratory": true,
+    "spread_mechanism": "long-distance windborne migration of macropterous (winged) adults; local build-up favoured by close planting and excess nitrogen",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "damage_level": "severe",
+        "affected_growth_stage": "tillering to maturity",
+        "economic_threshold": "1 insect per tiller (before flowering); 1-2 insects per hill at vegetative; spray if >3-5 per tiller",
+        "economic_injury_level": "~400-500 nymphs per hill causes hopperburn"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Circular patches of plants turning orange-yellow then brown and drying ('hopperburn'); honeydew and sooty mould at plant base.",
+        "myanmar_unicode": "အပင်များ လိမ္မော်ဝါမှ အညိုရောင်ပြောင်း၍ ခြောက်သွေ့သွားသည် (ဟော့ပါဘန်း)၊ ပင်ခြေတွင် ချိုရည်နှင့် မဲမှို။"
+      },
+      {
+        "english": "Hoppers cluster at the base of tillers above the water line.",
+        "myanmar_unicode": "ပိုးများ ပင်ခြေ ရေမျက်နှာပြင်အပေါ်တွင် စုဝေးနေသည်။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Part the canopy and tap plant base over water; count hoppers per hill weekly.",
+        "myanmar_unicode": "ပင်ခြေကို ရေပေါ်တွင် ခါချ၍ တစ်ခုံစီ ပိုးအရေအတွက် ရေတွက်ပါ။"
+      },
+      "frequency": "weekly",
+      "trap_type": "light trap"
+    },
+    "natural_enemies": [
+      "Cyrtorhinus lividipennis (mirid bug)",
+      "Lycosa / wolf spiders",
+      "Anagrus egg parasitoids",
+      "Microvelia",
+      "Veliid bugs"
+    ],
+    "resistance_status": "biotypes overcome major resistance genes; resistance to several insecticides; resurgence triggered by broad-spectrum pesticides",
+    "damage": {
+      "description": {
+        "english": "Sucks phloem sap causing hopperburn; transmits Rice Grassy Stunt and Rice Ragged Stunt viruses.",
+        "myanmar_unicode": "ဆဲလ်ရည်စုပ်ယူ၍ ဟော့ပါဘန်းဖြစ်စေသည်၊ စပါးမြက်ပင်ထောင်နှင့် စုတ်ပြတ်ထောင်ဗိုင်းရပ်စ် ကူးစက်သည်။"
+      },
+      "economic_impact": "very high; can cause total crop loss in outbreak fields",
+      "yield_loss_percentage": {
+        "min": 10,
+        "max": 60,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Use resistant varieties; avoid excess nitrogen; wider spacing; synchronous planting; alternate wetting and drying.",
+          "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ၊ နိုက်ထရိုဂျင်မိုလွန်းခြင်းရှောင်ပါ၊ ကြားအကွာအဝေးထားပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Conserve natural enemies; avoid early-season insecticides; bund flowering plants (sesame, sunflower); drain field briefly.",
+          "myanmar_unicode": "သဘာဝရန်သူများ ထိန်းသိမ်းပါ၊ စောစီး ပိုးသတ်ဆေးရှောင်ပါ၊ လယ်ကန်သင်းတွင် ပန်းပင်စိုက်ပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Pymetrozine",
+          "application_method": "foliar spray directed to plant base",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Buprofezin",
+          "application_method": "foliar spray (nymphs)",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Dinotefuran",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-IRRI-BPH",
+        "title": "Planthopper - IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/insects/item/planthopper",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-LUCID-BPH-064",
+        "title": "Rice brown planthopper (064) - Pacific Pests fact sheet",
+        "url": "https://apps.lucidcentral.org/pppw_v10/text/web_full/entities/rice_brown_planthopper_064.htm",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-JABB-BPH-REVIEW",
+        "title": "A Review on Brown Planthopper (Nilaparvata lugens Stal), a Major Pest of Rice in Asia and Pacific",
+        "url": "https://journalajrcs.com/index.php/AJRCS/article/view/104",
+        "source_tier": 4,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-103",
+    "names": {
+      "english": "Yellow Stem Borer",
+      "myanmar_unicode": "စပါးပင်စည်ထွင်းပိုး (အဝါရောင်)",
+      "scientific_name": "Scirpophaga incertulas",
+      "local_names": [
+        "YSB",
+        "ပင်စည်ထွင်းပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Crambidae",
+      "order": "Lepidoptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 30,
+        "max": 70
+      },
+      "generations_per_year": {
+        "min": 4,
+        "max": 6,
+        "quality_flag": "E"
+      },
+      "host_range": "essentially monophagous on rice; occasionally wild rice",
+      "overwintering_stage": "larvae diapause in rice stubble during dry season",
+      "active_periods": [
+        "vegetative (dead heart)",
+        "reproductive (whitehead)"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 22,
+        "opt": 28,
+        "max": 32
+      },
+      "preferred_humidity": "high",
+      "active_months": [
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November"
+      ]
+    },
+    "migratory": false,
+    "spread_mechanism": "short adult moth flight; carry-over in stubble and ratoon",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "damage_level": "severe",
+        "affected_growth_stage": "vegetative and reproductive",
+        "economic_threshold": "10% dead hearts (vegetative) OR 1 moth or 1 egg mass per m2 (ear-head stage)",
+        "economic_injury_level": "5% whiteheads"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Dead heart (central whorl dries and pulls out easily) at vegetative stage.",
+        "myanmar_unicode": "ပင်ပွားချိန်တွင် အလယ်ပင်သေ၍ လွယ်ကူစွာဆွဲထုတ်နိုင်ခြင်း (ဒက်ဟတ်)။"
+      },
+      {
+        "english": "Whiteheads (empty white panicles) at reproductive stage.",
+        "myanmar_unicode": "အသီးချိန်တွင် စပါးနှံဖြူ၍ အလွတ်ဖြစ်ခြင်း (ဝိုက်ဟက်)။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Count dead hearts/whiteheads per m2; monitor egg masses on leaf tips; use light/pheromone traps for moths.",
+        "myanmar_unicode": "တစ်စတုရန်းမီတာတွင် ဒက်ဟတ်/ဝိုက်ဟက် ရေတွက်ပါ၊ ဥအစုများ ရှာဖွေပါ။"
+      },
+      "frequency": "weekly",
+      "trap_type": "pheromone and light trap"
+    },
+    "natural_enemies": [
+      "Trichogramma japonicum",
+      "Trichogramma chilonis",
+      "Tetrastichus schoenobii",
+      "Telenomus spp.",
+      "spiders"
+    ],
+    "resistance_status": "no widely deployed resistant varieties; moderate insecticide resistance reported",
+    "damage": {
+      "description": {
+        "english": "Larvae bore into stem cutting vascular tissue, killing tillers (dead heart) or panicles (whitehead).",
+        "myanmar_unicode": "ပိုးကောင်များ ပင်စည်ထွင်း၍ ပင်ပွားသို့မဟုတ် နှံကို သေစေသည်။"
+      },
+      "economic_impact": "high; chronic across monsoon and dry-season rice",
+      "yield_loss_percentage": {
+        "min": 10,
+        "max": 40,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Clip seedling leaf tips to remove egg masses; destroy stubble; synchronous planting; avoid excess N.",
+          "myanmar_unicode": "ပျိုးပင်ရွက်ဖျား ဖြတ်၍ ဥဖယ်ပါ၊ ကောက်ရိုးဖျက်ပါ၊ ညီညာစိုက်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Release Trichogramma; install perches for birds; hand-collect egg masses.",
+          "myanmar_unicode": "Trichogramma လွှတ်ပါ၊ ငှက်နားရန် တိုင်စိုက်ပါ၊ ဥအစုလက်ဖြင့်စုပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Chlorantraniliprole",
+          "application_method": "foliar spray or granule",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Cartap hydrochloride",
+          "application_method": "granular application to standing water",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Fipronil",
+          "application_method": "granule/foliar",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.8,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-LUCID-YSB-533",
+        "title": "Rice yellow stem borer (533) - Pacific Pests fact sheet",
+        "url": "https://apps.lucidcentral.org/pppw_v11/pdf/web_full/rice_yellow_stem_borer_533.pdf",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-PLANTWISE-YSB",
+        "title": "Rice Stem Borer: Scirpophaga incertulas - Plantwise Knowledge Bank",
+        "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20157800028",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-SPRINGER-YSB-NEPAL",
+        "title": "Safeguarding rice crops in Nepal: strategies against the yellow stem borer",
+        "url": "https://link.springer.com/article/10.1007/s44279-024-00065-8",
+        "source_tier": 4,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-104",
+    "names": {
+      "english": "Rice Gall Midge",
+      "myanmar_unicode": "စပါးအဖုဖြစ်စေသောယင် (ကြက်သွန်ရွက်ပိုး)",
+      "scientific_name": "Orseolia oryzae",
+      "local_names": [
+        "silver shoot",
+        "onion shoot",
+        "အဖုပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Cecidomyiidae",
+      "order": "Diptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 19,
+        "max": 26
+      },
+      "generations_per_year": {
+        "min": 5,
+        "max": 8,
+        "quality_flag": "E"
+      },
+      "host_range": "rice and wild grasses (Cynodon, Echinochloa, wild rice)",
+      "overwintering_stage": "larvae dormant in stubble, wild rice and grasses through dry season; dormant pupae in dry spells",
+      "active_periods": [
+        "tillering stage"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 24,
+        "opt": 28,
+        "max": 31
+      },
+      "preferred_humidity": "high (>80%); cloudy, rainy weather favours outbreaks",
+      "active_months": [
+        "June",
+        "July",
+        "August",
+        "September"
+      ]
+    },
+    "migratory": false,
+    "spread_mechanism": "weak adult flight (mosquito-like fly, nocturnal); carry-over on stubble and grasses",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "damage_level": "high",
+        "affected_growth_stage": "tillering / early vegetative",
+        "economic_threshold": "5% silver shoots (or 1 gall/silver shoot per hill at tillering)",
+        "economic_injury_level": "10% affected tillers"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Tubular 'silver shoot' or 'onion leaf' gall (10-30 cm long, ~1 cm wide) at tiller base; no panicle from galled tiller.",
+        "myanmar_unicode": "ပင်ပွားခြေတွင် ကြက်သွန်ရွက်ပုံ ငွေရောင်ပြွန်အဖု ပေါ်လာ၍ ထိုပင်ပွားမှ နှံမထွက်ပါ။"
+      },
+      {
+        "english": "Increased non-productive tillering ('cabbage-like' bushy appearance).",
+        "myanmar_unicode": "မထွက်နိုင်သော ပင်ပွားများ တိုးပွား၍ ချုံပုံဖြစ်ခြင်း။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Examine tillers for silver shoots at maximum tillering; count percent affected hills.",
+        "myanmar_unicode": "အများဆုံးပင်ပွားချိန်တွင် ငွေရောင်ပြွန်အဖုများ ရှာ၍ ထိခိုက်ခုံ ရာခိုင်နှုန်း ရေတွက်ပါ။"
+      },
+      "frequency": "weekly during tillering",
+      "trap_type": "light trap"
+    },
+    "natural_enemies": [
+      "Platygaster oryzae (larval parasitoid)",
+      "Neanastatus spp.",
+      "spiders",
+      "predatory mites"
+    ],
+    "resistance_status": "several biotypes; resistant varieties available but biotype-dependent",
+    "damage": {
+      "description": {
+        "english": "Maggot injects toxin into growing primordium forming a hollow gall; affected tiller produces no grain.",
+        "myanmar_unicode": "ပိုးလောက်က ကြီးထွားနေသော အညွန့်ထဲ အဆိပ်ထိုးသွင်း၍ အခေါင်းအဖုဖြစ်စေသည်။"
+      },
+      "economic_impact": "high in rainfed lowland and during wet years; localized",
+      "yield_loss_percentage": {
+        "min": 10,
+        "max": 70,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Plant resistant varieties; remove wild rice/grass hosts and stubble; avoid late staggered planting; drain field.",
+          "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ၊ ရိုင်းစပါးနှင့်မြက်များ ဖယ်ရှားပါ၊ နောက်ကျစိုက်ခြင်းရှောင်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Conserve Platygaster parasitoids; avoid early insecticide use; field sanitation.",
+          "myanmar_unicode": "Platygaster ပါရာဆိုက်များ ထိန်းသိမ်းပါ၊ စောစီးပိုးသတ်ဆေးရှောင်ပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Carbofuran",
+          "application_method": "granule to standing water at early tillering",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Fipronil",
+          "application_method": "granule/foliar",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.78,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-IRRI-GALLMIDGE",
+        "title": "Rice gall midge - IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/insects/item/rice-gall-midge",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-PLANTIX-GALLMIDGE",
+        "title": "Asian Rice Gall Midge - Plantix Pests & Diseases",
+        "url": "https://plantix.net/en/library/plant-diseases/600107/asian-rice-gall-midge/",
+        "source_tier": 4,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "PST-105",
+    "names": {
+      "english": "Rice Leaffolder",
+      "myanmar_unicode": "စပါးရွက်လိပ်ပိုး",
+      "scientific_name": "Cnaphalocrocis medinalis",
+      "local_names": [
+        "leaffolder",
+        "ရွက်လိပ်ပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Crambidae",
+      "order": "Lepidoptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 25,
+        "max": 50
+      },
+      "generations_per_year": {
+        "min": 4,
+        "max": 7,
+        "quality_flag": "E"
+      },
+      "host_range": "rice and grasses (Echinochloa, Panicum, sorghum, maize, sugarcane)",
+      "overwintering_stage": "larvae/pupae on grasses and ratoon in tropics",
+      "active_periods": [
+        "tillering to booting"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 22,
+        "opt": 28,
+        "max": 32
+      },
+      "preferred_humidity": "high; shaded, dense, heavily fertilized canopies favour build-up",
+      "active_months": [
+        "July",
+        "August",
+        "September",
+        "October"
+      ]
+    },
+    "migratory": true,
+    "spread_mechanism": "adult moth flight, partly windborne; favoured by high N and dense canopy",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "damage_level": "moderate",
+        "affected_growth_stage": "tillering to booting",
+        "economic_threshold": "1-2 freshly damaged leaves per hill (or 6-10% damaged leaves) before flag-leaf; heading EIL ~4.2% damaged leaves / 1.3 larva per plant",
+        "economic_injury_level": "~15 larvae per hill before detectable yield loss"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Leaves folded longitudinally and fastened with silk; white/transparent streaks where larva scrapes green tissue.",
+        "myanmar_unicode": "အရွက်များ လိပ်၍ ပိုးချည်ဖြင့်ချည်နှောင်ထား၊ အစိမ်းသားခြစ်စားရာ ဖြူဖျော့ကြောင်းများ။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Count freshly folded/damaged leaves per hill in 10 hills at 5 spots weekly.",
+        "myanmar_unicode": "တစ်ပတ်လျှင် ၅ နေရာ၊ ၁၀ ခုံစီတွင် လိပ်ထားသောရွက်များ ရေတွက်ပါ။"
+      },
+      "frequency": "weekly",
+      "trap_type": "light trap"
+    },
+    "natural_enemies": [
+      "Trichogramma spp.",
+      "Macrocentrus philippinensis",
+      "Cardiochiles philippinensis",
+      "spiders",
+      "Xanthopimpla spp."
+    ],
+    "resistance_status": "no major commercial resistance; rice strongly compensates for early leaf damage",
+    "damage": {
+      "description": {
+        "english": "Larvae fold leaves and scrape mesophyll, reducing photosynthetic area; economically important mainly near flag leaf/heading.",
+        "myanmar_unicode": "ပိုးကောင်များ ရွက်လိပ်၍ အစိမ်းသားခြစ်စားသဖြင့် ဓာတ်ပြုဧရိယာ လျော့နည်းသည်။"
+      },
+      "economic_impact": "moderate; usually does not warrant spraying before booting due to plant compensation",
+      "yield_loss_percentage": {
+        "min": 5,
+        "max": 30,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Avoid excess nitrogen; wider spacing; remove grassy weeds; balanced fertilization.",
+          "myanmar_unicode": "နိုက်ထရိုဂျင်မိုလွန်းခြင်းရှောင်ပါ၊ ကြားကျယ်စိုက်ပါ၊ မြက်ပင်များဖယ်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Conserve spiders and parasitoids; release Trichogramma; rope-dragging to dislodge larvae.",
+          "myanmar_unicode": "ပင့်ကူနှင့်ပါရာဆိုက်များ ထိန်းသိမ်းပါ၊ ကြိုးဆွဲ၍ ပိုးကျအောင်လုပ်ပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Chlorantraniliprole",
+          "application_method": "foliar spray (only above threshold near booting)",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Flubendiamide",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.78,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-SD-LEAFFOLDER",
+        "title": "Sustainable Management Strategies for Rice Leaffolder, Cnaphalocrocis medinalis: Progress and Prospects",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1672630825000149",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-SPRINGER-ETL-RICE",
+        "title": "Economic Thresholds and Injury Levels for Insect Pests of Rice",
+        "url": "https://link.springer.com/chapter/10.1007/978-1-4612-3124-0_2",
+        "source_tier": 4,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-106",
+    "names": {
+      "english": "Green Leafhopper",
+      "myanmar_unicode": "စပါးကျိုင်းစိမ်း (ရွက်ခုန်ပိုးစိမ်း)",
+      "scientific_name": "Nephotettix virescens",
+      "local_names": [
+        "GLH",
+        "ကျိုင်းစိမ်း"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Cicadellidae",
+      "order": "Hemiptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 20,
+        "max": 30
+      },
+      "generations_per_year": {
+        "min": 6,
+        "max": 10,
+        "quality_flag": "E"
+      },
+      "host_range": "rice and grasses",
+      "overwintering_stage": "adults/nymphs on rice and grasses year-round in tropics",
+      "active_periods": [
+        "seedling to tillering (most damaging as tungro vector)"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 24,
+        "opt": 28,
+        "max": 32
+      },
+      "preferred_humidity": "high",
+      "active_months": [
+        "June",
+        "July",
+        "August",
+        "September"
+      ]
+    },
+    "migratory": false,
+    "spread_mechanism": "adult flight; attracted to light; build-up in continuous staggered rice",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-001",
+        "damage_level": "high (mainly as virus vector)",
+        "affected_growth_stage": "seedling to tillering",
+        "economic_threshold": "1-2 leafhoppers per hill in tungro-endemic areas (or 2 per sweep)",
+        "economic_injury_level": "low where tungro is present"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Yellowing/orange discoloration and stunting from feeding; main symptom is tungro (stunting, leaf yellow-orange) which it transmits.",
+        "myanmar_unicode": "စုပ်ယူခြင်းကြောင့် အရွက်ဝါ၍ ပင်ပု၊ အဓိကအန္တရာယ်မှာ ၎င်းကူးစက်သော တန်ဂရိုရောဂါ။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Sweep net counts and visual hill counts weekly from 14-32 days after transplanting in tungro areas.",
+        "myanmar_unicode": "တန်ဂရိုဒေသများတွင် စိုက်ပြီး ၁၄-၃၂ ရက်အတွင်း ပိုက်ဝိုက်၍ ရေတွက်ပါ။"
+      },
+      "frequency": "weekly (14-32 DAT)",
+      "trap_type": "light trap and sweep net"
+    },
+    "natural_enemies": [
+      "Cyrtorhinus lividipennis",
+      "spiders",
+      "Anagrus / Oligosita egg parasitoids",
+      "dragonflies"
+    ],
+    "resistance_status": "tungro-resistant rice varieties available; some insecticide resistance",
+    "damage": {
+      "description": {
+        "english": "Direct sap-sucking is minor; key economic damage is transmission of rice tungro bacilliform and spherical viruses.",
+        "myanmar_unicode": "တိုက်ရိုက်စုပ်ယူခြင်း နည်းသော်လည်း တန်ဂရိုဗိုင်းရပ်စ်ကူးစက်ခြင်းက အဓိကပျက်စီးမှု။"
+      },
+      "economic_impact": "high in tungro-prone regions",
+      "yield_loss_percentage": {
+        "min": 5,
+        "max": 100,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Plant tungro-resistant varieties; synchronous planting with fallow break; rogue tungro plants early.",
+          "myanmar_unicode": "တန်ဂရိုခံနိုင်ရည်ရှိမျိုးသုံးပါ၊ ညီညာစိုက်၍ နားရက်ထားပါ၊ ရောဂါပင်ဖယ်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Conserve mirid bugs and spiders; avoid early-season insecticides.",
+          "myanmar_unicode": "သဘာဝရန်သူများ ထိန်းသိမ်းပါ၊ စောစီးပိုးသတ်ဆေးရှောင်ပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Buprofezin",
+          "application_method": "foliar spray (nymphs)",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Thiamethoxam",
+          "application_method": "seedling root dip / foliar in tungro areas",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.75,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CABI-NVIRESCENS",
+        "title": "Nephotettix virescens (green paddy leafhopper) - CABI Compendium",
+        "url": "https://www.cabidigitallibrary.org/doi/10.1079/cabicompendium.36198",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-SREP-TUNGRO-IPM",
+        "title": "An integrated mathematical model for optimizing IPM strategies against rice tungro virus disease",
+        "url": "https://www.nature.com/articles/s41598-025-22236-3",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-107",
+    "names": {
+      "english": "Pod Borer (Gram Pod Borer / Cotton Bollworm)",
+      "myanmar_unicode": "အသီးထွင်းပိုး (ပဲတောင့်ထွင်းပိုး)",
+      "scientific_name": "Helicoverpa armigera",
+      "local_names": [
+        "gram pod borer",
+        "American bollworm",
+        "ပဲတောင့်ထွင်းပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Noctuidae",
+      "order": "Lepidoptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 30,
+        "max": 45
+      },
+      "generations_per_year": {
+        "min": 4,
+        "max": 8,
+        "quality_flag": "E"
+      },
+      "host_range": "highly polyphagous (>180 hosts): chickpea, pigeonpea, cotton, tomato, chili, sunflower, maize, groundnut",
+      "overwintering_stage": "pupae in soil (facultative diapause)",
+      "active_periods": [
+        "flowering and podding/fruiting"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 20,
+        "opt": 27,
+        "max": 35
+      },
+      "preferred_humidity": "moderate; population positively correlated with max temperature, negatively with humidity",
+      "active_months": [
+        "November",
+        "December",
+        "January",
+        "February",
+        "March"
+      ]
+    },
+    "migratory": true,
+    "spread_mechanism": "strong adult migratory flight; eggs laid singly on flowers/young pods",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-023",
+        "damage_level": "severe",
+        "affected_growth_stage": "flowering to podding",
+        "economic_threshold": "5 moths per pheromone trap per night, or 1-2 larvae per plant / 1 egg per plant",
+        "economic_injury_level": "5% pod damage"
+      },
+      {
+        "crop_id": "CRP-020",
+        "damage_level": "severe",
+        "affected_growth_stage": "flowering to podding",
+        "economic_threshold": "1 larva per 2 plants or 3% pod damage",
+        "economic_injury_level": "5% pod damage"
+      },
+      {
+        "crop_id": "CRP-030",
+        "damage_level": "severe",
+        "affected_growth_stage": "squaring/boll",
+        "economic_threshold": "scout bolls; 5-10% damaged squares/bolls"
+      },
+      {
+        "crop_id": "CRP-042",
+        "damage_level": "high",
+        "affected_growth_stage": "fruiting"
+      },
+      {
+        "crop_id": "CRP-041",
+        "damage_level": "high",
+        "affected_growth_stage": "fruiting"
+      },
+      {
+        "crop_id": "CRP-012",
+        "damage_level": "high",
+        "affected_growth_stage": "head/seed filling"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Circular bore holes in pods/bolls/fruit with larva head inside, body outside; hollowed seeds and frass.",
+        "myanmar_unicode": "ပဲတောင့်/အသီးတွင် အဝိုင်းပေါက်များ၊ ပိုးကောင်ဦးခေါင်းအတွင်းရှိ၊ အစေ့များ ဟာ၍ ချေးများ။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Install pheromone traps; count larvae/eggs on plants and percent damaged pods weekly.",
+        "myanmar_unicode": "ဖီရိုမုန်းထောင်ချောက်တပ်ပါ၊ ပိုး/ဥ နှင့် ပျက်စီးတောင့်ရာခိုင်နှုန်း ရေတွက်ပါ။"
+      },
+      "frequency": "weekly from flowering",
+      "trap_type": "pheromone (funnel/Helilure) trap"
+    },
+    "natural_enemies": [
+      "Trichogramma chilonis",
+      "Campoletis chlorideae",
+      "Bracon spp.",
+      "HaNPV (nucleopolyhedrovirus)",
+      "Chrysoperla",
+      "birds"
+    ],
+    "resistance_status": "widespread resistance to pyrethroids and some organophosphates; rotate IRAC groups",
+    "damage": {
+      "description": {
+        "english": "Larvae feed on flowers and bore into pods/bolls/fruit destroying developing seeds; up to 60% loss and ~US$400M annual loss in pigeonpea.",
+        "myanmar_unicode": "ပိုးကောင်များ ပန်းနှင့်အသီးကိုစား၍ အစေ့များဖျက်ဆီး၊ ပဲစင်းငုံတွင် ၆၀% အထိ ဆုံးရှုံးနိုင်။"
+      },
+      "economic_impact": "very high; one of the most destructive pests of pulses, cotton and vegetables",
+      "yield_loss_percentage": {
+        "min": 10,
+        "max": 60,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Intercropping (e.g. with sorghum/coriander); deep summer ploughing to kill pupae; trap crops (marigold); timely sowing.",
+          "myanmar_unicode": "ရောစိုက်ခြင်း၊ နွေထွန်နက်၍ ပျော့လောက်သတ်ခြင်း၊ ထောင်ချောက်သီးနှံ (ဂမုန်း) စိုက်ခြင်း။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "HaNPV sprays; neem; bird perches; handpick larvae; release Trichogramma.",
+          "myanmar_unicode": "HaNPV ဖျန်းခြင်း၊ တမာ၊ ငှက်နားတိုင်၊ ပိုးလက်ဖြင့်စုခြင်း၊ Trichogramma လွှတ်ခြင်း။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Spinosad",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Chlorantraniliprole",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Emamectin benzoate",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Indoxacarb",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-SPRINGER-CHICKPEA-PODBORER",
+        "title": "Sustainable management of chickpea pod borer. A review",
+        "url": "https://link.springer.com/article/10.1007/s13593-017-0428-8",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-ICAR-PIGEONPEA-ETL",
+        "title": "Yield loss and economic threshold estimates for pod borer in late maturing pigeonpea",
+        "url": "https://epubs.icar.org.in/index.php/IJAgS/article/view/144559",
+        "source_tier": 4,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-108",
+    "names": {
+      "english": "Cowpea / Groundnut Aphid (Black Legume Aphid)",
+      "myanmar_unicode": "ပဲပိုးဟပ် (အမည်းရောင်)",
+      "scientific_name": "Aphis craccivora",
+      "local_names": [
+        "cowpea aphid",
+        "groundnut aphid",
+        "ပိုးဟပ်"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Aphididae",
+      "order": "Hemiptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 5,
+        "max": 12
+      },
+      "generations_per_year": {
+        "min": 15,
+        "max": 30,
+        "quality_flag": "E"
+      },
+      "host_range": "legumes: groundnut, cowpea, mungbean, blackgram, pigeonpea, chickpea, beans",
+      "overwintering_stage": "continuous parthenogenetic reproduction in tropics (no overwintering egg phase)",
+      "active_periods": [
+        "seedling to flowering"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 20,
+        "opt": 28,
+        "max": 32
+      },
+      "preferred_humidity": "moderate; outbreaks in warm dry weather",
+      "active_months": [
+        "November",
+        "December",
+        "January",
+        "February",
+        "March"
+      ]
+    },
+    "migratory": true,
+    "spread_mechanism": "winged morphs disperse by wind; ant-tended colonies",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-011",
+        "damage_level": "high",
+        "affected_growth_stage": "seedling to flowering",
+        "economic_threshold": "colonies on 10-20% of plants / vector presence in virus-prone areas",
+        "economic_injury_level": "low where it vectors groundnut rosette/mosaic viruses"
+      },
+      {
+        "crop_id": "CRP-021",
+        "damage_level": "high",
+        "affected_growth_stage": "vegetative to flowering"
+      },
+      {
+        "crop_id": "CRP-022",
+        "damage_level": "high",
+        "affected_growth_stage": "vegetative to flowering"
+      },
+      {
+        "crop_id": "CRP-020",
+        "damage_level": "moderate",
+        "affected_growth_stage": "vegetative"
+      },
+      {
+        "crop_id": "CRP-023",
+        "damage_level": "moderate",
+        "affected_growth_stage": "vegetative"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Clusters of shiny black aphids on shoots, undersides of leaves and flowers; curling, stunting, honeydew and sooty mould.",
+        "myanmar_unicode": "အညွန့်နှင့်ရွက်အောက်ခြေတွင် အမည်းရောင်ပိုးဟပ်စုများ၊ ရွက်ကောက်၊ ပင်ပု၊ ချိုရည်နှင့်မဲမှို။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Inspect growing tips and flower stalks of 20 plants per field twice weekly for colonies and winged forms.",
+        "myanmar_unicode": "တစ်ပတ်နှစ်ကြိမ် အပင် ၂၀ ၏ အညွန့်နှင့်ပန်းညွန့်များတွင် ပိုးဟပ်စုများ စစ်ပါ။"
+      },
+      "frequency": "twice weekly",
+      "trap_type": "yellow sticky / yellow pan trap"
+    },
+    "natural_enemies": [
+      "Coccinellids (ladybird beetles)",
+      "Chrysoperla",
+      "Aphidius / Lysiphlebus parasitoids",
+      "syrphid (hoverfly) larvae"
+    ],
+    "resistance_status": "some insecticide resistance; resistant cowpea/groundnut lines exist",
+    "damage": {
+      "description": {
+        "english": "Sap-sucking weakens plants and a key vector of groundnut rosette, mosaic and other legume viruses.",
+        "myanmar_unicode": "ဆဲလ်ရည်စုပ်၍ အပင်အားနည်းစေပြီး ပဲမျိုးစုံ ဗိုင်းရပ်စ်များ ကူးစက်သည်။"
+      },
+      "economic_impact": "high, especially through virus transmission",
+      "yield_loss_percentage": {
+        "min": 10,
+        "max": 40,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Use tolerant varieties; early sowing; avoid water stress; remove volunteer legume hosts.",
+          "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ၊ စောစီးစိုက်ပါ၊ ရေဖိစီးမှုရှောင်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Conserve ladybirds and parasitoids; neem oil; soap sprays; reflective mulch.",
+          "myanmar_unicode": "ပဲကောင်လေးနှင့် ပါရာဆိုက်များ ထိန်းသိမ်းပါ၊ တမာဆီ၊ ဆပ်ပြာရည် ဖျန်းပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Imidacloprid",
+          "application_method": "seed treatment or foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Thiamethoxam",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.78,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CABI-ACRACCIVORA",
+        "title": "Aphis craccivora (groundnut aphid) - CABI Compendium",
+        "url": "https://www.cabidigitallibrary.org/doi/full/10.1079/cabicompendium.6192",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-SPRINGER-COWPEAAPHID",
+        "title": "Control of the cowpea aphid, Aphis craccivora, in cowpea",
+        "url": "https://link.springer.com/article/10.1023/A:1018461320137",
+        "source_tier": 4,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-109",
+    "names": {
+      "english": "Corn Leaf Aphid",
+      "myanmar_unicode": "ပြောင်းဖူးရွက်ပိုးဟပ်",
+      "scientific_name": "Rhopalosiphum maidis",
+      "local_names": [
+        "corn leaf aphid",
+        "ပြောင်းဖူးပိုးဟပ်"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Aphididae",
+      "order": "Hemiptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 7,
+        "max": 14
+      },
+      "generations_per_year": {
+        "min": 15,
+        "max": 25,
+        "quality_flag": "E"
+      },
+      "host_range": "maize, sorghum, barley, wheat and other grasses (monocots)",
+      "overwintering_stage": "parthenogenetic year-round in warm areas; no egg stage in tropics",
+      "active_periods": [
+        "whorl to tasseling"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 20,
+        "opt": 28,
+        "max": 33
+      },
+      "preferred_humidity": "moderate; warm dry conditions favour outbreaks",
+      "active_months": [
+        "June",
+        "July",
+        "August",
+        "December",
+        "January"
+      ]
+    },
+    "migratory": true,
+    "spread_mechanism": "winged morphs carried northward/long distance by wind",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-005",
+        "damage_level": "moderate",
+        "affected_growth_stage": "whorl to tasseling",
+        "economic_threshold": "heavy colonies on tassel/whorl during pollination (~50% plants infested)",
+        "economic_injury_level": "honeydew interfering with pollination"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Blue-green aphid colonies in whorl and on tassels; honeydew, sooty mould; can interfere with pollination.",
+        "myanmar_unicode": "အလယ်ရွက်နှင့် ပန်းဖူးတွင် အစိမ်းပြာ ပိုးဟပ်စုများ၊ ချိုရည်နှင့်မဲမှို၊ ဝတ်မှုန်ကူးခြင်း အနှောင့်အယှက်ဖြစ်နိုင်။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Inspect whorls and tassels of plants at 5 spots weekly, especially before tasseling.",
+        "myanmar_unicode": "ပန်းဖူးမတိုင်မီ အလယ်ရွက်နှင့်ပန်းဖူးများ ၅ နေရာတွင် စစ်ပါ။"
+      },
+      "frequency": "weekly",
+      "trap_type": "yellow sticky trap"
+    },
+    "natural_enemies": [
+      "Coccinellids",
+      "Chrysoperla",
+      "Aphidius / Lysiphlebus parasitoids",
+      "syrphid larvae"
+    ],
+    "resistance_status": "not controlled by current Bt traits; some insecticide tolerance",
+    "damage": {
+      "description": {
+        "english": "Sap-sucking and honeydew; also a vector of Maize Dwarf Mosaic Virus; usually a minor-moderate pest unless dry-season outbreaks at tasseling.",
+        "myanmar_unicode": "ဆဲလ်ရည်စုပ်၍ ချိုရည်ထုတ်၊ ပြောင်းဖူးပုဗိုင်းရပ်စ် ကူးစက်သည်။"
+      },
+      "economic_impact": "low to moderate; higher when vectoring viruses",
+      "yield_loss_percentage": {
+        "min": 5,
+        "max": 20,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Balanced fertilization and adequate moisture; avoid drought stress; weed (grass) control.",
+          "myanmar_unicode": "မြေဩဇာညီမျှ၍ ရေလုံလောက်အောင်ပေးပါ၊ မြက်ပင်များဖယ်ရှားပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Conserve natural enemies; neem oil; soapy water sprays for hotspots.",
+          "myanmar_unicode": "သဘာဝရန်သူ ထိန်းသိမ်းပါ၊ တမာဆီ၊ ဆပ်ပြာရည် ဖျန်းပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Imidacloprid",
+          "application_method": "seed treatment or foliar spray (spot treat)",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.7,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-BUGWOOD-RMAIDIS",
+        "title": "Rhopalosiphum maidis (corn leaf aphid) - Bugwoodwiki NPIPM",
+        "url": "https://wiki.bugwood.org/NPIPM:Rhopalosiphum_maidis_(corn)",
+        "source_tier": 4,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-NCBI-RMAIDIS-DEFENSE",
+        "title": "Transcriptomic and volatile signatures associated with maize defense against corn leaf aphid",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7968207/",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-110",
+    "names": {
+      "english": "Whitefly (Tobacco / Cotton Whitefly)",
+      "myanmar_unicode": "ပိုးဖြူ (ဆေးရွက်ကြီးပိုးဖြူ)",
+      "scientific_name": "Bemisia tabaci",
+      "local_names": [
+        "whitefly",
+        "ပိုးဖြူ"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Aleyrodidae",
+      "order": "Hemiptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 18,
+        "max": 31
+      },
+      "generations_per_year": {
+        "min": 11,
+        "max": 15,
+        "quality_flag": "E"
+      },
+      "host_range": "highly polyphagous (>600 hosts): cotton, tomato, chili, okra, beans, cucurbits, tobacco, cassava",
+      "overwintering_stage": "adults on weeds/crops year-round in tropics",
+      "active_periods": [
+        "vegetative to fruiting"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 24,
+        "opt": 30,
+        "max": 33
+      },
+      "preferred_humidity": "moderate; warm dry weather favours build-up",
+      "active_months": [
+        "October",
+        "November",
+        "December",
+        "January",
+        "February",
+        "March"
+      ]
+    },
+    "migratory": true,
+    "spread_mechanism": "weak flight, dispersed by wind over distance; spread on transplants and plant material",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-030",
+        "damage_level": "severe",
+        "affected_growth_stage": "vegetative to boll",
+        "economic_threshold": "5-10 adults per leaf (upper canopy) / vector presence for leaf curl",
+        "economic_injury_level": "low where it transmits cotton leaf curl virus"
+      },
+      {
+        "crop_id": "CRP-042",
+        "damage_level": "severe",
+        "affected_growth_stage": "seedling to fruiting",
+        "economic_threshold": "presence in TYLCV-endemic areas; ~5 adults per leaf"
+      },
+      {
+        "crop_id": "CRP-041",
+        "damage_level": "high",
+        "affected_growth_stage": "vegetative to fruiting"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Tiny white moth-like adults fly up when disturbed; yellowing, leaf curl, honeydew, sooty mould; virus symptoms (leaf curl, yellow mosaic).",
+        "myanmar_unicode": "ထိလျှင်ပျံတက်သော အဖြူရောင်ပိုးငယ်များ၊ ရွက်ဝါ၊ ရွက်ကောက်၊ ချိုရည်နှင့်မဲမှို၊ ဗိုင်းရပ်စ်လက္ခဏာများ။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Count adults on upper leaves early morning; check nymphs on leaf undersides; use yellow sticky traps.",
+        "myanmar_unicode": "မနက်စောစော အပေါ်ရွက်တွင် ပိုးဖြူရေတွက်ပါ၊ ရွက်အောက်ခြေ ပိုးလောက် စစ်ပါ၊ အဝါကပ်ခွာ သုံးပါ။"
+      },
+      "frequency": "twice weekly",
+      "trap_type": "yellow sticky trap"
+    },
+    "natural_enemies": [
+      "Encarsia formosa",
+      "Eretmocerus spp.",
+      "Chrysoperla",
+      "Orius bugs",
+      "predatory mites",
+      "entomopathogenic fungi (Beauveria, Lecanicillium)"
+    ],
+    "resistance_status": "widespread resistance to many insecticide groups (neonicotinoids, pyrethroids, OPs); rotate IRAC groups, use IGRs",
+    "damage": {
+      "description": {
+        "english": "Sap-sucking and honeydew reduce vigour; main economic impact is transmission of begomoviruses (leaf curl, yellow mosaic).",
+        "myanmar_unicode": "ဆဲလ်ရည်စုပ်၍ အားနည်းစေ၊ အဓိကမှာ ရွက်ကောက်/ဝါမှောက်ဗိုင်းရပ်စ်များ ကူးစက်ခြင်း။"
+      },
+      "economic_impact": "very high; among the world's most damaging crop pests (billions USD annually)",
+      "yield_loss_percentage": {
+        "min": 20,
+        "max": 70,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Use virus-resistant varieties; healthy transplants; reflective/silver mulch; remove weed hosts; rogue infected plants.",
+          "myanmar_unicode": "ဗိုင်းရပ်စ်ခံနိုင်ရည်ရှိမျိုးသုံးပါ၊ ငွေရောင်အကာ ဖြန့်ပါ၊ ပေါင်းမြက်ဖယ်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Yellow sticky traps; neem oil; insecticidal soap; conserve Encarsia/Eretmocerus parasitoids.",
+          "myanmar_unicode": "အဝါကပ်ခွာ၊ တမာဆီ၊ ဆပ်ပြာဆေး၊ ပါရာဆိုက်များထိန်းသိမ်းပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Pyriproxyfen (IGR)",
+          "application_method": "foliar spray to leaf undersides",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Buprofezin",
+          "application_method": "foliar spray (nymphs)",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Spiromesifen",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.82,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-MDPI-BTABACI",
+        "title": "A Review of the Biology and Control of Whitefly, Bemisia tabaci",
+        "url": "https://www.mdpi.com/2075-4450/11/9/619",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-IRAC-BTABACI",
+        "title": "IRAC IPM for Control of Bemisia tabaci v1.0",
+        "url": "https://irac-online.org/documents/ipm-for-control-of-bemisia-tabaci/",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-111",
+    "names": {
+      "english": "Onion Thrips",
+      "myanmar_unicode": "ကြက်သွန်ထရစ်ပိုး (ထရစ်ပိုး)",
+      "scientific_name": "Thrips tabaci",
+      "local_names": [
+        "onion thrips",
+        "ထရစ်ပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Thripidae",
+      "order": "Thysanoptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 13,
+        "max": 30
+      },
+      "generations_per_year": {
+        "min": 5,
+        "max": 10,
+        "quality_flag": "E"
+      },
+      "host_range": "polyphagous: onion, garlic, cotton, tobacco, brassicas, many vegetables",
+      "overwintering_stage": "adults on weeds/crop residue; pupae in soil",
+      "active_periods": [
+        "bulbing (onion)",
+        "vegetative"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 20,
+        "opt": 28,
+        "max": 35
+      },
+      "preferred_humidity": "low; hot dry weather favours outbreaks",
+      "active_months": [
+        "November",
+        "December",
+        "January",
+        "February",
+        "March",
+        "April"
+      ]
+    },
+    "migratory": false,
+    "spread_mechanism": "short flights, wind dispersal; thelytokous (mostly female) reproduction",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-040",
+        "damage_level": "severe",
+        "affected_growth_stage": "bulbing",
+        "economic_threshold": "~1-3 thrips per leaf (e.g. 2.2 and 0.9 per leaf in studies); ~30 per plant action level",
+        "economic_injury_level": "silvering causing bulb size reduction"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Silvery-white streaks and blotches on leaves; curled/distorted leaves; reduced bulb size; transmits Iris yellow spot virus.",
+        "myanmar_unicode": "အရွက်ပေါ်တွင် ငွေရောင်ဖြူ အစင်းများ၊ ရွက်ကွေး၊ ကြက်သွန်လုံးသေးငယ်၊ Iris yellow spot ဗိုင်းရပ်စ်ကူးစက်။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Inspect inner leaf folds/leaf bases of 10 plants at several spots weekly; count thrips per plant; use blue sticky traps.",
+        "myanmar_unicode": "ရွက်ခေါက်ထဲနှင့်ရွက်ခြေတွင် အပင် ၁၀ ပင် စစ်ပါ၊ အပြာကပ်ခွာ သုံးပါ။"
+      },
+      "frequency": "weekly",
+      "trap_type": "blue (or white) sticky trap"
+    },
+    "natural_enemies": [
+      "Orius bugs (minute pirate bugs)",
+      "predatory mites (Amblyseius)",
+      "Chrysoperla",
+      "entomopathogenic fungi"
+    ],
+    "resistance_status": "documented resistance to many insecticides; rotate modes of action",
+    "damage": {
+      "description": {
+        "english": "Rasping-sucking feeding silvers leaves and reduces photosynthesis and bulb size; also a tospovirus vector.",
+        "myanmar_unicode": "ခြစ်စုပ်စားခြင်းကြောင့် ရွက်ငွေရောင်ဖြစ်၍ ဓာတ်ပြုမှုနှင့် ကြက်သွန်လုံးအရွယ် လျော့သည်။"
+      },
+      "economic_impact": "high in onion/garlic and chili",
+      "yield_loss_percentage": {
+        "min": 20,
+        "max": 60,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Avoid planting next to maturing onion/cereal; adequate irrigation; resistant cultivars; reflective mulch.",
+          "myanmar_unicode": "ရင့်မှည့်ကြက်သွန်/ကောက်ပဲ ဘေးတွင်မစိုက်ပါနှင့်၊ ရေလုံလောက်အောင်ပေးပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Conserve Orius and predatory mites; spinosad; neem; blue sticky traps; overhead irrigation to dislodge.",
+          "myanmar_unicode": "Orius နှင့်ပိုးစားမိုက်များ ထိန်းသိမ်းပါ၊ စပိနိုဆတ်၊ တမာ၊ အပြာကပ်ခွာ သုံးပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Spinosad",
+          "application_method": "foliar spray with good coverage",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Spinetoram",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Fipronil",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.78,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-OUP-ONIONTHRIPS",
+        "title": "Onion Thrips Biology, Ecology, and Management in Onion Production Systems",
+        "url": "https://academic.oup.com/jipm/article/6/1/6/2936974",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-SPRINGER-THRIPS-ETL",
+        "title": "Impact and Economic Threshold of Thrips tabaci on Onions",
+        "url": "https://link.springer.com/chapter/10.1007/978-1-4899-1409-5_6",
+        "source_tier": 4,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-112",
+    "names": {
+      "english": "Chili Thrips",
+      "myanmar_unicode": "ငရုတ်ထရစ်ပိုး",
+      "scientific_name": "Scirtothrips dorsalis",
+      "local_names": [
+        "chilli thrips",
+        "yellow tea thrips",
+        "ငရုတ်ထရစ်ပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Thripidae",
+      "order": "Thysanoptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 14,
+        "max": 20
+      },
+      "generations_per_year": {
+        "min": 8,
+        "max": 12,
+        "quality_flag": "E"
+      },
+      "host_range": "polyphagous (>100 hosts across 40 families): chili, cotton, groundnut, mango, tea, citrus, vegetables",
+      "overwintering_stage": "adults on hosts year-round in tropics",
+      "active_periods": [
+        "vegetative to flowering/fruiting"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 22,
+        "opt": 30,
+        "max": 35
+      },
+      "preferred_humidity": "low-moderate; hot dry weather favours outbreaks",
+      "active_months": [
+        "November",
+        "December",
+        "January",
+        "February",
+        "March",
+        "April"
+      ]
+    },
+    "migratory": false,
+    "spread_mechanism": "short flights and wind dispersal; carried on planting material",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-041",
+        "damage_level": "severe",
+        "affected_growth_stage": "vegetative to flowering",
+        "economic_threshold": "~5 thrips per leaf or curling of growing tips on 10% plants",
+        "economic_injury_level": "leaf curl ('murda/leaf curl complex')"
+      },
+      {
+        "crop_id": "CRP-030",
+        "damage_level": "high",
+        "affected_growth_stage": "vegetative"
+      },
+      {
+        "crop_id": "CRP-011",
+        "damage_level": "moderate",
+        "affected_growth_stage": "vegetative"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Upward leaf curling ('boat-shaped'), bronzing of leaves/fruit, distorted growth; transmits tospoviruses.",
+        "myanmar_unicode": "အရွက်အပေါ်သို့ကောက်ခြင်း (လှေပုံ)၊ ရွက်/အသီး ကြေးရောင်၊ ပုံပျက်ကြီးထွား၊ ဗိုင်းရပ်စ်ကူးစက်။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Inspect young growing tips, flowers and fruit calyx of 10 plants at 5 spots weekly; tap onto white sheet.",
+        "myanmar_unicode": "အညွန့်၊ ပန်းနှင့် အသီးဖူးများတွင် အပင် ၁၀ ပင် စစ်ပါ၊ စက္ကူဖြူပေါ်ခါချ၍ ကြည့်ပါ။"
+      },
+      "frequency": "weekly",
+      "trap_type": "blue sticky trap"
+    },
+    "natural_enemies": [
+      "Amblyseius swirskii (predatory mite)",
+      "Orius insidiosus",
+      "Chrysoperla",
+      "entomopathogenic fungi (Beauveria, Purpureocillium)"
+    ],
+    "resistance_status": "resistance to several insecticides reported; rotate modes of action",
+    "damage": {
+      "description": {
+        "english": "Rasping of young tissue causes leaf curl complex and fruit scarring in chili, major quality and yield loss.",
+        "myanmar_unicode": "နုနယ်အပိုင်းခြစ်စားခြင်းကြောင့် ငရုတ်ရွက်ကောက်ရောဂါနှင့် အသီးအမာရွတ်ဖြစ်စေသည်။"
+      },
+      "economic_impact": "high in chili",
+      "yield_loss_percentage": {
+        "min": 25,
+        "max": 50,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Use clean seedlings; avoid water stress; remove alternate weed hosts; reflective mulch.",
+          "myanmar_unicode": "သန့်ရှင်းသောပျိုးပင်သုံးပါ၊ ရေဖိစီးမှုရှောင်ပါ၊ ပေါင်းမြက်ဖယ်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Release Amblyseius/Orius; spinosad; neem; entomopathogenic fungi; blue sticky traps.",
+          "myanmar_unicode": "Amblyseius/Orius လွှတ်ပါ၊ စပိနိုဆတ်၊ တမာ၊ အပြာကပ်ခွာ သုံးပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Spinosad",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Fipronil",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Cyantraniliprole",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.75,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-INTECH-CHILLITHRIPS",
+        "title": "An Overview of Chilli Thrips, Scirtothrips dorsalis: Biology, Distribution and Management",
+        "url": "https://www.intechopen.com/chapters/41959",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-NCBI-CHILLITHRIPS-FUNGI",
+        "title": "Control Efficacy of Entomopathogenic Fungus against Chili Thrips on Chili Plant",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9409067/",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-113",
+    "names": {
+      "english": "Oriental Fruit Fly",
+      "myanmar_unicode": "အရှေ့တိုင်းအသီးယင် (သရက်အသီးယင်)",
+      "scientific_name": "Bactrocera dorsalis",
+      "local_names": [
+        "mango fruit fly",
+        "အသီးယင်"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Tephritidae",
+      "order": "Diptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 16,
+        "max": 40
+      },
+      "generations_per_year": {
+        "min": 6,
+        "max": 10,
+        "quality_flag": "E"
+      },
+      "host_range": "highly polyphagous (>450 fruit/vegetable hosts): mango, guava, citrus, papaya, banana, chili, cucurbits",
+      "overwintering_stage": "adults; year-round in tropics, pupae in soil",
+      "active_periods": [
+        "fruit ripening"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 20,
+        "opt": 28,
+        "max": 33
+      },
+      "preferred_humidity": "moderate-high",
+      "active_months": [
+        "March",
+        "April",
+        "May",
+        "June",
+        "July"
+      ]
+    },
+    "migratory": true,
+    "spread_mechanism": "strong adult flight; long-distance movement in infested fruit (trade)",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-025",
+        "damage_level": "severe",
+        "affected_growth_stage": "fruit maturation/ripening",
+        "economic_threshold": "rising trap catches (e.g. >5 flies per trap per day in methyl eugenol traps)",
+        "economic_injury_level": "any oviposition causes cullable fruit and quarantine rejection"
+      },
+      {
+        "crop_id": "CRP-041",
+        "damage_level": "moderate",
+        "affected_growth_stage": "fruiting"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Oviposition 'stings' on fruit skin; soft brown rotting patches; maggots inside fruit; premature fruit drop.",
+        "myanmar_unicode": "အသီးအခွံတွင် ဥချရာအမှတ်များ၊ အညိုပျော့ပုပ်အကွက်များ၊ အသီးထဲ ပိုးလောက်များ၊ အသီးကြွေ။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Hang methyl eugenol traps; count male flies weekly; inspect dropped/ripening fruit for stings and maggots.",
+        "myanmar_unicode": "Methyl eugenol ထောင်ချောက်ချိတ်ပါ၊ ထောင်ချောက်အဖိုပိုးရေတွက်ပါ၊ ကြွေသီးများ စစ်ပါ။"
+      },
+      "frequency": "weekly during fruiting",
+      "trap_type": "methyl eugenol (para-pheromone) trap; protein bait trap"
+    },
+    "natural_enemies": [
+      "Fopius arisanus",
+      "Diachasmimorpha longicaudata",
+      "Opius spp.",
+      "weaver ants",
+      "predatory beetles"
+    ],
+    "resistance_status": "documented insecticide resistance and methyl-eugenol non-responsiveness in some populations",
+    "damage": {
+      "description": {
+        "english": "Maggots feed inside fruit causing internal rot and drop; major cause of mango quality loss and export quarantine barriers.",
+        "myanmar_unicode": "ပိုးလောက်များ အသီးအတွင်းစား၍ ပုပ်ပျက်ကြွေစေ၊ သရက်အရည်အသွေးနှင့် ပို့ကုန် ကန့်သတ်ချက်အဓိကအကြောင်းရင်း။"
+      },
+      "economic_impact": "very high; quantitative and qualitative loss plus trade restrictions",
+      "yield_loss_percentage": {
+        "min": 10,
+        "max": 80,
+        "unit": "percent",
+        "quality_flag": "E",
+        "source_ids": [
+          "REF-SD-FRUITFLY-BD"
+        ]
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Field sanitation (collect and destroy fallen fruit); fruit bagging; timely harvest at proper maturity.",
+          "myanmar_unicode": "ကြွေသီးများ စုသိမ်းဖျက်ဆီးပါ၊ အသီးအိတ်စွပ်ပါ၊ မှည့်ချိန်တိုင်ဆွတ်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Methyl eugenol male annihilation traps; protein bait spot sprays; conserve weaver ants and parasitoids.",
+          "myanmar_unicode": "Methyl eugenol ထောင်ချောက်၊ ပရိုတင်းမှော်အစာဖျန်းခြင်း၊ ပါရာဆိုက်ထိန်းသိမ်းပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Spinosad (in protein bait, GF-120 type)",
+          "application_method": "spot/bait spray on foliage",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Malathion (with protein hydrolysate bait)",
+          "application_method": "bait spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.8,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-SD-FRUITFLY-BD",
+        "title": "Comparison of biorational management approaches against mango fruit fly (Bactrocera dorsalis) in Bangladesh",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261219419301413",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-NCBI-ME-RESPONSE",
+        "title": "Monitoring the Methyl Eugenol Response and Non-Responsiveness Mechanisms in Oriental Fruit Fly",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9695349/",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-114",
+    "names": {
+      "english": "Black Cutworm",
+      "myanmar_unicode": "ပင်ဖြတ်ပိုး (မြေပိုး)",
+      "scientific_name": "Agrotis ipsilon",
+      "local_names": [
+        "greasy cutworm",
+        "ပင်ဖြတ်ပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Noctuidae",
+      "order": "Lepidoptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 30,
+        "max": 60
+      },
+      "generations_per_year": {
+        "min": 3,
+        "max": 5,
+        "quality_flag": "E"
+      },
+      "host_range": "polyphagous (9 plant families): maize, cotton, sorghum, wheat, tobacco, vegetables, turfgrass",
+      "overwintering_stage": "pupae/larvae in soil; migrates as adults in temperate zones",
+      "active_periods": [
+        "seedling/early vegetative"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 18,
+        "opt": 27,
+        "max": 32
+      },
+      "preferred_humidity": "moderate; moist soil with weeds favours egg-laying",
+      "active_months": [
+        "November",
+        "December",
+        "January",
+        "February",
+        "May",
+        "June"
+      ]
+    },
+    "migratory": true,
+    "spread_mechanism": "long-distance adult moth migration; larvae move plant-to-plant in soil",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-005",
+        "damage_level": "high",
+        "affected_growth_stage": "seedling/emergence",
+        "economic_threshold": "2-3% cut plants or 1 larva per row-foot at seedling stage",
+        "economic_injury_level": "loss of plant stand"
+      },
+      {
+        "crop_id": "CRP-030",
+        "damage_level": "high",
+        "affected_growth_stage": "seedling"
+      },
+      {
+        "crop_id": "CRP-042",
+        "damage_level": "moderate",
+        "affected_growth_stage": "transplant/seedling"
+      },
+      {
+        "crop_id": "CRP-040",
+        "damage_level": "moderate",
+        "affected_growth_stage": "seedling"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Young seedlings cut off at or just below soil level; plants toppled; larvae curl up in soil near damaged plants by day.",
+        "myanmar_unicode": "နုပင်များ မြေမျက်နှာပြင်အနီးတွင် ဖြတ်တောက်ခံရ၊ အပင်လဲ၊ နေ့အချိန်တွင် ပိုးကောင်များ မြေထဲ ခွေနေသည်။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Inspect for cut/wilted seedlings and gaps in rows at dawn; dig soil near damaged plants to find curled larvae.",
+        "myanmar_unicode": "မိုးသောက်ချိန် ဖြတ်ထားသောပင်နှင့်ကွက်လပ်များ ရှာ၊ ပျက်ပင်အနီးမြေတူး၍ ပိုးရှာပါ။"
+      },
+      "frequency": "daily during emergence to establishment",
+      "trap_type": "pheromone trap; light trap"
+    },
+    "natural_enemies": [
+      "ground beetles (Carabidae)",
+      "Tachinid flies",
+      "Trichogramma (eggs)",
+      "birds",
+      "entomopathogenic nematodes"
+    ],
+    "resistance_status": "not controlled by all Bt traits; some insecticide tolerance",
+    "damage": {
+      "description": {
+        "english": "Larvae sever stems of young seedlings at soil level; a single larva can cut several plants and destroy stands.",
+        "myanmar_unicode": "ပိုးကောင်များ နုပင်ပင်စည်ကို မြေပြင်တွင် ဖြတ်တောက်၊ ပိုးတစ်ကောင်က အပင်များစွာဖျက်နိုင်။"
+      },
+      "economic_impact": "high at seedling stage; can require replanting",
+      "yield_loss_percentage": {
+        "min": 5,
+        "max": 30,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Control weeds 2-3 weeks before planting (removes egg-laying sites); clean fallow; deep ploughing.",
+          "myanmar_unicode": "စိုက်မီ ၂-၃ ပတ်အလို ပေါင်းမြက်ရှင်းပါ (ဥချနေရာဖျက်)၊ မြေနက်ထွန်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Hand-collect larvae at night; bran-molasses baits; entomopathogenic nematodes; conserve ground beetles.",
+          "myanmar_unicode": "ညအချိန် ပိုးလက်ဖြင့်စုပါ၊ ဖွဲ-မှော်အစာထောင်ချောက်၊ နီမတုဒ်သုံးပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Chlorpyrifos",
+          "application_method": "soil drench / band around seedlings (where permitted)",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Chlorantraniliprole",
+          "application_method": "foliar/soil at emergence",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.72,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-PLANTWISE-CUTWORM",
+        "title": "Agrotis ipsilon (black cutworm) - Plantwise Knowledge Bank",
+        "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.species.3801",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-PSU-CUTWORM",
+        "title": "Black Cutworm - Penn State Extension",
+        "url": "https://extension.psu.edu/black-cutworm",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-115",
+    "names": {
+      "english": "Mango Hopper",
+      "myanmar_unicode": "သရက်ခုန်ပိုး (သရက်ပန်းခုန်ပိုး)",
+      "scientific_name": "Idioscopus clypealis (and Amritodus atkinsoni, Idioscopus nitidulus)",
+      "local_names": [
+        "mango leafhopper",
+        "mango inflorescence hopper",
+        "သရက်ခုန်ပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Cicadellidae",
+      "order": "Hemiptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 15,
+        "max": 25
+      },
+      "generations_per_year": {
+        "min": 2,
+        "max": 3,
+        "quality_flag": "E"
+      },
+      "host_range": "mango (Mangifera indica)",
+      "overwintering_stage": "adults hibernate in bark crevices and shade during winter; emerge with panicle flush",
+      "active_periods": [
+        "flowering (panicle emergence) and new flush"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 20,
+        "opt": 27,
+        "max": 33
+      },
+      "preferred_humidity": "moderate-high; dense shady canopies favour build-up",
+      "active_months": [
+        "January",
+        "February",
+        "March",
+        "April"
+      ]
+    },
+    "migratory": false,
+    "spread_mechanism": "active jumping/short flight within and between trees",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-025",
+        "damage_level": "severe",
+        "affected_growth_stage": "flowering (panicle) and new flush",
+        "economic_threshold": "~5 hoppers per panicle (or 1 hopper per panicle at early flowering in some guidelines)",
+        "economic_injury_level": "high; can cause up to 100% fruit-set loss"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Hoppers and nymphs cluster on panicles sucking sap; flower withering and shedding; honeydew with sooty mould blackening leaves/panicles.",
+        "myanmar_unicode": "ပန်းခိုင်များတွင် ခုန်ပိုးများစုဝေး၍ ဆဲလ်ရည်စုပ်၊ ပန်းညှိုးကြွေ၊ ချိုရည်နှင့်မဲမှိုဖုံး။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Tap panicles over a tray and count hoppers; inspect panicles for nymphs and sooty mould weekly during flowering.",
+        "myanmar_unicode": "ပန်းခိုင်ကို ဗန်းပေါ်ခါချ၍ ခုန်ပိုးရေတွက်ပါ၊ ပန်းချိန်တွင် အပတ်စဉ်စစ်ပါ။"
+      },
+      "frequency": "weekly during flowering",
+      "trap_type": "light trap; yellow sticky trap"
+    },
+    "natural_enemies": [
+      "Metarhizium anisopliae (fungus)",
+      "spiders",
+      "predatory bugs",
+      "egg parasitoids (Gonatocerus)"
+    ],
+    "resistance_status": "some insecticide tolerance; rotate modes of action",
+    "damage": {
+      "description": {
+        "english": "Sap-sucking from panicles plus sooty mould from honeydew prevents fruit set; reported 20-100% yield loss depending on population.",
+        "myanmar_unicode": "ပန်းခိုင်မှ ဆဲလ်ရည်စုပ်ခြင်းနှင့် မဲမှိုဖုံးခြင်းကြောင့် အသီးမတင်နိုင်၊ ၂၀-၁၀၀% အထိ ဆုံးရှုံးနိုင်။"
+      },
+      "economic_impact": "very high at flowering",
+      "yield_loss_percentage": {
+        "min": 20,
+        "max": 100,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Prune to open the canopy and improve light/air; avoid overcrowding; orchard sanitation.",
+          "myanmar_unicode": "သစ်ပင်ကို ခြောက်လှန့်၍ အလင်းနှင့်လေဝင်အောင် ဖြတ်တောက်ပါ၊ ဥယျာဉ်သန့်ရှင်းပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Metarhizium sprays applied early and repeatedly; conserve spiders; smoke/light traps.",
+          "myanmar_unicode": "Metarhizium မှိုဆေး စောစီးနှင့်အကြိမ်ကြိမ်ဖျန်းပါ၊ ပင့်ကူထိန်းသိမ်းပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Imidacloprid",
+          "application_method": "foliar spray at panicle emergence (pre-bloom, avoid full bloom for bees)",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Thiamethoxam",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Lambda-cyhalothrin",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.75,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-ARCC-MANGOHOPPER",
+        "title": "Mango Hopper: Bioecology and Management - A Review (Agricultural Reviews)",
+        "url": "http://arccarticles.s3.amazonaws.com/webArticle/articles/ar281007.pdf",
+        "source_tier": 4,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-IIHR-MANGOHOPPER",
+        "title": "Biological control of Mango inflorescence hoppers Idioscopus spp - ICAR-IIHR",
+        "url": "https://iihr.res.in/biological-control-mango-inflorescence-hoppers-idioscopus-spp",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-116",
+    "names": {
+      "english": "Pulse Beetle (Bruchid)",
+      "myanmar_unicode": "ပဲဖောက်ပိုး (ပဲစေ့ဖောက်ပိုး)",
+      "scientific_name": "Callosobruchus chinensis (and C. maculatus)",
+      "local_names": [
+        "bruchid",
+        "cowpea weevil",
+        "ပဲဖောက်ပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Chrysomelidae (Bruchinae)",
+      "order": "Coleoptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 23,
+        "max": 42
+      },
+      "generations_per_year": {
+        "min": 7,
+        "max": 12,
+        "quality_flag": "E"
+      },
+      "host_range": "stored pulses: green gram, black gram, chickpea, cowpea, pigeonpea, lentil, pea",
+      "overwintering_stage": "field-to-store carry-over as eggs/larvae inside seeds",
+      "active_periods": [
+        "storage (post-harvest); also late field stage"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 25,
+        "opt": 32,
+        "max": 35
+      },
+      "preferred_humidity": "moderate-high (~70%); warm humid stores favour rapid build-up",
+      "active_months": [
+        "year-round in storage"
+      ]
+    },
+    "migratory": false,
+    "spread_mechanism": "infested seed lots; adults fly short distances and infest in field before harvest",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-021",
+        "damage_level": "severe",
+        "affected_growth_stage": "stored grain",
+        "economic_threshold": "presence of adults/eggs on stored seed; act immediately on detection",
+        "economic_injury_level": "50% grain loss within 3-4 months if untreated"
+      },
+      {
+        "crop_id": "CRP-022",
+        "damage_level": "severe",
+        "affected_growth_stage": "stored grain"
+      },
+      {
+        "crop_id": "CRP-023",
+        "damage_level": "severe",
+        "affected_growth_stage": "stored grain"
+      },
+      {
+        "crop_id": "CRP-020",
+        "damage_level": "high",
+        "affected_growth_stage": "stored grain"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Round exit holes in seeds; white eggs cemented on seed coat; hollowed seeds with flour-like frass; reduced germination.",
+        "myanmar_unicode": "ပဲစေ့တွင် အဝိုင်းထွက်ပေါက်များ၊ အခွံပေါ်အဖြူဥများ၊ အတွင်းပိုင်းဟာ၍ မှုန့်ချေး၊ အညွန့်ထွက်နှုန်းကျ။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Sieve and inspect stored seed samples monthly for adults, eggs and exit holes; monitor temperature/moisture.",
+        "myanmar_unicode": "လစဉ် သိုလှောင်ပဲနမူနာကို စစ်ဆေး၍ အကောင်/ဥ/ထွက်ပေါက်များ ရှာပါ။"
+      },
+      "frequency": "monthly during storage",
+      "trap_type": "pheromone/food-bait probe trap"
+    },
+    "natural_enemies": [
+      "Dinarmus basalis",
+      "Anisopteromalus calandrae",
+      "Uscana spp. (egg parasitoids)"
+    ],
+    "resistance_status": "resistance to phosphine fumigant reported in some populations; resistant pulse lines exist",
+    "damage": {
+      "description": {
+        "english": "Larvae bore into seeds and feed on endosperm/cotyledons, destroying weight, germination and market value; 20-30% loss in tropics.",
+        "myanmar_unicode": "ပိုးလောက်များ ပဲစေ့ဖောက်၍ အတွင်းသားစားသဖြင့် အလေးချိန်၊ အညွန့်ထွက်နှုန်းနှင့်တန်ဖိုး ဆုံးရှုံး။"
+      },
+      "economic_impact": "very high post-harvest; key constraint on pulse storage and seed",
+      "yield_loss_percentage": {
+        "min": 20,
+        "max": 50,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Dry seed to <10% moisture; store in airtight/hermetic containers (PICS bags); clean store; early threshing.",
+          "myanmar_unicode": "ပဲကို ၁၀% အောက်ခြောက်အောင်လှန်းပါ၊ လေလုံအိတ်/ပုံးတွင်သိုလှောင်ပါ၊ သိုလှောင်ရုံသန့်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Admix neem leaf powder or vegetable oil coating on seed; solar/heat disinfestation; cold storage; inert dust (diatomaceous earth).",
+          "myanmar_unicode": "ပဲစေ့တွင် တမာရွက်မှုန့်/ဟင်းသီးဟင်းရွက်ဆီ လူးပါ၊ နေပူ/အပူဖြင့်သတ်ပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Aluminium phosphide (phosphine)",
+          "application_method": "fumigation in sealed store",
+          "dosage": "per label, licensed applicator"
+        },
+        {
+          "active_ingredient": "Deltamethrin (admixture/structural)",
+          "application_method": "grain admixture or store treatment",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.8,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-NCBI-CALLOSOBRUCHUS",
+        "title": "Management of stored grain pest with special reference to Callosobruchus maculatus: A review",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8749198/",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-SD-CCHINENSIS-BIO",
+        "title": "Callosobruchus chinensis: Biology, life table parameters, host preferences and green gram resistance",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022474X2100151X",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-117",
+    "names": {
+      "english": "Two-spotted / Red Spider Mite",
+      "myanmar_unicode": "ပိုးမွှားနီ (ပင့်ကူပိုးမွှား)",
+      "scientific_name": "Tetranychus urticae (and T. cinnabarinus)",
+      "local_names": [
+        "red spider mite",
+        "two-spotted spider mite",
+        "ပိုးမွှားနီ"
+      ]
+    },
+    "classification": {
+      "type": "mite",
+      "family": "Tetranychidae",
+      "order": "Trombidiformes (Acari)"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 7,
+        "max": 20
+      },
+      "generations_per_year": {
+        "min": 10,
+        "max": 20,
+        "quality_flag": "E"
+      },
+      "host_range": "highly polyphagous: cotton, tomato, chili, beans, cucurbits, eggplant, ornamentals, mango",
+      "overwintering_stage": "diapausing (red) females on debris/bark in cool areas; continuous in warm areas",
+      "active_periods": [
+        "vegetative to fruiting in hot dry weather"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 25,
+        "opt": 30,
+        "max": 35
+      },
+      "preferred_humidity": "low; hot dry dusty conditions favour explosive build-up",
+      "active_months": [
+        "February",
+        "March",
+        "April",
+        "May"
+      ]
+    },
+    "migratory": false,
+    "spread_mechanism": "ballooning on silk threads carried by wind; movement on tools, clothing, plant material",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-030",
+        "damage_level": "high",
+        "affected_growth_stage": "vegetative to boll",
+        "economic_threshold": "~0.8 proportion of infested leaves (cotton); ~1 mite per cm2 leaf (EIL)",
+        "economic_injury_level": "1 mite per cm2 leaf surface"
+      },
+      {
+        "crop_id": "CRP-042",
+        "damage_level": "high",
+        "affected_growth_stage": "vegetative to fruiting",
+        "economic_threshold": "10% leaf area damage causes ~9% yield loss"
+      },
+      {
+        "crop_id": "CRP-041",
+        "damage_level": "moderate",
+        "affected_growth_stage": "vegetative"
+      },
+      {
+        "crop_id": "CRP-025",
+        "damage_level": "moderate",
+        "affected_growth_stage": "leaf flush"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Fine yellow stippling/chlorotic spots on upper leaf surface; fine webbing on undersides; bronzing and leaf drop in severe cases.",
+        "myanmar_unicode": "ရွက်အပေါ်ပိုင်းတွင် အဝါစက်သေးများ၊ ရွက်အောက်ခြေ ပင့်ကူအိမ်အပါး၊ ပြင်းထန်လျှင် ကြေးရောင်နှင့်ရွက်ကြွေ။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Examine leaf undersides with hand lens; tap leaves over white paper; check hot dry field edges first; weekly.",
+        "myanmar_unicode": "မှန်ဘီလူးဖြင့် ရွက်အောက်ခြေ စစ်ပါ၊ စက္ကူဖြူပေါ်ခါချ၍ ကြည့်ပါ၊ ပူခြောက်သောလယ်စွန်းများ ဦးစားပေးစစ်ပါ။"
+      },
+      "frequency": "weekly (twice weekly in hot dry spells)",
+      "trap_type": "none (visual/hand-lens scouting)"
+    },
+    "natural_enemies": [
+      "Phytoseiulus persimilis",
+      "Amblyseius / Neoseiulus spp.",
+      "Stethorus beetles",
+      "Orius bugs",
+      "Chrysoperla"
+    ],
+    "resistance_status": "rapid resistance development to many acaricides due to short generations; rotate chemistries strictly",
+    "damage": {
+      "description": {
+        "english": "Cell-content feeding reduces photosynthesis causing stippling, bronzing and defoliation; severe in hot dry conditions and after broad-spectrum insecticide use.",
+        "myanmar_unicode": "ဆဲလ်အတွင်းသားစားခြင်းကြောင့် ဓာတ်ပြုမှုကျ၍ ရွက်ကြေးရောင်ဖြစ်ကာ ရွက်ကြွေ၊ ပူခြောက်ချိန်တွင် ပြင်းထန်။"
+      },
+      "economic_impact": "high, especially cotton and vegetables in dry season",
+      "yield_loss_percentage": {
+        "min": 10,
+        "max": 50,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Avoid water/dust stress; adequate irrigation; avoid unnecessary broad-spectrum insecticides that flare mites; control weed hosts.",
+          "myanmar_unicode": "ရေ/ဖုန်ဖိစီးမှုရှောင်ပါ၊ ရေလုံလောက်ပေးပါ၊ ပိုးမွှားကိုဖြစ်စေသော အစွမ်းပြင်းပိုးသတ်ဆေးရှောင်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Release predatory mites (Phytoseiulus); horticultural/neem oil; sulphur; strong water jets to wash off; conserve Stethorus.",
+          "myanmar_unicode": "ပိုးစားမိုက်လွှတ်ပါ၊ တမာ/သီးနှံဆီ၊ ဆာလ်ဖာ၊ ရေဖျန်းချ၍ ဆေးကြောပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Abamectin",
+          "application_method": "foliar spray to leaf undersides",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Spiromesifen",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Fenpyroximate",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.78,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-OUP-SPIDERMITE-COTTON",
+        "title": "Spider Mite Infestation Rate and Initiation: Effect on Cotton Yield",
+        "url": "https://academic.oup.com/jee/article-abstract/84/2/593/803016",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-SD-SPIDERMITE-TOMATO",
+        "title": "Effect of Tetranychus urticae on yield, quality, and economics of tomato production",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261219413001336",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-118",
+    "names": {
+      "english": "Sesame Gall Fly",
+      "myanmar_unicode": "နှမ်းအဖုဖြစ်စေသောယင် (နှမ်းပန်းအဖုပိုး)",
+      "scientific_name": "Asphondylia sesami",
+      "local_names": [
+        "sesame gall midge",
+        "နှမ်းအဖုပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Cecidomyiidae",
+      "order": "Diptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 15,
+        "max": 25
+      },
+      "generations_per_year": {
+        "min": 3,
+        "max": 5,
+        "quality_flag": "E"
+      },
+      "host_range": "sesame (Sesamum indicum)",
+      "overwintering_stage": "pupae in galls/soil during off-season",
+      "active_periods": [
+        "flowering to capsule formation"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 22,
+        "opt": 28,
+        "max": 33
+      },
+      "preferred_humidity": "moderate-high; incidence peaks Sept-Nov coinciding with flowering/capsule stage",
+      "active_months": [
+        "September",
+        "October",
+        "November"
+      ]
+    },
+    "migratory": false,
+    "spread_mechanism": "weak adult flight; carry-over in galls and soil",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-010",
+        "damage_level": "high",
+        "affected_growth_stage": "flowering to capsule formation",
+        "economic_threshold": "galled buds appearing at flowering / >5% galled flower buds",
+        "economic_injury_level": "loss of flower/capsule set"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Flower buds and young capsules transformed into galls up to ~6 mm; attacked buds wither, twist and drop; no seed set in galled buds.",
+        "myanmar_unicode": "ပန်းဖူးနှင့်နုသီးများ အဖု (~၆ မီလီမီတာ) ဖြစ်လာ၊ တိုက်ခိုက်ခံပန်းဖူးညှိုးကြွေ၊ အစေ့မဖြစ်ပါ။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Inspect flower buds and young capsules for galls weekly from flowering; count percent galled buds.",
+        "myanmar_unicode": "ပန်းချိန်မှစ၍ ပန်းဖူးနှင့်နုသီးများ၌ အဖုများကို အပတ်စဉ်စစ်ပါ။"
+      },
+      "frequency": "weekly from flowering",
+      "trap_type": "none (visual scouting); light trap for adults"
+    },
+    "natural_enemies": [
+      "Eurytoma spp. (parasitic wasps)",
+      "other chalcidoid parasitoids"
+    ],
+    "resistance_status": "resistant sesame genotypes identified; no major insecticide resistance reported",
+    "damage": {
+      "description": {
+        "english": "Maggots develop inside floral buds/young capsules forming galls that prevent flowering and seed set; >30% yield loss in heavy years, occasional total failure.",
+        "myanmar_unicode": "ပိုးလောက်များ ပန်းဖူး/နုသီးအတွင်း ဖွံ့ဖြိုး၍ အဖုဖြစ်စေကာ ပန်းပွင့်ခြင်းနှင့်အစေ့ဖြစ်ခြင်းကို တားဆီး၊ ၃၀% အထက် ဆုံးရှုံးနိုင်။"
+      },
+      "economic_impact": "high in sesame flowering-stage infestations",
+      "yield_loss_percentage": {
+        "min": 10,
+        "max": 30,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Use resistant/tolerant genotypes; timely sowing to escape peak; field sanitation; remove and burn galled buds.",
+          "myanmar_unicode": "ခံနိုင်ရည်ရှိမျိုးသုံးပါ၊ အချိန်မီစိုက်ပါ၊ အဖုပန်းဖူးများ ဖယ်ရှားမီးရှို့ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Clip and destroy galls; conserve Eurytoma parasitoids; neem product sprays at flowering.",
+          "myanmar_unicode": "အဖုများ ဖြတ်ဖျက်ပါ၊ Eurytoma ပါရာဆိုက်ထိန်းသိမ်းပါ၊ ပန်းချိန်တွင် တမာဖျန်းပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Dimethoate",
+          "application_method": "foliar spray at early flowering",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Lambda-cyhalothrin",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.68,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-JABB-SESAME-PESTS",
+        "title": "Introduction to Insect Pests of Sesame (Sesamum indicum L.) and Their Management",
+        "url": "https://sdiopr.s3.ap-south-1.amazonaws.com/2025/JANUARY/11_Jan_2025/JABB_128327/Rev_JABB_128327_Kan_A.pdf",
+        "source_tier": 4,
+        "quality_flag": "E"
+      },
+      {
+        "ref_id": "REF-ICAR-SESAME-GALLFLY",
+        "title": "Identification of resistant sources for gall fly, Asphondylia sesami in sesame",
+        "url": "https://epubs.icar.org.in/index.php/JOR/article/view/144362",
+        "source_tier": 4,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PST-119",
+    "names": {
+      "english": "Groundnut Leaf Miner",
+      "myanmar_unicode": "မြေပဲရွက်တွင်းထွင်းပိုး",
+      "scientific_name": "Aproaerema modicella",
+      "local_names": [
+        "GLM",
+        "soybean leaf miner",
+        "မြေပဲရွက်ထွင်းပိုး"
+      ]
+    },
+    "classification": {
+      "type": "insect",
+      "family": "Gelechiidae",
+      "order": "Lepidoptera"
+    },
+    "biology": {
+      "life_cycle_days": {
+        "min": 17,
+        "max": 30
+      },
+      "generations_per_year": {
+        "min": 6,
+        "max": 10,
+        "quality_flag": "E"
+      },
+      "host_range": "legumes: groundnut, soybean, pigeonpea, lucerne, other Fabaceae",
+      "overwintering_stage": "larvae/pupae on alternate leguminous hosts year-round in tropics",
+      "active_periods": [
+        "vegetative to pod filling; severe July-Aug and Feb-Mar"
+      ]
+    },
+    "environment": {
+      "preferred_temperature": {
+        "min": 22,
+        "opt": 28,
+        "max": 33
+      },
+      "preferred_humidity": "moderate; warm dry spells (dry-season groundnut) favour outbreaks",
+      "active_months": [
+        "July",
+        "August",
+        "February",
+        "March"
+      ]
+    },
+    "migratory": false,
+    "spread_mechanism": "short adult moth flight; larvae move and web nearby leaves",
+    "affected_crops": [
+      {
+        "crop_id": "CRP-011",
+        "damage_level": "severe",
+        "affected_growth_stage": "seedling to pod filling",
+        "economic_threshold": "5 larvae per plant (seedling/30 DAE); 10 per plant (flowering/50 DAE); 15 per plant (pod filling/70 DAE)",
+        "economic_injury_level": "severe under outbreak densities (25-75% loss)"
+      }
+    ],
+    "symptoms": [
+      {
+        "english": "Small blister-like mines on upper leaflet surface; larvae web leaflets together; severe webbing gives 'burnt' scorched appearance to fields.",
+        "myanmar_unicode": "ရွက်အပေါ်ပိုင်းတွင် ဖူးကွက်ပုံ တွင်းငယ်များ၊ ပိုးကောင်များ ရွက်ချုပ်ပေါင်း၊ ပြင်းထန်လျှင် လယ်ကွင်းမီးလောင်ပုံပေါ်။"
+      }
+    ],
+    "scouting": {
+      "method": {
+        "english": "Count larvae per plant and blister mines on leaflets at several spots weekly; pheromone traps for adults.",
+        "myanmar_unicode": "အပတ်စဉ် နေရာအများတွင် အပင်တစ်ပင်စီ ပိုးအရေအတွက်နှင့် တွင်းကွက်များ ရေတွက်ပါ။"
+      },
+      "frequency": "weekly",
+      "trap_type": "pheromone trap; light trap"
+    },
+    "natural_enemies": [
+      ">30 parasitoid species (e.g. Goniozus, Apanteles, Chelonus)",
+      "spiders",
+      "predatory bugs"
+    ],
+    "resistance_status": "no widely deployed resistant cultivars; some insecticide tolerance",
+    "damage": {
+      "description": {
+        "english": "Larvae mine then web and skeletonize leaves reducing photosynthesis; outbreak densities cause 25-75% (up to 100%) yield loss in groundnut.",
+        "myanmar_unicode": "ပိုးကောင်များ ရွက်တွင်းထွင်း၍ ရွက်ချုပ် စားသဖြင့် ဓာတ်ပြုမှုကျ၊ ပြင်းထန်ချိန် ၂၅-၇၅% (၁၀၀% အထိ) ဆုံးရှုံးနိုင်။"
+      },
+      "economic_impact": "high in groundnut, especially rainfed/dry-season crops",
+      "yield_loss_percentage": {
+        "min": 25,
+        "max": 75,
+        "unit": "percent",
+        "quality_flag": "E"
+      }
+    },
+    "control": {
+      "prevention": [
+        {
+          "english": "Crop rotation with non-legumes (maize, cotton, sorghum); timely sowing; intercropping with cereals; remove alternate legume hosts.",
+          "myanmar_unicode": "ပဲမဟုတ်သီးနှံ (ပြောင်း၊ ဝါ၊ ပြောင်းဖူး) နှင့်အလှည့်ကျစိုက်ပါ၊ အချိန်မီစိုက်ပါ။"
+        }
+      ],
+      "organic_methods": [
+        {
+          "english": "Conserve parasitoids; neem-based sprays; pheromone trapping; avoid early broad-spectrum sprays.",
+          "myanmar_unicode": "ပါရာဆိုက်များ ထိန်းသိမ်းပါ၊ တမာဖျန်းပါ၊ ဖီရိုမုန်းထောင်ချောက်သုံးပါ။"
+        }
+      ],
+      "chemical_methods": [
+        {
+          "active_ingredient": "Chlorantraniliprole",
+          "application_method": "foliar spray above threshold",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Emamectin benzoate",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        },
+        {
+          "active_ingredient": "Spinosad",
+          "application_method": "foliar spray",
+          "dosage": "per label"
+        }
+      ]
+    },
+    "data_quality": {
+      "completeness_score": 0.78,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-PLANTWISE-GLM",
+        "title": "Groundnut Leaf Miner: Aproaerema modicella - Plantwise Knowledge Bank",
+        "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20147801428",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-CABI-GLM-AFRICA",
+        "title": "Prospects for the biological control of the groundnut leaf miner, Aproaerema modicella, in Africa",
+        "url": "https://www.cabidigitallibrary.org/doi/10.1079/PAVSNNR20061031",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  }
+]

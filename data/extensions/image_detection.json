@@ -1,0 +1,206 @@
+{
+  "source": "open_code",
+  "absorbed": "2026-06-19",
+  "image_detection": {
+    "dataset_metadata": {
+      "dataset_type": "image_detection",
+      "title": "Myanmar Crop Image Detection Dataset",
+      "version": "1.0.0",
+      "created": "2026-06-19",
+      "purpose": "Training dataset structure for crop/pest/disease image classification"
+    },
+    "classes": {
+      "crop_health": [
+        {
+          "class_id": 0,
+          "label": "Healthy",
+          "description": "No visible disease or pest damage"
+        },
+        {
+          "class_id": 1,
+          "label": "Nutrient Deficiency",
+          "description": "Yellowing, stunting, leaf discoloration"
+        },
+        {
+          "class_id": 2,
+          "label": "Water Stress",
+          "description": "Wilting, curling, browning"
+        },
+        {
+          "class_id": 3,
+          "label": "Pest Damage",
+          "description": "Holes, mines, feeding marks"
+        },
+        {
+          "class_id": 4,
+          "label": "Disease",
+          "description": "Spots, lesions, rot, mold"
+        },
+        {
+          "class_id": 5,
+          "label": "Mechanical Damage",
+          "description": "Physical injury from wind, hail, handling"
+        }
+      ],
+      "pest_damage": [
+        {
+          "class_id": 10,
+          "label": "BPH Damage",
+          "crop": "Rice",
+          "symptoms": "Yellowing, hopperburn"
+        },
+        {
+          "class_id": 11,
+          "label": "Stem Borer",
+          "crop": "Rice",
+          "symptoms": "Dead hearts, white heads"
+        },
+        {
+          "class_id": 12,
+          "label": "Leaf Miner",
+          "crop": "Vegetables",
+          "symptoms": "Serpentine mines in leaves"
+        },
+        {
+          "class_id": 13,
+          "label": "Aphid Colony",
+          "crop": "Multiple",
+          "symptoms": "Clusters on leaves, honeydew"
+        },
+        {
+          "class_id": 14,
+          "label": "Fruit Fly Sting",
+          "crop": "Fruits",
+          "symptoms": "Puncture marks, larvae"
+        },
+        {
+          "class_id": 15,
+          "label": "Pod Borer",
+          "crop": "Pulses",
+          "symptoms": "Holes in pods, webbing"
+        }
+      ],
+      "disease_symptoms": [
+        {
+          "class_id": 20,
+          "label": "Rice Blast",
+          "crop": "Rice",
+          "symptoms": "Diamond-shaped lesions"
+        },
+        {
+          "class_id": 21,
+          "label": "Bacterial Leaf Blight",
+          "crop": "Rice",
+          "symptoms": "Yellow leaf margins"
+        },
+        {
+          "class_id": 22,
+          "label": "Sheath Blight",
+          "crop": "Rice",
+          "symptoms": "Lesions on sheaths"
+        },
+        {
+          "class_id": 23,
+          "label": "Powdery Mildew",
+          "crop": "Multiple",
+          "symptoms": "White powdery growth"
+        },
+        {
+          "class_id": 24,
+          "label": "Rust",
+          "crop": "Multiple",
+          "symptoms": "Orange-brown pustules"
+        },
+        {
+          "class_id": 25,
+          "label": "Anthracnose",
+          "crop": "Fruits",
+          "symptoms": "Sunken lesions with rings"
+        },
+        {
+          "class_id": 26,
+          "label": "Wilt",
+          "crop": "Pulses",
+          "symptoms": "Plant wilting, vascular discoloration"
+        },
+        {
+          "class_id": 27,
+          "label": "Root Rot",
+          "crop": "Multiple",
+          "symptoms": "Brown roots, plant death"
+        }
+      ],
+      "soil_conditions": [
+        {
+          "class_id": 30,
+          "label": "Dry Soil",
+          "symptoms": "Cracking, dusty"
+        },
+        {
+          "class_id": 31,
+          "label": "Waterlogged Soil",
+          "symptoms": "Standing water, anaerobic"
+        },
+        {
+          "class_id": 32,
+          "label": "Compacted Soil",
+          "symptoms": "Hard, poor drainage"
+        },
+        {
+          "class_id": 33,
+          "label": "Eroded Soil",
+          "symptoms": "Gullies, exposed roots"
+        }
+      ]
+    },
+    "training_data_sources": [
+      {
+        "source": "PlantVillage Dataset",
+        "url": "https://github.com/spMohanty/PlantVillage-Dataset",
+        "images": 54000
+      },
+      {
+        "source": "Rice Disease Dataset",
+        "url": "Kaggle",
+        "images": 5000
+      },
+      {
+        "source": "CABI Image Library",
+        "url": "https://www.cabi.org/isc",
+        "images": 10000
+      },
+      {
+        "source": "IRRI Image Database",
+        "url": "https://www.irri.org",
+        "images": 3000
+      },
+      {
+        "source": "Citizen Science Collection",
+        "url": "Mobile App",
+        "images": "TBD"
+      }
+    ],
+    "model_architecture": {
+      "recommended": "MobileNetV3 or EfficientNet-Lite",
+      "input_size": "224x224x3",
+      "output_classes": 34,
+      "framework": "TensorFlow Lite or PyTorch Mobile",
+      "deployment": "Mobile app or web API"
+    },
+    "image_upload_api": {
+      "endpoint": "/api/v1/detect",
+      "method": "POST",
+      "input": "Base64 encoded image or file upload",
+      "output": {
+        "classification": "string",
+        "confidence": "float 0-1",
+        "bounding_box": "[x, y, width, height]",
+        "recommendations": [
+          "action1",
+          "action2"
+        ]
+      },
+      "rate_limit": "100 requests/hour"
+    }
+  }
+}

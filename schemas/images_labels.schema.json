@@ -1,0 +1,314 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://myanmar-agri.kb/schemas/images_labels.schema.json",
+  "title": "images_labels",
+  "$comment": "Labeled image catalog for computer vision. New dataset (no v10 source).",
+  "type": "object",
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "description": "Parallel English / Myanmar Unicode text (UTF-8, never Zawgyi).",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "quality_flag": {
+      "type": "string",
+      "enum": [
+        "V",
+        "E",
+        "M",
+        "U"
+      ],
+      "description": "V=Verified, E=Estimated, M=Modeled, U=Unverified"
+    },
+    "measured_value": {
+      "type": "object",
+      "description": "Numeric fact carrying range, unit, quality flag and provenance.",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "typical": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "type": "object",
+      "properties": {
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "conflicting_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "ref_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "url": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "local_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scientific_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^IMG-\\d{6,}$"
+    },
+    "image_metadata": {
+      "type": "object",
+      "properties": {
+        "uri": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer"
+        },
+        "height": {
+          "type": "integer"
+        },
+        "format": {
+          "type": "string"
+        },
+        "capture_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "gps": {
+          "type": "object",
+          "properties": {
+            "lat": {
+              "type": "number"
+            },
+            "lon": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        },
+        "device": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "uri"
+      ],
+      "additionalProperties": false
+    },
+    "labels": {
+      "type": "object",
+      "properties": {
+        "crop_id": {
+          "type": "string"
+        },
+        "pest_id": {
+          "type": "string"
+        },
+        "disease_id": {
+          "type": "string"
+        },
+        "location_id": {
+          "type": "string"
+        },
+        "growth_stage": {
+          "type": "string"
+        },
+        "severity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9
+        }
+      },
+      "additionalProperties": false
+    },
+    "annotations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "bounding_box": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "segmentation": {
+            "type": "array"
+          },
+          "class": {
+            "type": "string"
+          },
+          "annotator_id": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "severity_scale_ref": {
+      "type": "string"
+    },
+    "multi_label": {
+      "type": "boolean"
+    },
+    "split": {
+      "type": "string",
+      "enum": [
+        "train",
+        "val",
+        "test"
+      ]
+    },
+    "quality": {
+      "type": "object",
+      "properties": {
+        "blur": {
+          "type": "string"
+        },
+        "occlusion": {
+          "type": "string"
+        },
+        "lighting": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "consent_pii_checked": {
+      "type": "boolean"
+    },
+    "license": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "data_quality": {
+      "$ref": "#/$defs/data_quality"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "image_metadata",
+    "labels",
+    "license",
+    "source",
+    "references"
+  ],
+  "additionalProperties": false
+}

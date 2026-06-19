@@ -1,0 +1,396 @@
+[
+  {
+    "id": "CRP-018",
+    "names": { "scientific_name": "Camellia sinensis" },
+    "classification": { "crop_family": "Theaceae", "crop_category": "beverage", "crop_type": "perennial evergreen shrub" },
+    "climate_requirements": {
+      "temperature": { "minimum": 13, "optimal": 20, "maximum": 30 },
+      "rainfall": { "minimum_mm": 1150, "optimal_mm": 1750, "maximum_mm": 3100 },
+      "humidity": "high (70-85% relative humidity)",
+      "sunlight_requirement": "full sun to partial shade"
+    },
+    "soil_requirements": { "ph_range": { "min": 4.5, "max": 5.5 }, "drainage_requirement": "well-drained", "fertility_requirement": "high; deep acidic humus-rich soil" },
+    "water_requirements": { "water_need_level": "high", "flood_tolerance": "low", "drought_tolerance": "low to moderate" },
+    "growth_information": { "growth_duration_days": { "min": 1095, "max": 1825 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 18, "max": 23 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-TEA-PFAF", "title": "Camellia sinensis - PFAF Plant Database", "url": "https://pfaf.org/user/Plant.aspx?LatinName=Camellia+sinensis", "source_tier": 4 },
+      { "ref_id": "REF-TEA-RG", "title": "Basic environmental requirements for tea growth and development (ResearchGate table)", "url": "https://www.researchgate.net/figure/Basic-environmental-requirements-for-tea-growth-and-development_tbl1_323349773", "source_tier": 3 }
+    ]
+  },
+  {
+    "id": "CRP-019",
+    "names": { "scientific_name": "Coffea arabica" },
+    "classification": { "crop_family": "Rubiaceae", "crop_category": "beverage", "crop_type": "perennial evergreen shrub" },
+    "climate_requirements": {
+      "temperature": { "minimum": 15, "optimal": 20, "maximum": 28 },
+      "rainfall": { "minimum_mm": 1200, "optimal_mm": 1800, "maximum_mm": 3000 },
+      "humidity": "moderate to high (60-80%)",
+      "sunlight_requirement": "partial shade to full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.5, "max": 6.5 }, "drainage_requirement": "well-drained", "fertility_requirement": "high; deep fertile volcanic or loamy soil" },
+    "water_requirements": { "water_need_level": "moderate to high", "flood_tolerance": "low", "drought_tolerance": "low to moderate" },
+    "growth_information": { "growth_duration_days": { "min": 1095, "max": 1460 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 18, "max": 24 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-COF-FAO", "title": "Arabica coffee manual for Lao PDR (FAO)", "url": "https://www.fao.org/4/ae939e/ae939e03.htm", "source_tier": 1 },
+      { "ref_id": "REF-COF-ECOCROP", "title": "Ecocrop environmental limits for Arabica production (ResearchGate table)", "url": "https://www.researchgate.net/figure/Ecocrop-environmental-limits-for-Arabica-production_tbl1_283256012", "source_tier": 2 }
+    ]
+  },
+  {
+    "id": "CRP-024",
+    "names": { "scientific_name": "Musa x paradisiaca" },
+    "classification": { "crop_family": "Musaceae", "crop_category": "fruit", "crop_type": "perennial herbaceous monocot" },
+    "climate_requirements": {
+      "temperature": { "minimum": 16, "optimal": 27, "maximum": 38 },
+      "rainfall": { "minimum_mm": 1200, "optimal_mm": 2000, "maximum_mm": 2500 },
+      "humidity": "high (at least 60%)",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.0, "max": 7.0 }, "drainage_requirement": "well-drained", "fertility_requirement": "high; deep fertile loam, very sensitive to salinity" },
+    "water_requirements": { "water_need_level": "high", "flood_tolerance": "low", "drought_tolerance": "low" },
+    "growth_information": { "growth_duration_days": { "min": 300, "max": 390 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 25, "max": 30 },
+      "data_quality_flag": "V"
+    },
+    "references": [
+      { "ref_id": "REF-BAN-FAO", "title": "Banana - FAO Land & Water Crop Information", "url": "https://www.fao.org/land-water/databases-and-software/crop-information/banana/en/", "source_tier": 1 }
+    ]
+  },
+  {
+    "id": "CRP-029",
+    "names": { "scientific_name": "Durio zibethinus" },
+    "classification": { "crop_family": "Malvaceae", "crop_category": "fruit", "crop_type": "perennial evergreen tree" },
+    "climate_requirements": {
+      "temperature": { "minimum": 22, "optimal": 27, "maximum": 40 },
+      "rainfall": { "minimum_mm": 1500, "optimal_mm": 2000, "maximum_mm": 3500 },
+      "humidity": "high (75-85%)",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.0, "max": 6.5 }, "drainage_requirement": "well-drained", "fertility_requirement": "high; deep humus-rich loamy soil at least 1.5 m deep" },
+    "water_requirements": { "water_need_level": "high", "flood_tolerance": "low", "drought_tolerance": "low (tolerates 2-3 dry months once established)" },
+    "growth_information": { "growth_duration_days": { "min": 1095, "max": 2920 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 24, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-DUR-FERNS", "title": "Durio zibethinus - Useful Tropical Plants", "url": "https://tropical.theferns.info/viewtropical.php?id=Durio+zibethinus", "source_tier": 3 }
+    ]
+  },
+  {
+    "id": "CRP-037",
+    "names": { "scientific_name": "Ananas comosus" },
+    "classification": { "crop_family": "Bromeliaceae", "crop_category": "fruit", "crop_type": "perennial herbaceous (CAM)" },
+    "climate_requirements": {
+      "temperature": { "minimum": 18, "optimal": 25, "maximum": 32 },
+      "rainfall": { "minimum_mm": 800, "optimal_mm": 1200, "maximum_mm": 2500 },
+      "humidity": "moderate to high",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 4.5, "max": 6.5 }, "drainage_requirement": "well-drained", "fertility_requirement": "moderate; light humus-rich acid soil" },
+    "water_requirements": { "water_need_level": "low to moderate", "flood_tolerance": "low", "drought_tolerance": "high (CAM metabolism)" },
+    "growth_information": { "growth_duration_days": { "min": 365, "max": 730 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 22, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-PIN-FERNS", "title": "Ananas comosus - Useful Tropical Plants", "url": "https://tropical.theferns.info/viewtropical.php?id=Ananas+comosus", "source_tier": 3 },
+      { "ref_id": "REF-PIN-PFAF", "title": "Ananas comosus - PFAF Plant Database", "url": "https://pfaf.org/user/Plant.aspx?LatinName=Ananas+comosus", "source_tier": 4 }
+    ]
+  },
+  {
+    "id": "CRP-044",
+    "names": { "scientific_name": "Piper nigrum" },
+    "classification": { "crop_family": "Piperaceae", "crop_category": "spice", "crop_type": "perennial woody climbing vine" },
+    "climate_requirements": {
+      "temperature": { "minimum": 10, "optimal": 25, "maximum": 40 },
+      "rainfall": { "minimum_mm": 1250, "optimal_mm": 2500, "maximum_mm": 4000 },
+      "humidity": "high (60-95%)",
+      "sunlight_requirement": "partial shade"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.0, "max": 6.5 }, "drainage_requirement": "well-drained", "fertility_requirement": "high; loamy soil rich in organic matter" },
+    "water_requirements": { "water_need_level": "high", "flood_tolerance": "low", "drought_tolerance": "low" },
+    "growth_information": { "growth_duration_days": { "min": 1095, "max": 1460 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 22, "max": 32 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-PEP-PFAF", "title": "Piper nigrum - PFAF Plant Database", "url": "https://pfaf.org/user/Plant.aspx?LatinName=Piper+nigrum", "source_tier": 4 },
+      { "ref_id": "REF-PEP-CHH", "title": "Black Pepper Climatic Requirements", "url": "https://www.chineseherbshealing.com/black-pepper/climatic-requirements.html", "source_tier": 5 }
+    ]
+  },
+  {
+    "id": "CRP-046",
+    "names": { "scientific_name": "Cymbopogon citratus" },
+    "classification": { "crop_family": "Poaceae", "crop_category": "essential oil / aromatic", "crop_type": "perennial grass" },
+    "climate_requirements": {
+      "temperature": { "minimum": 10, "optimal": 27, "maximum": 38 },
+      "rainfall": { "minimum_mm": 700, "optimal_mm": 2500, "maximum_mm": 3000 },
+      "humidity": "moderate to high",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.0, "max": 7.0 }, "drainage_requirement": "well-drained", "fertility_requirement": "moderate; fertile loam, tolerates poor soils" },
+    "water_requirements": { "water_need_level": "moderate", "flood_tolerance": "low", "drought_tolerance": "moderate to high" },
+    "growth_information": { "growth_duration_days": { "min": 180, "max": 270 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 25, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-LEM-GARD", "title": "Cymbopogon citratus (Lemon Grass) - Gardenia.net", "url": "https://www.gardenia.net/plant/cymbopogon-citratus", "source_tier": 5 }
+    ]
+  },
+  {
+    "id": "CRP-047",
+    "names": { "scientific_name": "Cymbopogon winterianus" },
+    "classification": { "crop_family": "Poaceae", "crop_category": "essential oil / aromatic", "crop_type": "perennial grass" },
+    "climate_requirements": {
+      "temperature": { "minimum": 10, "optimal": 27, "maximum": 35 },
+      "rainfall": { "minimum_mm": 1000, "optimal_mm": 2000, "maximum_mm": 2500 },
+      "humidity": "moderate to high",
+      "sunlight_requirement": "full sun to partial shade"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.5, "max": 7.5 }, "drainage_requirement": "well-drained", "fertility_requirement": "moderate; rich loam retaining moisture" },
+    "water_requirements": { "water_need_level": "moderate", "flood_tolerance": "low", "drought_tolerance": "moderate" },
+    "growth_information": { "growth_duration_days": { "min": 180, "max": 270 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 21, "max": 32 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-CIT-GARD", "title": "Cymbopogon nardus (Citronella Grass) - Gardenia.net", "url": "https://www.gardenia.net/plant/cymbopogon-nardus-citronella", "source_tier": 5 },
+      { "ref_id": "REF-CIT-JAVA", "title": "Cymbopogon winterianus (Java Citronella Plant) - PMC", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10931247/", "source_tier": 3 }
+    ]
+  },
+  {
+    "id": "CRP-049",
+    "names": { "scientific_name": "Bambusa spp." },
+    "classification": { "crop_family": "Poaceae", "crop_category": "industrial / woody grass", "crop_type": "perennial woody grass" },
+    "climate_requirements": {
+      "temperature": { "minimum": 15, "optimal": 28, "maximum": 40 },
+      "rainfall": { "minimum_mm": 1200, "optimal_mm": 2500, "maximum_mm": 4000 },
+      "humidity": "high (60-80%)",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 4.5, "max": 7.0 }, "drainage_requirement": "well-drained", "fertility_requirement": "moderate; sandy loam to clay loam, does not tolerate waterlogging" },
+    "water_requirements": { "water_need_level": "moderate to high", "flood_tolerance": "low", "drought_tolerance": "moderate" },
+    "growth_information": { "growth_duration_days": { "min": 1095, "max": 1825 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 25, "max": 35 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-BAM-INFO", "title": "Climate Suitable for Bamboo - Bamboo Info", "url": "https://www.bambooinfo.in/cultivation/climate-suitable-for-bamboo.asp", "source_tier": 5 }
+    ]
+  },
+  {
+    "id": "CRP-078",
+    "names": { "scientific_name": "Cocos nucifera" },
+    "classification": { "crop_family": "Arecaceae", "crop_category": "oilseed / fruit", "crop_type": "perennial palm" },
+    "climate_requirements": {
+      "temperature": { "minimum": 20, "optimal": 28, "maximum": 35 },
+      "rainfall": { "minimum_mm": 1000, "optimal_mm": 1500, "maximum_mm": 3000 },
+      "humidity": "high (70-80%)",
+      "sunlight_requirement": "full sun (min 6 hours)"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.0, "max": 8.0 }, "drainage_requirement": "well-drained", "fertility_requirement": "moderate; sandy well-aerated soils, tolerant of variation" },
+    "water_requirements": { "water_need_level": "high", "flood_tolerance": "low to moderate", "drought_tolerance": "moderate" },
+    "growth_information": { "growth_duration_days": { "min": 2190, "max": 3650 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 27, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-COC-WAC", "title": "Cocos nucifera - World Agroforestry (AgroforestryTree Database)", "url": "https://apps.worldagroforestry.org/treedb/AFTPDFS/Cocos_nucifera.PDF", "source_tier": 2 }
+    ]
+  },
+  {
+    "id": "CRP-081",
+    "names": { "scientific_name": "Durio zibethinus" },
+    "classification": { "crop_family": "Malvaceae", "crop_category": "fruit", "crop_type": "perennial evergreen tree" },
+    "climate_requirements": {
+      "temperature": { "minimum": 22, "optimal": 27, "maximum": 40 },
+      "rainfall": { "minimum_mm": 1500, "optimal_mm": 2000, "maximum_mm": 3500 },
+      "humidity": "high (75-85%)",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.0, "max": 6.5 }, "drainage_requirement": "well-drained", "fertility_requirement": "high; deep humus-rich loamy soil at least 1.5 m deep" },
+    "water_requirements": { "water_need_level": "high", "flood_tolerance": "low", "drought_tolerance": "low (tolerates 2-3 dry months once established)" },
+    "growth_information": { "growth_duration_days": { "min": 1095, "max": 2920 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 24, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-DUR-FERNS", "title": "Durio zibethinus - Useful Tropical Plants", "url": "https://tropical.theferns.info/viewtropical.php?id=Durio+zibethinus", "source_tier": 3 }
+    ]
+  },
+  {
+    "id": "CRP-082",
+    "names": { "scientific_name": "Curcuma longa" },
+    "classification": { "crop_family": "Zingiberaceae", "crop_category": "spice", "crop_type": "perennial herbaceous rhizome" },
+    "climate_requirements": {
+      "temperature": { "minimum": 18, "optimal": 25, "maximum": 35 },
+      "rainfall": { "minimum_mm": 1000, "optimal_mm": 1500, "maximum_mm": 3000 },
+      "humidity": "high; warm humid climate",
+      "sunlight_requirement": "full sun to partial shade"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.5, "max": 7.5 }, "drainage_requirement": "well-drained", "fertility_requirement": "high; well-drained clayey loam with high humus" },
+    "water_requirements": { "water_need_level": "moderate to high", "flood_tolerance": "low", "drought_tolerance": "low" },
+    "growth_information": { "growth_duration_days": { "min": 240, "max": 365 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 20, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-TUR-IISR", "title": "Turmeric - ICAR Indian Institute of Spices Research extension pamphlet", "url": "https://indianspices.com/sites/default/files/185.%20Institute%20Publication-Turmeric%20Extension%20Pamphlet%20-%20March%202022.pdf", "source_tier": 2 },
+      { "ref_id": "REF-TUR-FERNS", "title": "Curcuma longa - Useful Tropical Plants", "url": "https://tropical.theferns.info/viewtropical.php?id=Curcuma+longa", "source_tier": 3 }
+    ]
+  },
+  {
+    "id": "CRP-090",
+    "names": { "scientific_name": "Coffea arabica" },
+    "classification": { "crop_family": "Rubiaceae", "crop_category": "beverage", "crop_type": "perennial evergreen shrub" },
+    "climate_requirements": {
+      "temperature": { "minimum": 15, "optimal": 20, "maximum": 28 },
+      "rainfall": { "minimum_mm": 1200, "optimal_mm": 1800, "maximum_mm": 3000 },
+      "humidity": "moderate to high (60-80%)",
+      "sunlight_requirement": "partial shade to full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.5, "max": 6.5 }, "drainage_requirement": "well-drained", "fertility_requirement": "high; deep fertile volcanic or loamy soil" },
+    "water_requirements": { "water_need_level": "moderate to high", "flood_tolerance": "low", "drought_tolerance": "low to moderate" },
+    "growth_information": { "growth_duration_days": { "min": 1095, "max": 1460 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 18, "max": 24 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-COF-FAO", "title": "Arabica coffee manual for Lao PDR (FAO)", "url": "https://www.fao.org/4/ae939e/ae939e03.htm", "source_tier": 1 },
+      { "ref_id": "REF-COF-ECOCROP", "title": "Ecocrop environmental limits for Arabica production (ResearchGate table)", "url": "https://www.researchgate.net/figure/Ecocrop-environmental-limits-for-Arabica-production_tbl1_283256012", "source_tier": 2 }
+    ]
+  },
+  {
+    "id": "CRP-201",
+    "names": { "scientific_name": "Vigna unguiculata" },
+    "classification": { "crop_family": "Fabaceae", "crop_category": "pulse / legume", "crop_type": "annual herbaceous legume" },
+    "climate_requirements": {
+      "temperature": { "minimum": 15, "optimal": 27, "maximum": 35 },
+      "rainfall": { "minimum_mm": 400, "optimal_mm": 750, "maximum_mm": 1200 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.5, "max": 7.0 }, "drainage_requirement": "well-drained", "fertility_requirement": "low to moderate; tolerates poor sandy soils, fixes nitrogen" },
+    "water_requirements": { "water_need_level": "low to moderate", "flood_tolerance": "low", "drought_tolerance": "high" },
+    "growth_information": { "growth_duration_days": { "min": 60, "max": 100 } },
+    "phenological_data": {
+      "gdd_requirements": { "base_temp_c": 10, "min": 1150, "max": 1430 },
+      "optimal_temp_range": { "min": 20, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-COW-LR", "title": "Critical Growing Degree Days and Base Temperature in Cowpea (Legume Research)", "url": "https://arccjournals.com/journal/legume-research-an-international-journal/LR-4262", "source_tier": 3 },
+      { "ref_id": "REF-COW-CABI", "title": "Photoperiod, temperature, and the growth and development of cowpea (CABI)", "url": "https://www.cabidigitallibrary.org/doi/pdf/10.5555/20220318352", "source_tier": 2 }
+    ]
+  },
+  {
+    "id": "CRP-202",
+    "names": { "scientific_name": "Brassica napus" },
+    "classification": { "crop_family": "Brassicaceae", "crop_category": "oilseed", "crop_type": "annual herbaceous oilseed" },
+    "climate_requirements": {
+      "temperature": { "minimum": 5, "optimal": 20, "maximum": 30 },
+      "rainfall": { "minimum_mm": 450, "optimal_mm": 650, "maximum_mm": 1000 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.5, "max": 7.5 }, "drainage_requirement": "well-drained", "fertility_requirement": "moderate to high; fertile loam" },
+    "water_requirements": { "water_need_level": "moderate", "flood_tolerance": "low", "drought_tolerance": "moderate" },
+    "growth_information": { "growth_duration_days": { "min": 90, "max": 150 } },
+    "phenological_data": {
+      "gdd_requirements": { "base_temp_c": 5, "min": 1400, "max": 2200 },
+      "optimal_temp_range": { "min": 15, "max": 25 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-RAP-USDA", "title": "Canola/Rapeseed Brassica napus Fact Sheet (USDA ARS)", "url": "https://www.ars.usda.gov/ARSUserFiles/60100500/FactSheets/FS04r.pdf", "source_tier": 1 },
+      { "ref_id": "REF-RAP-MDPI", "title": "Climatic Variables and Winter Rapeseed Development and Yield (MDPI Agronomy)", "url": "https://www.mdpi.com/2073-4395/9/9/517", "source_tier": 3 }
+    ]
+  },
+  {
+    "id": "CRP-203",
+    "names": { "scientific_name": "Glycine max" },
+    "classification": { "crop_family": "Fabaceae", "crop_category": "oilseed / legume", "crop_type": "annual herbaceous legume" },
+    "climate_requirements": {
+      "temperature": { "minimum": 10, "optimal": 25, "maximum": 35 },
+      "rainfall": { "minimum_mm": 400, "optimal_mm": 600, "maximum_mm": 1000 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.6, "max": 7.0 }, "drainage_requirement": "well-drained", "fertility_requirement": "moderate; fertile soil rich in calcium, fixes nitrogen" },
+    "water_requirements": { "water_need_level": "moderate", "flood_tolerance": "low", "drought_tolerance": "moderate" },
+    "growth_information": { "growth_duration_days": { "min": 90, "max": 150 } },
+    "phenological_data": {
+      "gdd_requirements": { "base_temp_c": 10, "min": 1500, "max": 1800 },
+      "optimal_temp_range": { "min": 20, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-SOY-MDPI", "title": "Impact of Extreme Temperature and Soil Water Stress on Growth and Yield of Soybean (MDPI Agriculture)", "url": "https://www.mdpi.com/2077-0472/12/1/43", "source_tier": 3 },
+      { "ref_id": "REF-SOY-NDAWN", "title": "Growing Degree Day Model for North Dakota Soybean (NDAWN)", "url": "https://ndawn.ndsu.nodak.edu/help-soybean-growing-degree-days.html", "source_tier": 2 }
+    ]
+  },
+  {
+    "id": "CRP-204",
+    "names": { "scientific_name": "Solanum melongena" },
+    "classification": { "crop_family": "Solanaceae", "crop_category": "vegetable", "crop_type": "annual / short-lived perennial herbaceous" },
+    "climate_requirements": {
+      "temperature": { "minimum": 16, "optimal": 25, "maximum": 35 },
+      "rainfall": { "minimum_mm": 600, "optimal_mm": 1000, "maximum_mm": 1500 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 5.5, "max": 6.8 }, "drainage_requirement": "well-drained", "fertility_requirement": "high; fertile sandy loam rich in organic matter" },
+    "water_requirements": { "water_need_level": "moderate to high", "flood_tolerance": "low", "drought_tolerance": "low to moderate" },
+    "growth_information": { "growth_duration_days": { "min": 105, "max": 135 } },
+    "phenological_data": {
+      "gdd_requirements": { "base_temp_c": 10, "min": 892, "max": 1183 },
+      "optimal_temp_range": { "min": 21, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-BRJ-GDD", "title": "Accumulation of degree days and potential yield of eggplant accessions (Rev. Fac. Nal. Agr. Medellín)", "url": "https://revistas.unal.edu.co/index.php/refame/article/view/77112", "source_tier": 3 },
+      { "ref_id": "REF-BRJ-NCSU", "title": "Solanum melongena - NC State Extension Gardener Plant Toolbox", "url": "https://plants.ces.ncsu.edu/plants/solanum-melongena/", "source_tier": 2 }
+    ]
+  },
+  {
+    "id": "CRP-205",
+    "names": { "scientific_name": "Citrus spp." },
+    "classification": { "crop_family": "Rutaceae", "crop_category": "fruit", "crop_type": "perennial evergreen tree" },
+    "climate_requirements": {
+      "temperature": { "minimum": 13, "optimal": 25, "maximum": 38 },
+      "rainfall": { "minimum_mm": 500, "optimal_mm": 1200, "maximum_mm": 2500 },
+      "humidity": "moderate",
+      "sunlight_requirement": "full sun"
+    },
+    "soil_requirements": { "ph_range": { "min": 6.0, "max": 7.5 }, "drainage_requirement": "well-drained (very sensitive to waterlogging)", "fertility_requirement": "moderate to high; loam or sandy loam, avoid saline/alkaline soils" },
+    "water_requirements": { "water_need_level": "moderate", "flood_tolerance": "low", "drought_tolerance": "moderate" },
+    "growth_information": { "growth_duration_days": { "min": 1095, "max": 1825 } },
+    "phenological_data": {
+      "optimal_temp_range": { "min": 23, "max": 30 },
+      "data_quality_flag": "E"
+    },
+    "references": [
+      { "ref_id": "REF-CIT-NHB", "title": "Citrus Soil & Climate (National Horticulture Board, India)", "url": "https://nhb.gov.in/pdf/fruits/citrus/cit012.pdf", "source_tier": 2 },
+      { "ref_id": "REF-CIT-WIKI", "title": "Climate and Soil Requirements of Orange Trees - Wikifarmer", "url": "https://wikifarmer.com/library/en/article/orange-tree-climate-and-soil-requirements", "source_tier": 5 }
+    ]
+  }
+]

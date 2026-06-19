@@ -1,0 +1,290 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://myanmar-agri.kb/schemas/pesticides.schema.json",
+  "title": "pesticides",
+  "$comment": "Plant-protection product master. v10 source: pest_disease_management.safe_pesticide_use.",
+  "type": "object",
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "description": "Parallel English / Myanmar Unicode text (UTF-8, never Zawgyi).",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "quality_flag": {
+      "type": "string",
+      "enum": [
+        "V",
+        "E",
+        "M",
+        "U"
+      ],
+      "description": "V=Verified, E=Estimated, M=Modeled, U=Unverified"
+    },
+    "measured_value": {
+      "type": "object",
+      "description": "Numeric fact carrying range, unit, quality flag and provenance.",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "typical": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "type": "object",
+      "properties": {
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "conflicting_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "ref_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "url": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "local_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scientific_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^PCD-\\d{3,}$"
+    },
+    "active_ingredient": {
+      "type": "string"
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "brand": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "manufacturer": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "insecticide",
+        "fungicide",
+        "herbicide",
+        "nematicide",
+        "bactericide",
+        "biopesticide"
+      ]
+    },
+    "mode_of_action_group": {
+      "type": "string"
+    },
+    "target_pest_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "target_disease_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "crop_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dosage": {
+      "type": "string"
+    },
+    "water_volume_per_acre": {
+      "type": "string"
+    },
+    "application_equipment": {
+      "type": "string"
+    },
+    "pre_harvest_interval_days": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "re_entry_interval_hours": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "safety": {
+      "type": "object",
+      "properties": {
+        "toxicity_class": {
+          "type": "string"
+        },
+        "bee_toxicity": {
+          "type": "string"
+        },
+        "beneficial_insect_safety": {
+          "type": "string"
+        },
+        "mrl_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "precautions": {
+          "$ref": "#/$defs/bilingual"
+        }
+      },
+      "additionalProperties": false
+    },
+    "restrictions": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "registered",
+            "restricted",
+            "banned"
+          ]
+        },
+        "registration_number": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "data_quality": {
+      "$ref": "#/$defs/data_quality"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "active_ingredient",
+    "category",
+    "dosage",
+    "safety",
+    "references"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,756 @@
+[
+  {
+    "id": "PRC-101",
+    "names": {
+      "english": "Alternate Wetting and Drying (AWD)",
+      "myanmar_unicode": "ရေအလှည့်ကျသွင်းနည်း"
+    },
+    "category": "water_management",
+    "practice_type": "climate_smart",
+    "description": {
+      "english": "Irrigated lowland rice is allowed to dry until the water table falls ~15 cm below the soil surface before re-flooding, cutting irrigation water by up to 30% and methane emissions by ~48% without yield loss under mild AWD.",
+      "myanmar_unicode": "လယ်ကွင်းရေကို မြေမျက်နှာပြင်အောက် ၁၅ စင်တီမီတာအထိ ကျဆင်းစေပြီးမှ ပြန်လည်ရေသွင်းခြင်းဖြင့် ရေသုံးစွဲမှု ၃၀% ခန့်လျှော့ချနိုင်သည်။"
+    },
+    "step_by_step": [
+      {
+        "english": "Install a perforated field water tube after transplanting.",
+        "myanmar_unicode": "ပျိုးပင်ထောင်ပြီးနောက် ပေါက်ဖောက်ထားသော ရေတိုင်းပိုက်ကို လယ်ထဲတွင် တပ်ဆင်ပါ။"
+      },
+      {
+        "english": "Let the field dry until water drops to 15 cm below the surface (safe AWD).",
+        "myanmar_unicode": "ရေသည် မြေမျက်နှာပြင်အောက် ၁၅ စင်တီမီတာသို့ ကျဆင်းသည်အထိ ခြောက်စေပါ။"
+      },
+      {
+        "english": "Re-irrigate to 5 cm depth; keep continuous flooding only during flowering.",
+        "myanmar_unicode": "ထို့နောက် ၅ စင်တီမီတာအထိ ပြန်ရေသွင်းပါ။ ပွင့်ချိန်တွင်သာ ရေဆက်တိုက်ထားပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-001"
+    ],
+    "tools_required": [
+      "field water tube (pani pipe)"
+    ],
+    "labor_intensity": "low",
+    "cost": {
+      "english": "Very low — one observation tube per field.",
+      "myanmar_unicode": "အလွန်နည်းပါးသည်။"
+    },
+    "effectiveness": {
+      "evidence_level": "peer_reviewed",
+      "yield_impact_percent": {
+        "min": -5,
+        "typical": 0,
+        "max": 2,
+        "unit": "percent",
+        "quality_flag": "V"
+      },
+      "adoption_rate": "recommended national practice; growing"
+    },
+    "season": "monsoon and summer rice",
+    "local_knowledge_holder": "IRRI / Myanmar Department of Agriculture",
+    "data_quality": {
+      "completeness_score": 0.85,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-IRRI-AWD",
+        "title": "Saving Water with Alternate Wetting Drying (AWD) — IRRI Rice Knowledge Bank",
+        "url": "http://www.knowledgebank.irri.org/training/fact-sheets/water-management/saving-water-alternate-wetting-drying-awd",
+        "source_tier": 3,
+        "quality_flag": "V"
+      },
+      {
+        "ref_id": "REF-IRRI-GHG-AWD",
+        "title": "GHG Mitigation in Rice — Alternate Wetting and Drying",
+        "url": "https://ghgmitigation.irri.org/mitigation-technologies/alternate-wetting-and-drying",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PRC-102",
+    "names": {
+      "english": "System of Rice Intensification (SRI)",
+      "myanmar_unicode": "စပါးအထွက်တိုးစနစ် (SRI)"
+    },
+    "category": "sowing",
+    "practice_type": "climate_smart",
+    "description": {
+      "english": "Transplant single young seedlings (8-12 days) at wide spacing with intermittent (non-flooded) water and organic matter, raising yields with less seed and water. Myanmar Farmer Field Schools report large yield gains.",
+      "myanmar_unicode": "ပျိုးပင်ငယ် (၈-၁၂ ရက်) တစ်ပင်စီ ကျယ်ကျယ်ထောင်ပြီး ရေအနည်းငယ်သာသုံးကာ အထွက်တိုးစေသော စနစ်ဖြစ်သည်။"
+    },
+    "step_by_step": [
+      {
+        "english": "Raise a healthy nursery; transplant seedlings at 8-12 days old.",
+        "myanmar_unicode": "ကျန်းမာသော ပျိုးခင်းပြုစုပြီး ၈-၁၂ ရက်သားပျိုးပင်များ ထောင်ပါ။"
+      },
+      {
+        "english": "Plant single seedlings 25x25 cm apart in a square grid.",
+        "myanmar_unicode": "ပျိုးပင်တစ်ပင်စီ ၂၅×၂၅ စင်တီမီတာ ကွက်ကျကျ ထောင်ပါ။"
+      },
+      {
+        "english": "Keep soil moist but not flooded; weed with a rotary weeder; add compost.",
+        "myanmar_unicode": "မြေကို စိုစွတ်စေသော်လည်း ရေမလွှမ်းစေပါနှင့်။ ပေါင်းသင်ပြီး ကွန်ပို့စ်ထည့်ပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-001"
+    ],
+    "tools_required": [
+      "rotary/cono weeder",
+      "marker"
+    ],
+    "labor_intensity": "high",
+    "cost": {
+      "english": "Low cash cost; higher labour for weeding and careful transplanting.",
+      "myanmar_unicode": "ငွေကုန်ကျမှုနည်းသော်လည်း လုပ်အားများသည်။"
+    },
+    "effectiveness": {
+      "evidence_level": "field_trial",
+      "yield_impact_percent": {
+        "min": 15,
+        "typical": 40,
+        "max": 100,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "spreading via Farmer Field Schools since 2019"
+    },
+    "season": "monsoon rice",
+    "local_knowledge_holder": "SRI-Rice Cornell / Myanmar FFS",
+    "data_quality": {
+      "completeness_score": 0.78,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-SRI-MMR",
+        "title": "Myanmar — The System of Rice Intensification (SRI-Rice, Cornell)",
+        "url": "https://sri.ciifad.cornell.edu/countries/myanmar/index.html",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PRC-103",
+    "names": {
+      "english": "Rice-fallow pulse cropping",
+      "myanmar_unicode": "စပါးအလွတ်လယ်တွင် ပဲစိုက်ခြင်း"
+    },
+    "category": "conservation",
+    "practice_type": "climate_smart",
+    "description": {
+      "english": "Sow short-duration pulses (chickpea, green gram, black gram) on residual moisture after monsoon rice, boosting income, fixing nitrogen and reducing greenhouse-gas emissions from idle fields.",
+      "myanmar_unicode": "မိုးစပါးပြီးနောက် ကျန်ရှိသောစိုထိုင်းဆဖြင့် ပဲမျိုးစုံစိုက်ပျိုးခြင်းဖြင့် ဝင်ငွေနှင့် မြေဆီလွှာတိုးတက်စေသည်။"
+    },
+    "step_by_step": [
+      {
+        "english": "Harvest monsoon rice and retain residue; do minimum/zero tillage.",
+        "myanmar_unicode": "မိုးစပါးရိတ်ပြီး ကောက်ရိုးထားကာ ထွန်ယက်မှုနည်းနည်းသာ ပြုလုပ်ပါ။"
+      },
+      {
+        "english": "Relay or broadcast pulse seed onto residual soil moisture.",
+        "myanmar_unicode": "ကျန်စိုထိုင်းဆပေါ်တွင် ပဲစေ့ကြဲချပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-021",
+      "CRP-022",
+      "CRP-023"
+    ],
+    "tools_required": [],
+    "labor_intensity": "low",
+    "cost": {
+      "english": "Low — uses residual moisture, little extra input.",
+      "myanmar_unicode": "နည်းပါးသည်။"
+    },
+    "effectiveness": {
+      "evidence_level": "peer_reviewed",
+      "yield_impact_percent": {
+        "min": 0,
+        "max": 0,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "common in Dry Zone and Delta"
+    },
+    "season": "post-monsoon (Nov-Feb)",
+    "local_knowledge_holder": "CGIAR CCAFS / DoA",
+    "data_quality": {
+      "completeness_score": 0.7,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CCAFS-CSA-MMR",
+        "title": "Climate-smart crops for Myanmar's dry regions (CCAFS)",
+        "url": "https://ccafs.cgiar.org/news/climate-smart-crops-myanmars-dry-regions",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PRC-104",
+    "names": {
+      "english": "Sesbania/Dhaincha green manuring",
+      "myanmar_unicode": "ဆက်ဘေးနီးယား မြေဩဇာစိမ်းစိုက်ခြင်း"
+    },
+    "category": "inm",
+    "practice_type": "organic",
+    "description": {
+      "english": "Grow Sesbania (dhaincha) for 45-55 days and incorporate it into the soil before rice, adding 40-60 kg N/ha and organic matter.",
+      "myanmar_unicode": "ဆက်ဘေးနီးယားကို ၄၅-၅၅ ရက် စိုက်ပြီး စပါးမစိုက်မီ မြေထဲထည့်သွင်းခြင်းဖြင့် နိုက်ထရိုဂျင်နှင့် မြေဆီဩဇာ တိုးစေသည်။"
+    },
+    "step_by_step": [
+      {
+        "english": "Broadcast Sesbania seed (20-25 kg/ha) at pre-monsoon.",
+        "myanmar_unicode": "မိုးမကျမီ ဆက်ဘေးနီးယားစေ့ ဟက်တာ ၂၀-၂၅ ကီလို ကြဲချပါ။"
+      },
+      {
+        "english": "Incorporate the green crop at 45-55 days, before flowering.",
+        "myanmar_unicode": "ပွင့်မချမီ ၄၅-၅၅ ရက်တွင် မြေထဲ ထွန်သိမ်းပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-001"
+    ],
+    "tools_required": [
+      "plough/power tiller"
+    ],
+    "labor_intensity": "medium",
+    "cost": {
+      "english": "Low — seed cost only; reduces urea need.",
+      "myanmar_unicode": "နည်းပါးသည်။ ယူရီးယားသုံးစွဲမှု လျှော့ချသည်။"
+    },
+    "effectiveness": {
+      "evidence_level": "peer_reviewed",
+      "yield_impact_percent": {
+        "min": 5,
+        "max": 15,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "moderate"
+    },
+    "season": "pre-monsoon",
+    "local_knowledge_holder": "DoA / FAO",
+    "data_quality": {
+      "completeness_score": 0.7,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-FAO-GM",
+        "title": "FAO — green manure / soil fertility management",
+        "url": "https://openknowledge.fao.org/items/818ac480-b6f1-4ee1-bba5-8d794f450f52",
+        "source_tier": 3,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "PRC-105",
+    "names": {
+      "english": "Raised-bed (broad-bed and furrow) cropping",
+      "myanmar_unicode": "မြေခုံစိုက်နည်း"
+    },
+    "category": "water_management",
+    "practice_type": "modern",
+    "description": {
+      "english": "Form broad raised beds with furrows for vegetables and pulses to improve drainage in the wet season and enable furrow irrigation in the dry season.",
+      "myanmar_unicode": "ဟင်းသီးဟင်းရွက်နှင့် ပဲများအတွက် မြေခုံများ ပြုလုပ်ခြင်းဖြင့် ရေထွက်ကောင်းစေပြီး ရေသွင်းရလွယ်စေသည်။"
+    },
+    "step_by_step": [
+      {
+        "english": "Form beds ~1 m wide with 30 cm furrows between.",
+        "myanmar_unicode": "အကျယ် ၁ မီတာ မြေခုံများ ၊ ကြားတွင် ၃၀ စင်တီမီတာ မြောင်းများ ပြုလုပ်ပါ။"
+      },
+      {
+        "english": "Plant on the bed; irrigate or drain through furrows.",
+        "myanmar_unicode": "မြေခုံပေါ်တွင်စိုက်ပြီး မြောင်းမှ ရေသွင်း/ရေထုတ်ပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-040",
+      "CRP-041",
+      "CRP-042",
+      "CRP-023"
+    ],
+    "tools_required": [
+      "bed former / hoe"
+    ],
+    "labor_intensity": "medium",
+    "cost": {
+      "english": "Moderate land-shaping cost, reusable for several seasons.",
+      "myanmar_unicode": "အလယ်အလတ်ကုန်ကျသည်။"
+    },
+    "effectiveness": {
+      "evidence_level": "field_trial",
+      "yield_impact_percent": {
+        "min": 5,
+        "max": 20,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "growing for vegetables"
+    },
+    "season": "year-round",
+    "local_knowledge_holder": "DoA / ICRISAT",
+    "data_quality": {
+      "completeness_score": 0.65,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CCAFS-CSA-MMR",
+        "title": "Climate-smart crops for Myanmar's dry regions (CCAFS)",
+        "url": "https://ccafs.cgiar.org/news/climate-smart-crops-myanmars-dry-regions",
+        "source_tier": 3,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "PRC-106",
+    "names": {
+      "english": "Straw/residue mulching",
+      "myanmar_unicode": "ကောက်ရိုးအုံနည်း"
+    },
+    "category": "conservation",
+    "practice_type": "traditional",
+    "description": {
+      "english": "Cover the soil with crop residue or straw to conserve moisture, suppress weeds and moderate soil temperature — important in the drought-prone Central Dry Zone.",
+      "myanmar_unicode": "မြေပေါ်တွင် ကောက်ရိုး/အကြွင်းအကျန်များ ဖုံးအုပ်ခြင်းဖြင့် စိုထိုင်းဆထိန်းသိမ်းပြီး ပေါင်းပင်နှိမ်နင်းသည်။"
+    },
+    "step_by_step": [
+      {
+        "english": "Spread 4-6 t/ha of straw/residue after sowing.",
+        "myanmar_unicode": "စိုက်ပြီးနောက် ကောက်ရိုး ဟက်တာ ၄-၆ တန် ဖြန့်ခင်းပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-010",
+      "CRP-011",
+      "CRP-040",
+      "CRP-041"
+    ],
+    "tools_required": [],
+    "labor_intensity": "medium",
+    "cost": {
+      "english": "Low if residue is on-farm.",
+      "myanmar_unicode": "နည်းပါးသည်။"
+    },
+    "effectiveness": {
+      "evidence_level": "peer_reviewed",
+      "yield_impact_percent": {
+        "min": 5,
+        "max": 25,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "common"
+    },
+    "season": "dry season / hot season",
+    "local_knowledge_holder": "DoA / traditional",
+    "data_quality": {
+      "completeness_score": 0.65,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CCAFS-CSA-MMR",
+        "title": "Climate-smart crops for Myanmar's dry regions (CCAFS)",
+        "url": "https://ccafs.cgiar.org/news/climate-smart-crops-myanmars-dry-regions",
+        "source_tier": 3,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "PRC-107",
+    "names": {
+      "english": "Integrated Pest Management with pheromone traps",
+      "myanmar_unicode": "ပေါင်းစပ်ပိုးမွှားစီမံခန့်ခွဲမှုနှင့် ဖဲရိုမုန်းထောင်ချောက်"
+    },
+    "category": "ipm",
+    "practice_type": "modern",
+    "description": {
+      "english": "Combine field scouting against economic thresholds, conservation of natural enemies, pheromone traps for monitoring/mass-trapping, and need-based selective pesticides — reduces sprays and protects beneficials.",
+      "myanmar_unicode": "လယ်ကွင်းစစ်ဆေးခြင်း၊ သဘာဝရန်သူများ ထိန်းသိမ်းခြင်း၊ ဖဲရိုမုန်းထောင်ချောက်နှင့် လိုအပ်မှသာ ဆေးဖျန်းခြင်းတို့ ပေါင်းစပ်ထားသည်။"
+    },
+    "step_by_step": [
+      {
+        "english": "Scout weekly; act only when pest reaches its economic threshold.",
+        "myanmar_unicode": "အပတ်စဉ်စစ်ဆေးပြီး စီးပွားရေးအထိနာအဆင့်ရောက်မှသာ ဆောင်ရွက်ပါ။"
+      },
+      {
+        "english": "Set pheromone traps (e.g. for Fall Armyworm, fruit fly) for monitoring.",
+        "myanmar_unicode": "ဖဲရိုမုန်းထောင်ချောက်များ ထောင်၍ ပိုးကိုစောင့်ကြည့်ပါ။"
+      },
+      {
+        "english": "Use selective/biological products first; rotate insecticide MoA groups.",
+        "myanmar_unicode": "ရွေးချယ်/ဇီဝဆေးများ ဦးစားပေးသုံးပြီး ဆေးအုပ်စုလှည့်ပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-001",
+      "CRP-005",
+      "CRP-041",
+      "CRP-025"
+    ],
+    "tools_required": [
+      "pheromone traps",
+      "lures"
+    ],
+    "labor_intensity": "medium",
+    "cost": {
+      "english": "Moderate; offset by reduced pesticide cost.",
+      "myanmar_unicode": "ဆေးကုန်ကျမှုလျှော့ချသဖြင့် ကိုက်ညီသည်။"
+    },
+    "effectiveness": {
+      "evidence_level": "peer_reviewed",
+      "yield_impact_percent": {
+        "min": 5,
+        "max": 20,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "promoted by FAO/DoA"
+    },
+    "season": "year-round",
+    "local_knowledge_holder": "FAO / DoA Plant Protection Division",
+    "data_quality": {
+      "completeness_score": 0.7,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-FAO-IPM",
+        "title": "FAO Manual on Integrated Fall Armyworm Management",
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/9b3b2198-00ef-4484-91e6-fc8c87a505c5/content",
+        "source_tier": 3,
+        "quality_flag": "V"
+      }
+    ]
+  },
+  {
+    "id": "PRC-108",
+    "names": {
+      "english": "Legume-cereal crop rotation",
+      "myanmar_unicode": "ပဲ-ကောက်ပဲသီးနှံ အလှည့်ကျစိုက်ပျိုးခြင်း"
+    },
+    "category": "conservation",
+    "practice_type": "traditional",
+    "description": {
+      "english": "Alternate nitrogen-fixing legumes with nitrogen-demanding cereals/oilseeds to break pest and disease cycles and maintain soil fertility.",
+      "myanmar_unicode": "နိုက်ထရိုဂျင်ပေးသော ပဲမျိုးနှင့် နိုက်ထရိုဂျင်လိုသော ကောက်ပဲသီးနှံများ အလှည့်ကျစိုက်ခြင်းဖြင့် မြေဆီလွှာထိန်းသိမ်းသည်။"
+    },
+    "step_by_step": [
+      {
+        "english": "Plan a 3-4 crop sequence, e.g. legume -> oilseed -> cereal -> fallow.",
+        "myanmar_unicode": "ပဲ → ဆီထွက်သီးနှံ → ကောက်ပဲ → နားသည့်လယ် အစီအစဉ်ဆွဲပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-001",
+      "CRP-010",
+      "CRP-020",
+      "CRP-021"
+    ],
+    "tools_required": [],
+    "labor_intensity": "low",
+    "cost": {
+      "english": "None — planning only.",
+      "myanmar_unicode": "ကုန်ကျမှုမရှိ။"
+    },
+    "effectiveness": {
+      "evidence_level": "peer_reviewed",
+      "yield_impact_percent": {
+        "min": 5,
+        "max": 15,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "widespread"
+    },
+    "season": "annual planning",
+    "local_knowledge_holder": "DoA / traditional",
+    "data_quality": {
+      "completeness_score": 0.7,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CCAFS-CSA-MMR",
+        "title": "Climate-smart crops for Myanmar's dry regions (CCAFS)",
+        "url": "https://ccafs.cgiar.org/news/climate-smart-crops-myanmars-dry-regions",
+        "source_tier": 3,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "PRC-109",
+    "names": {
+      "english": "Drip irrigation for vegetables and orchards",
+      "myanmar_unicode": "စက်ရေပေါက်ရေသွင်းနည်း"
+    },
+    "category": "water_management",
+    "practice_type": "modern",
+    "description": {
+      "english": "Deliver water directly to the root zone through drip lines, reaching ~90% application efficiency and saving water versus furrow/flood in the Dry Zone.",
+      "myanmar_unicode": "ရေကို အပင်အမြစ်အနီးသို့ တိုက်ရိုက်ပေးသဖြင့် ရေချွေတာပြီး ရေသုံးစွဲမှု ၉၀% အထိ ထိရောက်စေသည်။"
+    },
+    "step_by_step": [
+      {
+        "english": "Lay drip laterals along crop rows; fit emitters at plant spacing.",
+        "myanmar_unicode": "သီးနှံတန်းအတိုင်း ရေပိုက်လိုင်းခင်းပြီး အပင်အကွာအဝေးအလိုက် ရေပေါက်တပ်ပါ။"
+      },
+      {
+        "english": "Schedule short frequent runs based on crop ET and soil moisture.",
+        "myanmar_unicode": "သီးနှံရေလိုအပ်ချက်အလိုက် မကြာခဏ အနည်းငယ်စီ ရေပေးပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-040",
+      "CRP-041",
+      "CRP-042",
+      "CRP-025"
+    ],
+    "tools_required": [
+      "drip kit",
+      "filter",
+      "tank/pump"
+    ],
+    "labor_intensity": "low",
+    "cost": {
+      "english": "High up-front capex; low running cost and labour.",
+      "myanmar_unicode": "အစပိုင်းရင်းနှီးမြှုပ်နှံမှုများသော်လည်း လည်ပတ်စရိတ်နည်းသည်။"
+    },
+    "effectiveness": {
+      "evidence_level": "peer_reviewed",
+      "yield_impact_percent": {
+        "min": 10,
+        "max": 30,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "growing in Dry Zone horticulture"
+    },
+    "season": "dry season",
+    "local_knowledge_holder": "DoA / private suppliers",
+    "data_quality": {
+      "completeness_score": 0.7,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-FAO-WATER",
+        "title": "FAO — water and crop production",
+        "url": "https://www.fao.org/3/i2800e/i2800e.pdf",
+        "source_tier": 3,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "PRC-110",
+    "names": {
+      "english": "Seed priming",
+      "myanmar_unicode": "မျိုးစေ့ရေစိမ်နည်း"
+    },
+    "category": "sowing",
+    "practice_type": "modern",
+    "description": {
+      "english": "Soak seed in water (or nutrient solution) for a controlled period before sowing to speed and synchronise germination, improving stand establishment under dry conditions.",
+      "myanmar_unicode": "မစိုက်မီ မျိုးစေ့ကို သတ်မှတ်အချိန် ရေစိမ်ခြင်းဖြင့် အညှောက်ထွက်မြန်ပြီး အပင်ရှင်သန်မှု တိုးတက်စေသည်။"
+    },
+    "step_by_step": [
+      {
+        "english": "Soak seed 8-12 h, surface-dry, then sow the same day.",
+        "myanmar_unicode": "မျိုးစေ့ ၈-၁၂ နာရီ ရေစိမ်၊ မျက်နှာပြင်ခြောက်အောင်ပြီး တစ်နေ့တည်း စိုက်ပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-005",
+      "CRP-010",
+      "CRP-021",
+      "CRP-023"
+    ],
+    "tools_required": [],
+    "labor_intensity": "low",
+    "cost": {
+      "english": "Negligible.",
+      "myanmar_unicode": "အလွန်နည်းပါးသည်။"
+    },
+    "effectiveness": {
+      "evidence_level": "peer_reviewed",
+      "yield_impact_percent": {
+        "min": 5,
+        "max": 15,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "moderate"
+    },
+    "season": "at sowing",
+    "local_knowledge_holder": "ICRISAT / DoA",
+    "data_quality": {
+      "completeness_score": 0.65,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-CCAFS-CSA-MMR",
+        "title": "Climate-smart crops for Myanmar's dry regions (CCAFS)",
+        "url": "https://ccafs.cgiar.org/news/climate-smart-crops-myanmars-dry-regions",
+        "source_tier": 3,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "PRC-111",
+    "names": {
+      "english": "4R balanced fertilization",
+      "myanmar_unicode": "မြေဩဇာ မျှတစွာအသုံးပြုခြင်း (4R)"
+    },
+    "category": "inm",
+    "practice_type": "modern",
+    "description": {
+      "english": "Apply the Right source, Right rate, Right time and Right place of nutrients — split nitrogen by growth stage and add deficient micronutrients (Zn, B) common in Dry Zone soils.",
+      "myanmar_unicode": "မှန်ကန်သော အမျိုးအစား၊ နှုန်း၊ အချိန်နှင့် နေရာတွင် မြေဩဇာအသုံးပြုခြင်း။ ဇင့်နှင့် ဘိုရွန် ထည့်သွင်းခြင်း။"
+    },
+    "step_by_step": [
+      {
+        "english": "Base soil test; apply P and K basally.",
+        "myanmar_unicode": "မြေစစ်ဆေးပြီး ဖော့စဖရပ်နှင့် ပိုတက်ဆီယမ် အခြေခံအဖြစ်ထည့်ပါ။"
+      },
+      {
+        "english": "Split nitrogen 2-3 times (basal, tillering, panicle/flowering).",
+        "myanmar_unicode": "နိုက်ထရိုဂျင်ကို ၂-၃ ကြိမ်ခွဲ၍ ထည့်ပါ။"
+      },
+      {
+        "english": "Add zinc/boron where deficiency is known.",
+        "myanmar_unicode": "ချို့တဲ့သည့်နေရာတွင် ဇင့်/ဘိုရွန် ဖြည့်ပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-001",
+      "CRP-005",
+      "CRP-040"
+    ],
+    "tools_required": [
+      "soil test kit"
+    ],
+    "labor_intensity": "low",
+    "cost": {
+      "english": "Neutral — same or less fertilizer used more efficiently.",
+      "myanmar_unicode": "ထိရောက်စွာသုံးသဖြင့် ကုန်ကျမှုမတိုး။"
+    },
+    "effectiveness": {
+      "evidence_level": "peer_reviewed",
+      "yield_impact_percent": {
+        "min": 10,
+        "max": 25,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "promoted by DoA"
+    },
+    "season": "per crop cycle",
+    "local_knowledge_holder": "DoA / IPNI 4R",
+    "data_quality": {
+      "completeness_score": 0.7,
+      "confidence": "V",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-FAO-INM",
+        "title": "FAO — integrated nutrient management",
+        "url": "https://openknowledge.fao.org/items/818ac480-b6f1-4ee1-bba5-8d794f450f52",
+        "source_tier": 3,
+        "quality_flag": "E"
+      }
+    ]
+  },
+  {
+    "id": "PRC-112",
+    "names": {
+      "english": "Contour bunding on highland slopes",
+      "myanmar_unicode": "တောင်စောင်းတွင် ရေထိန်းကန်သင်းရိုးပြုလုပ်ခြင်း"
+    },
+    "category": "conservation",
+    "practice_type": "traditional",
+    "description": {
+      "english": "Build bunds along the contour on sloping highland fields (Shan, Chin) to slow runoff, reduce soil erosion and capture moisture.",
+      "myanmar_unicode": "တောင်ကုန်းလယ်များတွင် ရေစီးနှေးစေ၍ မြေဆီလွှာတိုက်စားမှု လျှော့ချရန် ကန်သင်းရိုးများ ပြုလုပ်ခြင်း။"
+    },
+    "step_by_step": [
+      {
+        "english": "Mark contour lines with an A-frame level.",
+        "myanmar_unicode": "A-ပုံစံကိရိယာဖြင့် ရေပြင်ညီမျဉ်းများ မှတ်သားပါ။"
+      },
+      {
+        "english": "Build earth/stone bunds along the contour; stabilise with grass.",
+        "myanmar_unicode": "မျဉ်းအတိုင်း မြေ/ကျောက်ကန်သင်းရိုးတည်၍ မြက်ဖြင့် ခိုင်ခံ့စေပါ။"
+      }
+    ],
+    "applicable_crop_ids": [
+      "CRP-005",
+      "CRP-011",
+      "CRP-019"
+    ],
+    "tools_required": [
+      "A-frame",
+      "hoe"
+    ],
+    "labor_intensity": "high",
+    "cost": {
+      "english": "Labour-intensive one-time construction.",
+      "myanmar_unicode": "လုပ်အားများသော တစ်ကြိမ်တည်ဆောက်မှု။"
+    },
+    "effectiveness": {
+      "evidence_level": "field_trial",
+      "yield_impact_percent": {
+        "min": 5,
+        "max": 20,
+        "unit": "percent",
+        "quality_flag": "E"
+      },
+      "adoption_rate": "traditional in highlands"
+    },
+    "season": "before monsoon",
+    "local_knowledge_holder": "traditional highland farmers / DoA",
+    "data_quality": {
+      "completeness_score": 0.6,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "references": [
+      {
+        "ref_id": "REF-FAO-SLM",
+        "title": "FAO — sustainable land management on slopes",
+        "url": "https://www.fao.org/4/x5677e/x5677e04.htm",
+        "source_tier": 3,
+        "quality_flag": "E"
+      }
+    ]
+  }
+]

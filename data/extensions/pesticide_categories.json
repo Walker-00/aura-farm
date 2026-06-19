@@ -1,0 +1,30 @@
+{
+  "source": "open_code",
+  "absorbed": "2026-06-19",
+  "pesticide_categories": [
+    {
+      "category_id": "PCAT01",
+      "category_name_en": "Insecticides",
+      "category_name_my": "ပိုးသတ်ဆေး",
+      "description": "Chemicals for control of insect pests"
+    },
+    {
+      "category_id": "PCAT02",
+      "category_name_en": "Fungicides",
+      "category_name_my": "မှိုသတ်ဆေး",
+      "description": "Chemicals for control of fungal diseases"
+    },
+    {
+      "category_id": "PCAT03",
+      "category_name_en": "Herbicides",
+      "category_name_my": "ပင်ရွက်သတ်ဆေး",
+      "description": "Chemicals for weed control"
+    },
+    {
+      "category_id": "PCAT04",
+      "category_name_en": "Plant Growth Regulators",
+      "category_name_my": "အပင်ကြီးထွားမှုထိန်းချုပ်ဆေး",
+      "description": "Chemicals for regulating plant growth"
+    }
+  ]
+}

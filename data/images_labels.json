@@ -1,0 +1,280 @@
+[
+  {
+    "id": "IMG-000001",
+    "image_metadata": {
+      "uri": "dataset://open_code/CROP_IMG001",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "crop_id": "CRP-001",
+      "growth_stage": "vegetative"
+    },
+    "license": "CC BY-SA",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "IMG-000002",
+    "image_metadata": {
+      "uri": "dataset://open_code/CROP_IMG002",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "crop_id": "CRP-001",
+      "growth_stage": "reproductive"
+    },
+    "license": "unspecified (open_code dataset)",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "IMG-000003",
+    "image_metadata": {
+      "uri": "dataset://open_code/CROP_IMG003",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "crop_id": "CRP-001",
+      "growth_stage": "maturity"
+    },
+    "license": "unspecified (open_code dataset)",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "IMG-000004",
+    "image_metadata": {
+      "uri": "dataset://open_code/PEST_IMG001",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "growth_stage": "unknown"
+    },
+    "license": "CC BY-SA",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "IMG-000005",
+    "image_metadata": {
+      "uri": "dataset://open_code/PEST_IMG002",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "growth_stage": "unknown"
+    },
+    "license": "unspecified (open_code dataset)",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "IMG-000006",
+    "image_metadata": {
+      "uri": "dataset://open_code/PEST_IMG003",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "growth_stage": "unknown"
+    },
+    "license": "unspecified (open_code dataset)",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "IMG-000007",
+    "image_metadata": {
+      "uri": "dataset://open_code/DIS_IMG001",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "growth_stage": "unknown"
+    },
+    "license": "CC BY-SA",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "IMG-000008",
+    "image_metadata": {
+      "uri": "dataset://open_code/DIS_IMG002",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "growth_stage": "unknown"
+    },
+    "license": "unspecified (open_code dataset)",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "IMG-000009",
+    "image_metadata": {
+      "uri": "dataset://open_code/DIS_IMG003",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "growth_stage": "unknown"
+    },
+    "license": "unspecified (open_code dataset)",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "IMG-000010",
+    "image_metadata": {
+      "uri": "dataset://open_code/FARM_IMG001",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "growth_stage": "unknown"
+    },
+    "license": "unspecified (open_code dataset)",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "IMG-000011",
+    "image_metadata": {
+      "uri": "dataset://open_code/FARM_IMG002",
+      "capture_date": "2026-06-19"
+    },
+    "labels": {
+      "growth_stage": "unknown"
+    },
+    "license": "unspecified (open_code dataset)",
+    "source": "open_code image_detection dataset",
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.2,
+      "confidence": "U",
+      "last_verified": "2026-06-19"
+    }
+  }
+]

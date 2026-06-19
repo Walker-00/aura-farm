@@ -1,0 +1,269 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://myanmar-agri.kb/schemas/farming_practices.schema.json",
+  "title": "farming_practices",
+  "$comment": "Practice knowledge units (traditional + modern). v10 source: scattered practice sections.",
+  "type": "object",
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "description": "Parallel English / Myanmar Unicode text (UTF-8, never Zawgyi).",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "quality_flag": {
+      "type": "string",
+      "enum": [
+        "V",
+        "E",
+        "M",
+        "U"
+      ],
+      "description": "V=Verified, E=Estimated, M=Modeled, U=Unverified"
+    },
+    "measured_value": {
+      "type": "object",
+      "description": "Numeric fact carrying range, unit, quality flag and provenance.",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "typical": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "type": "object",
+      "properties": {
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "conflicting_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "ref_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "url": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "local_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scientific_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^PRC-\\d{3,}$"
+    },
+    "names": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "land_prep",
+        "sowing",
+        "ipm",
+        "inm",
+        "water_management",
+        "conservation",
+        "post_harvest",
+        "other"
+      ]
+    },
+    "practice_type": {
+      "type": "string",
+      "enum": [
+        "traditional",
+        "modern",
+        "climate_smart",
+        "organic"
+      ]
+    },
+    "description": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "step_by_step": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/bilingual"
+      }
+    },
+    "applicable_crop_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "applicable_region_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tools_required": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "labor_intensity": {
+      "type": "string"
+    },
+    "cost": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "effectiveness": {
+      "type": "object",
+      "properties": {
+        "evidence_level": {
+          "type": "string",
+          "enum": [
+            "anecdotal",
+            "field_trial",
+            "peer_reviewed"
+          ]
+        },
+        "yield_impact_percent": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "adoption_rate": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "prerequisites": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "risks": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "season": {
+      "type": "string"
+    },
+    "local_knowledge_holder": {
+      "type": "string"
+    },
+    "data_quality": {
+      "$ref": "#/$defs/data_quality"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "names",
+    "category",
+    "practice_type",
+    "description",
+    "references"
+  ],
+  "additionalProperties": false
+}

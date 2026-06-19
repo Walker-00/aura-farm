@@ -1,0 +1,507 @@
+[
+  {
+    "id": "IRR-001",
+    "names": {
+      "english": "Flood irrigation",
+      "myanmar_unicode": "ရေဝပ်စိုက်နည်း"
+    },
+    "water_sources": [],
+    "irrigation_systems": [
+      {
+        "method": "Flood irrigation",
+        "system_efficiency_percent": 50
+      }
+    ],
+    "compatible_crop_ids": [
+      "Rice"
+    ],
+    "limitations": [
+      {
+        "english": "High (evaporation + percolation)"
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.429,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 3.0,
+        "unit": "dS/m",
+        "quality_flag": "V"
+      },
+      "sodium_hazard": "Low to moderate for canal/river water; flooding leaches salts but ponding can raise sodicity on poorly drained soils. FAO: EC>3.0 dS/m severe restriction."
+    },
+    "reliability": "Seasonal - high during monsoon (Jun-Oct); limited in dry season where gravity supply unavailable. Water charge ~9,000 MMK/acre-foot for paddy."
+  },
+  {
+    "id": "IRR-002",
+    "names": {
+      "english": "Furrow irrigation",
+      "myanmar_unicode": "မြောင်းဖောက်စိုက်နည်း"
+    },
+    "water_sources": [],
+    "irrigation_systems": [
+      {
+        "method": "Furrow irrigation",
+        "system_efficiency_percent": 65
+      }
+    ],
+    "compatible_crop_ids": [
+      "Maize",
+      "Vegetables",
+      "CRP-007"
+    ],
+    "limitations": [
+      {
+        "english": "Medium"
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.429,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 3.0,
+        "unit": "dS/m",
+        "quality_flag": "V"
+      },
+      "sodium_hazard": "Moderate; salts can accumulate on furrow ridges where seed is placed. Use more salt-tolerant placement on saline water. FAO field application efficiency ~60% for surface."
+    },
+    "reliability": "Moderate; depends on field levelling and stream size. Suited to row crops (maize, vegetables, groundnut). Water charge ~4,500-7,500 MMK/acre-foot."
+  },
+  {
+    "id": "IRR-003",
+    "names": {
+      "english": "Drip irrigation",
+      "myanmar_unicode": "စက်ဘီးရေလောင်းနည်း"
+    },
+    "water_sources": [],
+    "irrigation_systems": [
+      {
+        "method": "Drip irrigation",
+        "system_efficiency_percent": 90
+      }
+    ],
+    "compatible_crop_ids": [
+      "Vegetables",
+      "Fruits",
+      "Spices"
+    ],
+    "limitations": [
+      {
+        "english": "Low"
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.429,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 3.0,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "sodium_hazard": "Drip tolerates moderately saline water (high frequency keeps soil moist, dilutes salts in root zone) but requires filtration; emitter clogging risk from high bicarbonate/iron/sodium. FAO drip application efficiency ~90%."
+    },
+    "reliability": "High and on-demand where pressurised supply/power available; capex is the main barrier. CAPEX ~USD 1,200-2,800/ha (~3.5M MMK/acre order of magnitude, E)."
+  },
+  {
+    "id": "IRR-004",
+    "names": {
+      "english": "Sprinkler irrigation",
+      "myanmar_unicode": "ဖျန်းစက်ရေလောင်းနည်း"
+    },
+    "water_sources": [],
+    "irrigation_systems": [
+      {
+        "method": "Sprinkler irrigation",
+        "system_efficiency_percent": 75
+      }
+    ],
+    "compatible_crop_ids": [
+      "Vegetables",
+      "Maize"
+    ],
+    "limitations": [
+      {
+        "english": "Medium (evaporation loss)"
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.429,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 3.0,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "sodium_hazard": "Foliar leaf burn risk from saline water on sensitive crops (Na/Cl uptake through wetted leaves); avoid saline water on sprinklers. FAO sprinkler application efficiency ~75%."
+    },
+    "reliability": "Moderate to high where pressurised supply/power exists; wind and high evaporation reduce uniformity in the dry zone. Higher energy cost than surface."
+  },
+  {
+    "id": "IRR-201",
+    "names": {
+      "english": "Ayeyarwady Delta Irrigation",
+      "myanmar_unicode": "ဧရာဝတီမြစ်ဝကျွန်းပေါ် ဆည်မြောင်း"
+    },
+    "water_sources": [
+      "Ayeyarwady River"
+    ],
+    "irrigation_systems": [
+      {
+        "method": "gravity canal"
+      }
+    ],
+    "compatible_crop_ids": [
+      "CRP-001"
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.5,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "command_area_acres": 1235500.0,
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 4.9,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "sodium_hazard": "High near the coast in the dry season due to saline (seawater) intrusion; satellite-derived EC RMSE ~4.9 dS/m. Summer rice not viable near the coast; inland delta freshwater is suitable. FAO rice NaCl tolerance threshold EC 4 dS/m."
+    },
+    "reliability": "High in monsoon; reduced inland reach and coastal salinity intrusion in dry season. Scheme efficiency ~45% (canal conveyance x surface application)."
+  },
+  {
+    "id": "IRR-202",
+    "names": {
+      "english": "Moat Dam Irrigation",
+      "myanmar_unicode": "မိုးဦးဆည်"
+    },
+    "water_sources": [
+      "Yin River"
+    ],
+    "irrigation_systems": [
+      {
+        "method": "reservoir"
+      }
+    ],
+    "compatible_crop_ids": [
+      "CRP-001"
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.5,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "command_area_acres": 148260.0,
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 0.7,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "sodium_hazard": "Low; inland reservoir (Yin River) freshwater. FAO: EC<0.7 dS/m no restriction for nearly all crops."
+    },
+    "reliability": "Moderate to high; reservoir buffers seasonal flow but storage depends on monsoon recharge. Scheme efficiency ~45%."
+  },
+  {
+    "id": "IRR-203",
+    "names": {
+      "english": "Shwebo Dam Irrigation",
+      "myanmar_unicode": "ရွှေဘိုဆည်"
+    },
+    "water_sources": [
+      "Mu River"
+    ],
+    "irrigation_systems": [
+      {
+        "method": "reservoir"
+      }
+    ],
+    "compatible_crop_ids": [
+      "CRP-001",
+      "CRP-096"
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.5,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "command_area_acres": 210035.0,
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 0.7,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "sodium_hazard": "Low; Mu River dry-zone freshwater. Watch for sodicity build-up on heavy clay dry-zone soils under continuous flooding. FAO EC<0.7 dS/m no restriction."
+    },
+    "reliability": "High; major dry-zone irrigation scheme (Shwebo / Mu valley) serving large paddy command area. Scheme efficiency ~45%."
+  },
+  {
+    "id": "IRR-204",
+    "names": {
+      "english": "Baluchaung Hydropower Irrigation",
+      "myanmar_unicode": "ဘာလောက်အားလျောင်း"
+    },
+    "water_sources": [
+      "Baluchaung River"
+    ],
+    "irrigation_systems": [
+      {
+        "method": "pump irrigation"
+      }
+    ],
+    "compatible_crop_ids": [
+      "CRP-001"
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.5,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "command_area_acres": 37065.0,
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 0.7,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "sodium_hazard": "Low; Baluchaung River upland freshwater. FAO EC<0.7 dS/m no restriction."
+    },
+    "reliability": "Moderate to high; depends on pump and energy availability. CAPEX reference: dry-zone well MMK ~400,000 + 18-hp diesel pump MMK ~450,000."
+  },
+  {
+    "id": "IRR-205",
+    "names": {
+      "english": "Thailand-Myanmar Friendship Bridge Irrigation",
+      "myanmar_unicode": "ထိုင်း-မြန်မာ ချစ်ကြည်ရေးတံတား ဆည်မြောင်း"
+    },
+    "water_sources": [
+      "Ataran River"
+    ],
+    "irrigation_systems": [
+      {
+        "method": "pump irrigation"
+      }
+    ],
+    "compatible_crop_ids": [
+      "CRP-001"
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.5,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "command_area_acres": 19768.0,
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 0.7,
+        "unit": "dS/m",
+        "quality_flag": "U"
+      },
+      "sodium_hazard": "Likely low (Ataran River, high-rainfall Mon/Tanintharyi region); site-specific data not located. Flagged unverified."
+    },
+    "reliability": "Moderate; pump-dependent. CAPEX reference: well + diesel pump ~MMK 850,000 (dry-zone analogue, E)."
+  },
+  {
+    "id": "IRR-206",
+    "names": {
+      "english": "Small-scale Tank Irrigation",
+      "myanmar_unicode": "အသေးစား ကန်ဆည်မြောင်း"
+    },
+    "water_sources": [
+      "Rainwater harvesting"
+    ],
+    "irrigation_systems": [
+      {
+        "method": "farm pond"
+      }
+    ],
+    "compatible_crop_ids": [],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.429,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "command_area_acres": 494200.0,
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 0.7,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "sodium_hazard": "Low; harvested rainwater is fresh, though concentration can rise with evaporation in late dry season. FAO EC<0.7 dS/m no restriction."
+    },
+    "reliability": "Low to moderate and supplemental; depends entirely on monsoon capture and storage volume, mainly for dry-zone supplemental/protective irrigation."
+  },
+  {
+    "id": "IRR-207",
+    "names": {
+      "english": "Drip Irrigation Systems",
+      "myanmar_unicode": "စက်ရေပက် ဆည်မြောင်း"
+    },
+    "water_sources": [
+      "Bore well / surface water"
+    ],
+    "irrigation_systems": [
+      {
+        "method": "micro-irrigation"
+      }
+    ],
+    "compatible_crop_ids": [],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.429,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "command_area_acres": 4942.0,
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 3.0,
+        "unit": "dS/m",
+        "quality_flag": "E"
+      },
+      "sodium_hazard": "Moderate tolerance with high-frequency drip; borewell water may carry higher salinity/bicarbonate - filtration and acid treatment needed to prevent emitter clogging. FAO drip efficiency ~90%."
+    },
+    "reliability": "High and on-demand where power/pressurised supply exists; CAPEX is the adoption barrier (USD 1,200-2,800/ha)."
+  },
+  {
+    "id": "IRR-208",
+    "names": {
+      "english": "Flood Control and Drainage",
+      "myanmar_unicode": "ရေလွှမ်းမိုးမှုထိန်းချုပ်ရေး"
+    },
+    "water_sources": [
+      "Gravity drainage"
+    ],
+    "irrigation_systems": [
+      {
+        "method": "drainage"
+      }
+    ],
+    "compatible_crop_ids": [
+      "CRP-001"
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.429,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "water_quality": {
+      "salinity_dS_m": {
+        "max": 3.0,
+        "unit": "dS/m",
+        "quality_flag": "U"
+      },
+      "sodium_hazard": "Drainage system removes excess water and leaches salts; outflow water quality variable. Not a delivery source. Flagged unverified."
+    },
+    "reliability": "Function is flood control and waterlogging/salinity drainage rather than water supply; reliability framed as drainage capacity during monsoon, not irrigation delivery."
+  }
+]

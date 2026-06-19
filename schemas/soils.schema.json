@@ -1,0 +1,323 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://myanmar-agri.kb/schemas/soils.schema.json",
+  "title": "soils",
+  "$comment": "Soil-type master. v10 source: soil_health_indicators + township soil_* fields.",
+  "type": "object",
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "description": "Parallel English / Myanmar Unicode text (UTF-8, never Zawgyi).",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "quality_flag": {
+      "type": "string",
+      "enum": [
+        "V",
+        "E",
+        "M",
+        "U"
+      ],
+      "description": "V=Verified, E=Estimated, M=Modeled, U=Unverified"
+    },
+    "measured_value": {
+      "type": "object",
+      "description": "Numeric fact carrying range, unit, quality flag and provenance.",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "typical": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "type": "object",
+      "properties": {
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "conflicting_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "ref_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "url": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "local_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scientific_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^SOIL-[A-Z]{2,4}-\\d{2,}$"
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "fao_classification": {
+          "type": "string"
+        },
+        "usda_classification": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "texture": {
+      "type": "object",
+      "properties": {
+        "class": {
+          "type": "string"
+        },
+        "sand_percent": {
+          "type": "number"
+        },
+        "silt_percent": {
+          "type": "number"
+        },
+        "clay_percent": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "structure": {
+      "type": "string"
+    },
+    "chemistry": {
+      "type": "object",
+      "properties": {
+        "ph_range": {
+          "$ref": "#/$defs/range"
+        },
+        "organic_matter_percent": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "cec_meq_100g": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "salinity_dS_m": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "ph_buffer_capacity": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "minerals": {
+      "type": "object"
+    },
+    "micronutrient_status": {
+      "type": "object"
+    },
+    "water_retention": {
+      "type": "object",
+      "properties": {
+        "available_water_capacity_mm_per_m": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "infiltration_rate": {
+          "type": "string"
+        },
+        "drainage_class": {
+          "type": "string"
+        },
+        "bulk_density": {
+          "$ref": "#/$defs/measured_value"
+        }
+      },
+      "additionalProperties": false
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "amendments": {
+      "type": "object",
+      "properties": {
+        "lime_requirement": {
+          "type": "string"
+        },
+        "gypsum_requirement": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "suitable_crop_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unsuitable_crop_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "fertilizer_recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "crop_category": {
+            "type": "string"
+          },
+          "fertilizer_id": {
+            "type": "string"
+          },
+          "rate": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "regions_found": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "parent_material": {
+      "type": "string"
+    },
+    "data_quality": {
+      "$ref": "#/$defs/data_quality"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "names",
+    "texture",
+    "chemistry",
+    "suitable_crop_ids",
+    "references"
+  ],
+  "additionalProperties": false
+}

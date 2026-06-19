@@ -1,0 +1,336 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://myanmar-agri.kb/schemas/diseases.schema.json",
+  "title": "diseases",
+  "$comment": "Disease master. v10 source: pest_disease_database.{fungal,bacterial,viral}_diseases.",
+  "type": "object",
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "description": "Parallel English / Myanmar Unicode text (UTF-8, never Zawgyi).",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "quality_flag": {
+      "type": "string",
+      "enum": [
+        "V",
+        "E",
+        "M",
+        "U"
+      ],
+      "description": "V=Verified, E=Estimated, M=Modeled, U=Unverified"
+    },
+    "measured_value": {
+      "type": "object",
+      "description": "Numeric fact carrying range, unit, quality flag and provenance.",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "typical": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "type": "object",
+      "properties": {
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "conflicting_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "ref_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "url": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "local_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scientific_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^DIS-\\d{3,}$"
+    },
+    "names": {
+      "$ref": "#/$defs/names"
+    },
+    "classification": {
+      "type": "object",
+      "properties": {
+        "pathogen_type": {
+          "type": "string",
+          "enum": [
+            "fungal",
+            "bacterial",
+            "viral",
+            "nematode",
+            "phytoplasma",
+            "other"
+          ]
+        },
+        "family": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "affected_crops": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "crop_id": {
+            "type": "string"
+          },
+          "susceptibility": {
+            "type": "string"
+          },
+          "risk_growth_stage": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "crop_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "symptoms": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/bilingual"
+      }
+    },
+    "infection_conditions": {
+      "type": "object",
+      "properties": {
+        "temperature_range": {
+          "$ref": "#/$defs/range"
+        },
+        "leaf_wetness_hours": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "humidity_threshold": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "rainfall_dependency": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "infection_cycle": {
+      "type": "object",
+      "properties": {
+        "primary_inoculum": {
+          "type": "string"
+        },
+        "latent_period_days": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "cycles_per_season": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "spread_mechanism": {
+      "type": "object",
+      "properties": {
+        "vector_pest_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "seed_borne": {
+          "type": "boolean"
+        },
+        "soil_borne": {
+          "type": "boolean"
+        },
+        "splash_wind": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "prevention": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/bilingual"
+      }
+    },
+    "treatment": {
+      "type": "object",
+      "properties": {
+        "methods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "pesticide_id": {
+                "type": "string"
+              },
+              "method": {
+                "$ref": "#/$defs/bilingual"
+              },
+              "efficacy_percent": {
+                "$ref": "#/$defs/measured_value"
+              },
+              "timing_window": {
+                "type": "string"
+              },
+              "resistance_risk": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "local_products": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "resistant_variety_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "forecasting_model": {
+      "type": "string"
+    },
+    "data_quality": {
+      "$ref": "#/$defs/data_quality"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "names",
+    "classification",
+    "affected_crops",
+    "symptoms",
+    "prevention",
+    "treatment",
+    "references"
+  ],
+  "additionalProperties": false
+}

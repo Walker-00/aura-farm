@@ -1,0 +1,1645 @@
+[
+  {
+    "id": "CAL-CRP-001-LOC-MMR-001",
+    "crop_id": "CRP-001",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "Nursery / Seedling Stage",
+        "expected_growth_stage": "Nursery / Seedling Stage",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Basal nutrition, improve soil structure",
+              "myanmar_unicode": "အခြေခံအာဟာရ၊ မြေဆီလွှာတည်ဆောက်ပုံတိုးတက်စေ"
+            },
+            "rate": "2 tons per hectare mixed in nursery soil",
+            "growth_stage": "Nursery / Seedling Stage"
+          },
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Promote seedling growth and tillering",
+              "myanmar_unicode": "ပျိုးပင်ကြီးထွားမှုနှင့် ပွားများမှုကိုမြှင့်တင်"
+            },
+            "rate": "20 kg per hectare (top dressing)",
+            "growth_stage": "Nursery / Seedling Stage"
+          }
+        ]
+      },
+      {
+        "month": "Transplanting / Basal Application",
+        "expected_growth_stage": "Transplanting / Basal Application",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Root development and early tillering",
+              "myanmar_unicode": "အမြစ်ဖွံ့ဖြိုးခြင်းနှင့် စောစောပွားများခြင်း"
+            },
+            "rate": "100 kg per hectare (basal)",
+            "growth_stage": "Transplanting / Basal Application"
+          },
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Stem strength and disease resistance",
+              "myanmar_unicode": "ပင်စည်ခိုင်မာခြင်းနှင့် ရောဂါခုခံနိုင်စွမ်း"
+            },
+            "rate": "50 kg per hectare",
+            "growth_stage": "Transplanting / Basal Application"
+          },
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Early vegetative growth",
+              "myanmar_unicode": "စောစောအရွက်ထွက်ကြီးထွားမှု"
+            },
+            "rate": "50 kg per hectare",
+            "growth_stage": "Transplanting / Basal Application"
+          }
+        ]
+      },
+      {
+        "month": "Active Tillering Stage",
+        "expected_growth_stage": "Active Tillering Stage",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Promote maximum tillering",
+              "myanmar_unicode": "အများဆုံးပွားများမှုကိုမြှင့်တင်"
+            },
+            "rate": "50 kg per hectare (top dressing)",
+            "growth_stage": "Active Tillering Stage"
+          }
+        ]
+      },
+      {
+        "month": "Panicle Initiation / Booting Stage",
+        "expected_growth_stage": "Panicle Initiation / Booting Stage",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Panicle development and grain filling",
+              "myanmar_unicode": "ပန်းပွင့်ဖွံ့ဖြိုးခြင်းနှင့် စေ့ဖြည့်ခြင်း"
+            },
+            "rate": "30 kg per hectare",
+            "growth_stage": "Panicle Initiation / Booting Stage"
+          }
+        ]
+      },
+      {
+        "month": "Flowering Stage",
+        "expected_growth_stage": "Flowering Stage",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Flowering and pollination",
+              "myanmar_unicode": "ပွင့်ခြင်းနှင့် ဝတ်မှုန်ကူးခြင်း"
+            },
+            "growth_stage": "Flowering Stage"
+          }
+        ]
+      },
+      {
+        "month": "Grain Filling / Maturity Stage",
+        "expected_growth_stage": "Grain Filling / Maturity Stage",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Grain development and maturation",
+              "myanmar_unicode": "စေ့ဖွံ့ဖြိုးခြင်းနှင့် မှည့်စေခြင်း"
+            },
+            "growth_stage": "Grain Filling / Maturity Stage"
+          }
+        ]
+      },
+      {
+        "month": "Harvest",
+        "expected_growth_stage": "Harvest",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting at physiological maturity",
+              "myanmar_unicode": "ရုပ်ပိုင်းဆိုင်ရာမှည့်စွမ်းတွင် ရိတ်သိမ်း"
+            },
+            "growth_stage": "Harvest"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "CAL-CRP-086-LOC-MMR-001",
+    "crop_id": "CRP-086",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "Nursery Stage",
+        "expected_growth_stage": "Nursery Stage",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Healthy seedling development",
+              "myanmar_unicode": "ကျန်းမာသောပျိုးပင်ဖွံ့ဖြိုးတိုးတက်မှု"
+            },
+            "rate": "500 g per square meter of nursery bed",
+            "growth_stage": "Nursery Stage"
+          }
+        ]
+      },
+      {
+        "month": "Transplanting & Basal",
+        "expected_growth_stage": "Transplanting & Basal",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Soil structure and slow-release nutrients",
+              "myanmar_unicode": "မြေဆီလွှာတည်ဆောက်ပုံနှင့် တဖြည်းဖြည်းထုတ်လွှတ်သောအာဟာရများ"
+            },
+            "rate": "5 tons per hectare",
+            "growth_stage": "Transplanting & Basal"
+          },
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Root development",
+              "myanmar_unicode": "အမြစ်ဖွံ့ဖြိုးခြင်း"
+            },
+            "rate": "150 kg per hectare",
+            "growth_stage": "Transplanting & Basal"
+          },
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Disease resistance",
+              "myanmar_unicode": "ရောဂါခုခံနိုင်စွမ်း"
+            },
+            "rate": "100 kg per hectare",
+            "growth_stage": "Transplanting & Basal"
+          }
+        ]
+      },
+      {
+        "month": "Vegetative Growth Stage",
+        "expected_growth_stage": "Vegetative Growth Stage",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Vegetative growth and branching",
+              "myanmar_unicode": "အရွက်ထွက်ကြီးထွားမှုနှင့် အကိုင်းခွဲခြင်း"
+            },
+            "rate": "50 kg per hectare",
+            "growth_stage": "Vegetative Growth Stage"
+          }
+        ]
+      },
+      {
+        "month": "Flowering Stage",
+        "expected_growth_stage": "Flowering Stage",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Flower development and fruit set",
+              "myanmar_unicode": "ပွင့်ဖွံ့ဖြိုးခြင်းနှင့် အသီးသီးခြင်း"
+            },
+            "rate": "100 kg per hectare",
+            "growth_stage": "Flowering Stage"
+          }
+        ]
+      },
+      {
+        "month": "Fruit Development Stage",
+        "expected_growth_stage": "Fruit Development Stage",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Support continuous fruiting",
+              "myanmar_unicode": "ဆက်တိုက်အသီးသီးမှုကိုထောက်ပံ့"
+            },
+            "rate": "30 kg per hectare",
+            "growth_stage": "Fruit Development Stage"
+          }
+        ]
+      },
+      {
+        "month": "Final Harvest",
+        "expected_growth_stage": "Final Harvest",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Final harvest and field cleanup",
+              "myanmar_unicode": "နောက်ဆုံးရိတ်သိမ်းခြင်းနှင့် လယ်ကွင်းသန့်ရှင်းရေး"
+            },
+            "growth_stage": "Final Harvest"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "CAL-CRP-002-LOC-MMR-001",
+    "crop_id": "CRP-002",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "Germination & Emergence",
+        "expected_growth_stage": "Germination & Emergence",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Root development and early growth",
+              "myanmar_unicode": "အမြစ်ဖွံ့ဖြိုးခြင်းနှင့် အစောပိုင်းကြီးထွားမှု"
+            },
+            "rate": "100 kg per hectare (basal)",
+            "growth_stage": "Germination & Emergence"
+          }
+        ]
+      },
+      {
+        "month": "Vegetative (V3-V6)",
+        "expected_growth_stage": "Vegetative (V3-V6)",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Promote vegetative growth",
+              "myanmar_unicode": "အရွက်ထွက်ကြီးထွားမှုကို မြှင့်တင်"
+            },
+            "rate": "50 kg per hectare (top dressing)",
+            "growth_stage": "Vegetative (V3-V6)"
+          }
+        ]
+      },
+      {
+        "month": "Vegetative (V7-VT)",
+        "expected_growth_stage": "Vegetative (V7-VT)",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Support rapid growth",
+              "myanmar_unicode": "မြန်ဆန်သော ကြီးထွားမှုကို ထောက်ပံ့"
+            },
+            "rate": "50 kg per hectare",
+            "growth_stage": "Vegetative (V7-VT)"
+          }
+        ]
+      },
+      {
+        "month": "Flowering (Silking)",
+        "expected_growth_stage": "Flowering (Silking)",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Tassel emergence, silk emergence, pollination - MOST CRITICAL",
+              "myanmar_unicode": "ဝတ်မှုန်ကူးအဆင့် - အရေးအကြီးဆုံး"
+            },
+            "growth_stage": "Flowering (Silking)"
+          }
+        ]
+      },
+      {
+        "month": "Grain Filling",
+        "expected_growth_stage": "Grain Filling",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Support grain filling",
+              "myanmar_unicode": "အစေ့ဖြည့်ခြင်းကို ထောက်ပံ့"
+            },
+            "rate": "Foliar spray",
+            "growth_stage": "Grain Filling"
+          }
+        ]
+      },
+      {
+        "month": "Physiological Maturity",
+        "expected_growth_stage": "Physiological Maturity",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Black layer formation, maximum dry weight",
+              "myanmar_unicode": "အမက်ရောင်အလွှာဖြစ်ပေါ်၊ အခြောက်အလေးချိန် အများဆုံး"
+            },
+            "growth_stage": "Physiological Maturity"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "CAL-CRP-003-LOC-MMR-001",
+    "crop_id": "CRP-003",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "Germination & Emergence",
+        "expected_growth_stage": "Germination & Emergence",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Phosphorus for root development",
+              "myanmar_unicode": "အမြစ်ဖွံ့ဖြိုးခြင်းအတွက် ဖော့စဖိတ်"
+            },
+            "rate": "50 kg per hectare (basal)",
+            "growth_stage": "Germination & Emergence"
+          }
+        ]
+      },
+      {
+        "month": "Vegetative Growth",
+        "expected_growth_stage": "Vegetative Growth",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Node development, branching",
+              "myanmar_unicode": "အဆစ်များဖွံ့ဖြိုး၊ အကိုင်းခွဲခြင်း"
+            },
+            "growth_stage": "Vegetative Growth"
+          }
+        ]
+      },
+      {
+        "month": "Flowering",
+        "expected_growth_stage": "Flowering",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Improve flower retention and pod set",
+              "myanmar_unicode": "ပွင့်တည်ခြင်းနှင့် အတောင့်တည်ခြင်းကို တိုးတက်စေ"
+            },
+            "rate": "Foliar spray",
+            "growth_stage": "Flowering"
+          }
+        ]
+      },
+      {
+        "month": "Pod Development",
+        "expected_growth_stage": "Pod Development",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Pod elongation, seed filling",
+              "myanmar_unicode": "အတောင့်ရှည်ထွက်၊ အစေ့ဖြည့်ခြင်း"
+            },
+            "growth_stage": "Pod Development"
+          }
+        ]
+      },
+      {
+        "month": "Maturity & Harvest",
+        "expected_growth_stage": "Maturity & Harvest",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Pod browning, seed hardening",
+              "myanmar_unicode": "အတောင့်ညိုခြင်း၊ အစေ့မာခြင်း"
+            },
+            "growth_stage": "Maturity & Harvest"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "CAL-CRP-004-LOC-MMR-001",
+    "crop_id": "CRP-004",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "Germination & Emergence",
+        "expected_growth_stage": "Germination & Emergence",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Calcium for peg development",
+              "myanmar_unicode": "မြေအောက်ချည်ဖွံ့ဖြိုးရန် ကယ်လ်စီယမ်"
+            },
+            "rate": "200 kg per hectare",
+            "growth_stage": "Germination & Emergence"
+          }
+        ]
+      },
+      {
+        "month": "Vegetative Growth",
+        "expected_growth_stage": "Vegetative Growth",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Calcium for pod development",
+              "myanmar_unicode": "အတောင့်ဖွံ့ဖြိုးရန် ကယ်လ်စီယမ်"
+            },
+            "rate": "200 kg per hectare",
+            "growth_stage": "Vegetative Growth"
+          }
+        ]
+      },
+      {
+        "month": "Flowering & Pegging",
+        "expected_growth_stage": "Flowering & Pegging",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Improve peg penetration and pod set",
+              "myanmar_unicode": "မြေအောက်ချည်ဝင်ခြင်းနှင့် အတောင့်တည်ခြင်းကို တိုးတက်စေ"
+            },
+            "rate": "Foliar spray",
+            "growth_stage": "Flowering & Pegging"
+          }
+        ]
+      },
+      {
+        "month": "Pod Development",
+        "expected_growth_stage": "Pod Development",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Pod filling, seed development",
+              "myanmar_unicode": "အတောင့်ဖြည့်၊ အစေ့ဖွံ့ဖြိုး"
+            },
+            "growth_stage": "Pod Development"
+          }
+        ]
+      },
+      {
+        "month": "Maturity",
+        "expected_growth_stage": "Maturity",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Pod maturation, hull darkening",
+              "myanmar_unicode": "အတောင့်မှည့်၊ အခွံရင့်"
+            },
+            "growth_stage": "Maturity"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "CAL-CRP-006-LOC-MMR-001",
+    "crop_id": "CRP-006",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "Germination & Emergence",
+        "expected_growth_stage": "Germination & Emergence",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Basal P for early growth",
+              "myanmar_unicode": "အစောပိုင်းကြီးထွားရန် ဖော့စဖိတ်"
+            },
+            "rate": "100 kg per hectare",
+            "growth_stage": "Germination & Emergence"
+          }
+        ]
+      },
+      {
+        "month": "Vegetative Growth",
+        "expected_growth_stage": "Vegetative Growth",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Support vegetative growth",
+              "myanmar_unicode": "အရွက်ထွက်ကြီးထွားမှုကို ထောက်ပံ့"
+            },
+            "rate": "30 kg per hectare",
+            "growth_stage": "Vegetative Growth"
+          }
+        ]
+      },
+      {
+        "month": "Flowering",
+        "expected_growth_stage": "Flowering",
+        "activities": [
+          {
+            "type": "fertilizing",
+            "description": {
+              "english": "Improve flower retention",
+              "myanmar_unicode": "ပွင့်တည်ခြင်းကို တိုးတက်စေ"
+            },
+            "rate": "Foliar spray",
+            "growth_stage": "Flowering"
+          }
+        ]
+      },
+      {
+        "month": "Capsule Development",
+        "expected_growth_stage": "Capsule Development",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Capsule formation, seed filling",
+              "myanmar_unicode": "အတောင့်ဖြစ်ပေါ်၊ အစေ့ဖြည့်"
+            },
+            "growth_stage": "Capsule Development"
+          }
+        ]
+      },
+      {
+        "month": "Maturity & Harvest",
+        "expected_growth_stage": "Maturity & Harvest",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Lower leaves yellow, capsules brown",
+              "myanmar_unicode": "အောက်ရွက်ဝါ၊ အတောင့်ညို"
+            },
+            "growth_stage": "Maturity & Harvest"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "CAL-CRP-001-LOC-MMR-001-CAL_001",
+    "crop_id": "CRP-001",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "May",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Nursery preparation: Seedbed preparation and sowing"
+            }
+          }
+        ]
+      },
+      {
+        "month": "May",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Land preparation: Plowing and puddling"
+            }
+          }
+        ]
+      },
+      {
+        "month": "June",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Transplanting: 20-25 day old seedlings"
+            }
+          }
+        ]
+      },
+      {
+        "month": "June",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Water management: Maintain 5-10cm water"
+            }
+          }
+        ]
+      },
+      {
+        "month": "June",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Fertilizer application: N-P-K at transplanting, 30D, 60D"
+            }
+          }
+        ]
+      },
+      {
+        "month": "July",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Pest monitoring: BPH, stem borer, blast monitoring"
+            }
+          }
+        ]
+      },
+      {
+        "month": "October",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 120-150 days from sowing"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-001-LOC-MMR-001-CAL_002",
+    "crop_id": "CRP-001",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "January",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Nursery preparation: Seedbed preparation"
+            }
+          }
+        ]
+      },
+      {
+        "month": "February",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Transplanting: Transplanting in irrigated fields"
+            }
+          }
+        ]
+      },
+      {
+        "month": "February",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Irrigation management: Regular irrigation critical"
+            }
+          }
+        ]
+      },
+      {
+        "month": "May",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 120-130 days duration"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-000-LOC-MMR-001",
+    "crop_id": "CRP-000",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "June",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Land preparation: Plowing before monsoon"
+            }
+          }
+        ]
+      },
+      {
+        "month": "June",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Sowing: Direct seeding or transplanting"
+            }
+          }
+        ]
+      },
+      {
+        "month": "July",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Weeding: 2-3 weedings required"
+            }
+          }
+        ]
+      },
+      {
+        "month": "October",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Flowering: Flowering and pod formation"
+            }
+          }
+        ]
+      },
+      {
+        "month": "February",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 150-180 days duration"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-003-LOC-MMR-001-CAL_004",
+    "crop_id": "CRP-003",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "August",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Land preparation: Fine tilth required"
+            }
+          }
+        ]
+      },
+      {
+        "month": "September",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Sowing: Direct seeding"
+            }
+          }
+        ]
+      },
+      {
+        "month": "October",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Flowering:  pegging and pod formation"
+            }
+          }
+        ]
+      },
+      {
+        "month": "January",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 90-120 days duration"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-010-LOC-MMR-001",
+    "crop_id": "CRP-010",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "May",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Land preparation: Fine seedbed"
+            }
+          }
+        ]
+      },
+      {
+        "month": "June",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Sowing: Broadcast or line sowing"
+            }
+          }
+        ]
+      },
+      {
+        "month": "June",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Weeding: 2 weedings"
+            }
+          }
+        ]
+      },
+      {
+        "month": "July",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Flowering: Flowering and seed setting"
+            }
+          }
+        ]
+      },
+      {
+        "month": "September",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 80-90 days duration"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-030-LOC-MMR-001",
+    "crop_id": "CRP-030",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "May",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Nursery: Seedbed preparation"
+            }
+          }
+        ]
+      },
+      {
+        "month": "June",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Transplanting: Transplanting to main field"
+            }
+          }
+        ]
+      },
+      {
+        "month": "August",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Boll formation: Flowering and boll development"
+            }
+          }
+        ]
+      },
+      {
+        "month": "October",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Picking: Multiple pickings required"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-023-LOC-MMR-001",
+    "crop_id": "CRP-023",
+    "location_id": "LOC-MMR-001",
+    "season": "cool",
+    "monthly_activities": [
+      {
+        "month": "October",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Land preparation: Minimum tillage"
+            }
+          }
+        ]
+      },
+      {
+        "month": "November",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Sowing: Direct seeding"
+            }
+          }
+        ]
+      },
+      {
+        "month": "January",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Flowering: Flowering and pod filling"
+            }
+          }
+        ]
+      },
+      {
+        "month": "March",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 90-120 days duration"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-022-LOC-MMR-001",
+    "crop_id": "CRP-022",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "July",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Sowing: Direct seeding"
+            }
+          }
+        ]
+      },
+      {
+        "month": "August",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Flowering: Flowering and pod formation"
+            }
+          }
+        ]
+      },
+      {
+        "month": "October",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 75-90 days duration"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-021-LOC-MMR-001",
+    "crop_id": "CRP-021",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "July",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Sowing: Direct seeding"
+            }
+          }
+        ]
+      },
+      {
+        "month": "August",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Flowering: Flowering and pod formation"
+            }
+          }
+        ]
+      },
+      {
+        "month": "October",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 60-75 days duration"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-085-LOC-MMR-001",
+    "crop_id": "CRP-085",
+    "location_id": "LOC-MMR-001",
+    "season": "cool",
+    "monthly_activities": [
+      {
+        "month": "October",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Nursery: Seedbed preparation"
+            }
+          }
+        ]
+      },
+      {
+        "month": "November",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Transplanting: Transplanting to main field"
+            }
+          }
+        ]
+      },
+      {
+        "month": "January",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Bulb formation: Bulb development"
+            }
+          }
+        ]
+      },
+      {
+        "month": "March",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 120-150 days duration"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-086-LOC-MMR-001-CAL_011",
+    "crop_id": "CRP-086",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "March",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Nursery: Seedbed preparation"
+            }
+          }
+        ]
+      },
+      {
+        "month": "April",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Transplanting: Transplanting to main field"
+            }
+          }
+        ]
+      },
+      {
+        "month": "June",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Flowering: Flowering and fruiting"
+            }
+          }
+        ]
+      },
+      {
+        "month": "July",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: Multiple pickings"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-080-LOC-MMR-001",
+    "crop_id": "CRP-080",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "December",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Flowering: Natural flowering induction"
+            }
+          }
+        ]
+      },
+      {
+        "month": "February",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Fruit development: Fruit growth and maturation"
+            }
+          }
+        ]
+      },
+      {
+        "month": "April",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: Main harvest season"
+            }
+          }
+        ]
+      },
+      {
+        "month": "July",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Pruning: Post-harvest pruning"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-079-LOC-MMR-001",
+    "crop_id": "CRP-079",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "May",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Planting: Sucker planting"
+            }
+          }
+        ]
+      },
+      {
+        "month": "July",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Sucker management: Desuckering"
+            }
+          }
+        ]
+      },
+      {
+        "month": "January",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 12-14 months to harvest"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-017-LOC-MMR-001",
+    "crop_id": "CRP-017",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "April",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Sowing: Direct seeding"
+            }
+          }
+        ]
+      },
+      {
+        "month": "May",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Growth: Rapid stem growth"
+            }
+          }
+        ]
+      },
+      {
+        "month": "July",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Harvesting: 90-120 days for fiber"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "CAL-CRP-091-LOC-MMR-001",
+    "crop_id": "CRP-091",
+    "location_id": "LOC-MMR-001",
+    "season": "monsoon",
+    "monthly_activities": [
+      {
+        "month": "May",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Tapping: Regular tapping"
+            }
+          }
+        ]
+      },
+      {
+        "month": "December",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Rest period: Wintering period"
+            }
+          }
+        ]
+      },
+      {
+        "month": "May",
+        "activities": [
+          {
+            "type": "other",
+            "description": {
+              "english": "Latex collection: Daily collection"
+            }
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.667,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  }
+]

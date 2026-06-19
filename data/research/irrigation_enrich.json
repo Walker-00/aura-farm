@@ -1,0 +1,188 @@
+[
+  {
+    "id": "IRR-001",
+    "irrigation_systems": [
+      {"method": "Flood / basin (surface) irrigation", "system_efficiency_percent": 50, "capex_mmk": 0, "opex_mmk_per_acre": 9000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 3.0, "unit": "dS/m", "quality_flag": "V"},
+      "sodium_hazard": "Low to moderate for canal/river water; flooding leaches salts but ponding can raise sodicity on poorly drained soils. FAO: EC>3.0 dS/m severe restriction."
+    },
+    "reliability": "Seasonal - high during monsoon (Jun-Oct); limited in dry season where gravity supply unavailable. Water charge ~9,000 MMK/acre-foot for paddy.",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot) - salinity restriction classes", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "V"},
+      {"ref_id": "REF-LIFT-IRR", "title": "LIFT Fund Initial Feasibility Assessment of Water Pumping / Irrigation Scoping (water charges, pump costs)", "source_tier": 2, "url": "https://www.lift-fund.org/sites/lift-fund.org/files/publication/PIP_Irrigation%20Scoping%20Study_Final%20Report-Annex%20M.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "IRR-002",
+    "irrigation_systems": [
+      {"method": "Furrow (surface) irrigation", "system_efficiency_percent": 60, "capex_mmk": 0, "opex_mmk_per_acre": 6000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 3.0, "unit": "dS/m", "quality_flag": "V"},
+      "sodium_hazard": "Moderate; salts can accumulate on furrow ridges where seed is placed. Use more salt-tolerant placement on saline water. FAO field application efficiency ~60% for surface."
+    },
+    "reliability": "Moderate; depends on field levelling and stream size. Suited to row crops (maize, vegetables, groundnut). Water charge ~4,500-7,500 MMK/acre-foot.",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies (surface ~60%)", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot)", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "V"},
+      {"ref_id": "REF-LIFT-IRR", "title": "LIFT Fund Irrigation Scoping Study (water charges)", "source_tier": 2, "url": "https://www.lift-fund.org/sites/lift-fund.org/files/publication/PIP_Irrigation%20Scoping%20Study_Final%20Report-Annex%20M.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "IRR-003",
+    "irrigation_systems": [
+      {"method": "Drip / localized (micro) irrigation", "system_efficiency_percent": 90, "capex_mmk": 3500000, "opex_mmk_per_acre": 150000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 3.0, "unit": "dS/m", "quality_flag": "E"},
+      "sodium_hazard": "Drip tolerates moderately saline water (high frequency keeps soil moist, dilutes salts in root zone) but requires filtration; emitter clogging risk from high bicarbonate/iron/sodium. FAO drip application efficiency ~90%."
+    },
+    "reliability": "High and on-demand where pressurised supply/power available; capex is the main barrier. CAPEX ~USD 1,200-2,800/ha (~3.5M MMK/acre order of magnitude, E).",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies (drip ~90%)", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-DRIP-CAPEX", "title": "Drip irrigation smallholder CAPEX USD 1,200-2,800/ha (market analyses)", "source_tier": 4, "url": "https://www.psmarketresearch.com/market-analysis/drip-irrigation-market-report", "quality_flag": "E"},
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot)", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "IRR-004",
+    "irrigation_systems": [
+      {"method": "Sprinkler (overhead) irrigation", "system_efficiency_percent": 75, "capex_mmk": 2000000, "opex_mmk_per_acre": 120000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 3.0, "unit": "dS/m", "quality_flag": "E"},
+      "sodium_hazard": "Foliar leaf burn risk from saline water on sensitive crops (Na/Cl uptake through wetted leaves); avoid saline water on sprinklers. FAO sprinkler application efficiency ~75%."
+    },
+    "reliability": "Moderate to high where pressurised supply/power exists; wind and high evaporation reduce uniformity in the dry zone. Higher energy cost than surface.",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies (sprinkler ~75%)", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot)", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "IRR-201",
+    "irrigation_systems": [
+      {"method": "Gravity canal (surface) from Ayeyarwady River", "system_efficiency_percent": 45, "capex_mmk": 0, "opex_mmk_per_acre": 9000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 4.9, "unit": "dS/m", "quality_flag": "E"},
+      "sodium_hazard": "High near the coast in the dry season due to saline (seawater) intrusion; satellite-derived EC RMSE ~4.9 dS/m. Summer rice not viable near the coast; inland delta freshwater is suitable. FAO rice NaCl tolerance threshold EC 4 dS/m."
+    },
+    "reliability": "High in monsoon; reduced inland reach and coastal salinity intrusion in dry season. Scheme efficiency ~45% (canal conveyance x surface application).",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies / scheme efficiency", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-JIRCAS-SALT", "title": "Monitoring saline intrusion in the Ayeyarwady Delta using Sentinel-2 (JIRCAS, 2020)", "source_tier": 2, "url": "https://www.jircas.go.jp/en/publication/research_results/2020_a03", "quality_flag": "V"},
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot)", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "IRR-202",
+    "irrigation_systems": [
+      {"method": "Reservoir-fed gravity canal (surface)", "system_efficiency_percent": 45, "capex_mmk": 0, "opex_mmk_per_acre": 9000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 0.7, "unit": "dS/m", "quality_flag": "E"},
+      "sodium_hazard": "Low; inland reservoir (Yin River) freshwater. FAO: EC<0.7 dS/m no restriction for nearly all crops."
+    },
+    "reliability": "Moderate to high; reservoir buffers seasonal flow but storage depends on monsoon recharge. Scheme efficiency ~45%.",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot) - EC<0.7 no restriction", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "IRR-203",
+    "irrigation_systems": [
+      {"method": "Reservoir-fed gravity canal (surface)", "system_efficiency_percent": 45, "capex_mmk": 0, "opex_mmk_per_acre": 9000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 0.7, "unit": "dS/m", "quality_flag": "E"},
+      "sodium_hazard": "Low; Mu River dry-zone freshwater. Watch for sodicity build-up on heavy clay dry-zone soils under continuous flooding. FAO EC<0.7 dS/m no restriction."
+    },
+    "reliability": "High; major dry-zone irrigation scheme (Shwebo / Mu valley) serving large paddy command area. Scheme efficiency ~45%.",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot)", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "IRR-204",
+    "irrigation_systems": [
+      {"method": "Pump (lift) irrigation, hydropower-supplied", "system_efficiency_percent": 60, "capex_mmk": 850000, "opex_mmk_per_acre": 60000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 0.7, "unit": "dS/m", "quality_flag": "E"},
+      "sodium_hazard": "Low; Baluchaung River upland freshwater. FAO EC<0.7 dS/m no restriction."
+    },
+    "reliability": "Moderate to high; depends on pump and energy availability. CAPEX reference: dry-zone well MMK ~400,000 + 18-hp diesel pump MMK ~450,000.",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-LIFT-IRR", "title": "LIFT Fund Irrigation Scoping Study (well MMK 400,000; 18-hp diesel pump MMK 450,000)", "source_tier": 2, "url": "https://www.lift-fund.org/sites/lift-fund.org/files/publication/PIP_Irrigation%20Scoping%20Study_Final%20Report-Annex%20M.pdf", "quality_flag": "V"},
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot)", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "IRR-205",
+    "irrigation_systems": [
+      {"method": "Pump (lift) irrigation from Ataran River", "system_efficiency_percent": 60, "capex_mmk": 850000, "opex_mmk_per_acre": 60000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 0.7, "unit": "dS/m", "quality_flag": "U"},
+      "sodium_hazard": "Likely low (Ataran River, high-rainfall Mon/Tanintharyi region); site-specific data not located. Flagged unverified."
+    },
+    "reliability": "Moderate; pump-dependent. CAPEX reference: well + diesel pump ~MMK 850,000 (dry-zone analogue, E).",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-LIFT-IRR", "title": "LIFT Fund Irrigation Scoping Study (pump cost reference)", "source_tier": 2, "url": "https://www.lift-fund.org/sites/lift-fund.org/files/publication/PIP_Irrigation%20Scoping%20Study_Final%20Report-Annex%20M.pdf", "quality_flag": "E"}
+    ]
+  },
+  {
+    "id": "IRR-206",
+    "irrigation_systems": [
+      {"method": "Farm pond / tank (rainwater harvesting, supplemental surface)", "system_efficiency_percent": 50, "capex_mmk": 1500000, "opex_mmk_per_acre": 30000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 0.7, "unit": "dS/m", "quality_flag": "E"},
+      "sodium_hazard": "Low; harvested rainwater is fresh, though concentration can rise with evaporation in late dry season. FAO EC<0.7 dS/m no restriction."
+    },
+    "reliability": "Low to moderate and supplemental; depends entirely on monsoon capture and storage volume, mainly for dry-zone supplemental/protective irrigation.",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot)", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "E"}
+    ]
+  },
+  {
+    "id": "IRR-207",
+    "irrigation_systems": [
+      {"method": "Drip / micro-irrigation from borewell or surface water", "system_efficiency_percent": 90, "capex_mmk": 3500000, "opex_mmk_per_acre": 150000}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 3.0, "unit": "dS/m", "quality_flag": "E"},
+      "sodium_hazard": "Moderate tolerance with high-frequency drip; borewell water may carry higher salinity/bicarbonate - filtration and acid treatment needed to prevent emitter clogging. FAO drip efficiency ~90%."
+    },
+    "reliability": "High and on-demand where power/pressurised supply exists; CAPEX is the adoption barrier (USD 1,200-2,800/ha).",
+    "references": [
+      {"ref_id": "REF-FAO-T7202E", "title": "FAO Irrigation Water Management - Annex I Irrigation efficiencies (drip ~90%)", "source_tier": 1, "url": "https://www.fao.org/4/t7202e/t7202e08.htm", "quality_flag": "V"},
+      {"ref_id": "REF-DRIP-CAPEX", "title": "Drip irrigation smallholder CAPEX USD 1,200-2,800/ha (market analyses)", "source_tier": 4, "url": "https://www.psmarketresearch.com/market-analysis/drip-irrigation-market-report", "quality_flag": "E"},
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot)", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "E"}
+    ]
+  },
+  {
+    "id": "IRR-208",
+    "irrigation_systems": [
+      {"method": "Gravity drainage / flood control (not irrigation supply)", "system_efficiency_percent": 0, "capex_mmk": 0, "opex_mmk_per_acre": 0}
+    ],
+    "water_quality": {
+      "salinity_dS_m": {"max": 3.0, "unit": "dS/m", "quality_flag": "U"},
+      "sodium_hazard": "Drainage system removes excess water and leaches salts; outflow water quality variable. Not a delivery source. Flagged unverified."
+    },
+    "reliability": "Function is flood control and waterlogging/salinity drainage rather than water supply; reliability framed as drainage capacity during monsoon, not irrigation delivery.",
+    "references": [
+      {"ref_id": "REF-FAO-WQ", "title": "FAO Water Quality for Agriculture (Ayers & Westcot) - drainage/leaching", "source_tier": 1, "url": "https://www.fao.org/4/t0234e/T0234E03.htm", "quality_flag": "E"},
+      {"ref_id": "REF-JIRCAS-SALT", "title": "Saline intrusion in the Ayeyarwady Delta (context for delta drainage)", "source_tier": 2, "url": "https://www.jircas.go.jp/en/publication/research_results/2020_a03", "quality_flag": "E"}
+    ]
+  }
+]

@@ -1,0 +1,484 @@
+{
+  "source": "open_code",
+  "absorbed": "2026-06-19",
+  "crop_suitability": [
+    {
+      "crop_id": "CROP001",
+      "crop_name": "Rice",
+      "suitability_factors": {
+        "climate_zones": [
+          "Tropical monsoon",
+          "Tropical wet-dry",
+          "Subtropical humid"
+        ],
+        "soil_types": [
+          "Alluvial",
+          "Vertisol",
+          "Gleysol",
+          "Fluvisol"
+        ],
+        "soil_ph_range": {
+          "min": 5.5,
+          "max": 7.5
+        },
+        "water_requirement_mm": {
+          "total": 1200,
+          "critical_stages": [
+            "transplanting",
+            "tillering",
+            "flowering"
+          ]
+        },
+        "water_availability_score": {
+          "min": 3,
+          "max": 5
+        },
+        "temperature_range_c": {
+          "min": 20,
+          "max": 35,
+          "optimal": 27
+        },
+        "rainfall_mm": {
+          "min": 800,
+          "max": 3000
+        },
+        "growing_days": {
+          "min": 120,
+          "max": 180
+        },
+        "seasons": [
+          "Rainy",
+          "Cool (irrigated)"
+        ]
+      },
+      "scoring_weights": {
+        "climate_match": 0.3,
+        "soil_match": 0.25,
+        "water_sufficiency": 0.25,
+        "market_demand": 0.1,
+        "tradition": 0.1
+      },
+      "profitability": {
+        "yield_kg_per_ha": 2500,
+        "production_cost_mmk_per_ha": 500000,
+        "market_price_mmk_per_kg": 1500,
+        "net_profit_mmk_per_ha": 3250000
+      }
+    },
+    {
+      "crop_id": "CROP003",
+      "crop_name": "Pigeonpea",
+      "suitability_factors": {
+        "climate_zones": [
+          "Tropical wet-dry",
+          "Semi-arid"
+        ],
+        "soil_types": [
+          "Vertisol",
+          "Black cotton soil",
+          "Clay"
+        ],
+        "soil_ph_range": {
+          "min": 6.0,
+          "max": 8.0
+        },
+        "water_requirement_mm": {
+          "total": 600,
+          "critical_stages": [
+            "flowering",
+            "pod filling"
+          ]
+        },
+        "water_availability_score": {
+          "min": 2,
+          "max": 4
+        },
+        "temperature_range_c": {
+          "min": 22,
+          "max": 35,
+          "optimal": 28
+        },
+        "rainfall_mm": {
+          "min": 500,
+          "max": 1200
+        },
+        "growing_days": {
+          "min": 150,
+          "max": 200
+        },
+        "seasons": [
+          "Rainy",
+          "Cool"
+        ]
+      },
+      "scoring_weights": {
+        "climate_match": 0.25,
+        "soil_match": 0.3,
+        "water_sufficiency": 0.2,
+        "market_demand": 0.15,
+        "tradition": 0.1
+      },
+      "profitability": {
+        "yield_kg_per_ha": 1200,
+        "production_cost_mmk_per_ha": 300000,
+        "market_price_mmk_per_kg": 1800,
+        "net_profit_mmk_per_ha": 1860000
+      }
+    },
+    {
+      "crop_id": "CROP004",
+      "crop_name": "Groundnut",
+      "suitability_factors": {
+        "climate_zones": [
+          "Tropical wet-dry",
+          "Semi-arid",
+          "Subtropical"
+        ],
+        "soil_types": [
+          "Sandy loam",
+          "Loam",
+          "Alluvial"
+        ],
+        "soil_ph_range": {
+          "min": 5.5,
+          "max": 7.0
+        },
+        "water_requirement_mm": {
+          "total": 500,
+          "critical_stages": [
+            "flowering",
+            "pegging"
+          ]
+        },
+        "water_availability_score": {
+          "min": 2,
+          "max": 4
+        },
+        "temperature_range_c": {
+          "min": 20,
+          "max": 35,
+          "optimal": 27
+        },
+        "rainfall_mm": {
+          "min": 400,
+          "max": 1000
+        },
+        "growing_days": {
+          "min": 90,
+          "max": 130
+        },
+        "seasons": [
+          "Rainy",
+          "Cool"
+        ]
+      },
+      "scoring_weights": {
+        "climate_match": 0.25,
+        "soil_match": 0.25,
+        "water_sufficiency": 0.2,
+        "market_demand": 0.2,
+        "tradition": 0.1
+      },
+      "profitability": {
+        "yield_kg_per_ha": 1500,
+        "production_cost_mmk_per_ha": 350000,
+        "market_price_mmk_per_kg": 2500,
+        "net_profit_mmk_per_ha": 3400000
+      }
+    },
+    {
+      "crop_id": "CROP005",
+      "crop_name": "Sesame",
+      "suitability_factors": {
+        "climate_zones": [
+          "Tropical wet-dry",
+          "Semi-arid"
+        ],
+        "soil_types": [
+          "Sandy loam",
+          "Loam",
+          "Alluvial"
+        ],
+        "soil_ph_range": {
+          "min": 5.5,
+          "max": 8.0
+        },
+        "water_requirement_mm": {
+          "total": 400,
+          "critical_stages": [
+            "flowering",
+            "seed filling"
+          ]
+        },
+        "water_availability_score": {
+          "min": 1,
+          "max": 3
+        },
+        "temperature_range_c": {
+          "min": 22,
+          "max": 38,
+          "optimal": 30
+        },
+        "rainfall_mm": {
+          "min": 300,
+          "max": 800
+        },
+        "growing_days": {
+          "min": 80,
+          "max": 100
+        },
+        "seasons": [
+          "Rainy"
+        ]
+      },
+      "scoring_weights": {
+        "climate_match": 0.2,
+        "soil_match": 0.2,
+        "water_sufficiency": 0.15,
+        "market_demand": 0.25,
+        "tradition": 0.2
+      },
+      "profitability": {
+        "yield_kg_per_ha": 800,
+        "production_cost_mmk_per_ha": 200000,
+        "market_price_mmk_per_kg": 3000,
+        "net_profit_mmk_per_ha": 2200000
+      }
+    },
+    {
+      "crop_id": "CROP006",
+      "crop_name": "Cotton",
+      "suitability_factors": {
+        "climate_zones": [
+          "Tropical wet-dry",
+          "Semi-arid"
+        ],
+        "soil_types": [
+          "Vertisol",
+          "Black cotton soil",
+          "Clay loam"
+        ],
+        "soil_ph_range": {
+          "min": 6.0,
+          "max": 8.0
+        },
+        "water_requirement_mm": {
+          "total": 800,
+          "critical_stages": [
+            "flowering",
+            "boll formation"
+          ]
+        },
+        "water_availability_score": {
+          "min": 2,
+          "max": 4
+        },
+        "temperature_range_c": {
+          "min": 20,
+          "max": 38,
+          "optimal": 30
+        },
+        "rainfall_mm": {
+          "min": 500,
+          "max": 1200
+        },
+        "growing_days": {
+          "min": 150,
+          "max": 180
+        },
+        "seasons": [
+          "Rainy"
+        ]
+      },
+      "scoring_weights": {
+        "climate_match": 0.25,
+        "soil_match": 0.3,
+        "water_sufficiency": 0.2,
+        "market_demand": 0.15,
+        "tradition": 0.1
+      },
+      "profitability": {
+        "yield_kg_per_ha": 1000,
+        "production_cost_mmk_per_ha": 600000,
+        "market_price_mmk_per_kg": 2200,
+        "net_profit_mmk_per_ha": 1600000
+      }
+    },
+    {
+      "crop_id": "CROP008",
+      "crop_name": "Chickpea",
+      "suitability_factors": {
+        "climate_zones": [
+          "Semi-arid",
+          "Tropical wet-dry"
+        ],
+        "soil_types": [
+          "Vertisol",
+          "Clay",
+          "Black cotton soil"
+        ],
+        "soil_ph_range": {
+          "min": 6.0,
+          "max": 8.0
+        },
+        "water_requirement_mm": {
+          "total": 350,
+          "critical_stages": [
+            "flowering",
+            "pod filling"
+          ]
+        },
+        "water_availability_score": {
+          "min": 1,
+          "max": 3
+        },
+        "temperature_range_c": {
+          "min": 15,
+          "max": 30,
+          "optimal": 22
+        },
+        "rainfall_mm": {
+          "min": 300,
+          "max": 700
+        },
+        "growing_days": {
+          "min": 90,
+          "max": 120
+        },
+        "seasons": [
+          "Cool"
+        ]
+      },
+      "scoring_weights": {
+        "climate_match": 0.25,
+        "soil_match": 0.25,
+        "water_sufficiency": 0.2,
+        "market_demand": 0.2,
+        "tradition": 0.1
+      },
+      "profitability": {
+        "yield_kg_per_ha": 1000,
+        "production_cost_mmk_per_ha": 250000,
+        "market_price_mmk_per_kg": 1500,
+        "net_profit_mmk_per_ha": 1250000
+      }
+    },
+    {
+      "crop_id": "CROP013",
+      "crop_name": "Onion",
+      "suitability_factors": {
+        "climate_zones": [
+          "Subtropical",
+          "Tropical wet-dry"
+        ],
+        "soil_types": [
+          "Sandy loam",
+          "Loam",
+          "Alluvial"
+        ],
+        "soil_ph_range": {
+          "min": 6.0,
+          "max": 7.5
+        },
+        "water_requirement_mm": {
+          "total": 500,
+          "critical_stages": [
+            "bulb formation"
+          ]
+        },
+        "water_availability_score": {
+          "min": 2,
+          "max": 4
+        },
+        "temperature_range_c": {
+          "min": 15,
+          "max": 30,
+          "optimal": 22
+        },
+        "rainfall_mm": {
+          "min": 400,
+          "max": 800
+        },
+        "growing_days": {
+          "min": 120,
+          "max": 150
+        },
+        "seasons": [
+          "Cool"
+        ]
+      },
+      "scoring_weights": {
+        "climate_match": 0.25,
+        "soil_match": 0.2,
+        "water_sufficiency": 0.25,
+        "market_demand": 0.2,
+        "tradition": 0.1
+      },
+      "profitability": {
+        "yield_kg_per_ha": 12000,
+        "production_cost_mmk_per_ha": 800000,
+        "market_price_mmk_per_kg": 1800,
+        "net_profit_mmk_per_ha": 20800000
+      }
+    },
+    {
+      "crop_id": "CROP014",
+      "crop_name": "Chili",
+      "suitability_factors": {
+        "climate_zones": [
+          "Tropical",
+          "Subtropical"
+        ],
+        "soil_types": [
+          "Sandy loam",
+          "Loam",
+          "Alluvial"
+        ],
+        "soil_ph_range": {
+          "min": 5.5,
+          "max": 7.0
+        },
+        "water_requirement_mm": {
+          "total": 600,
+          "critical_stages": [
+            "flowering",
+            "fruiting"
+          ]
+        },
+        "water_availability_score": {
+          "min": 2,
+          "max": 5
+        },
+        "temperature_range_c": {
+          "min": 20,
+          "max": 35,
+          "optimal": 27
+        },
+        "rainfall_mm": {
+          "min": 500,
+          "max": 1500
+        },
+        "growing_days": {
+          "min": 120,
+          "max": 180
+        },
+        "seasons": [
+          "Year-round"
+        ]
+      },
+      "scoring_weights": {
+        "climate_match": 0.2,
+        "soil_match": 0.2,
+        "water_sufficiency": 0.25,
+        "market_demand": 0.25,
+        "tradition": 0.1
+      },
+      "profitability": {
+        "yield_kg_per_ha": 8000,
+        "production_cost_mmk_per_ha": 1200000,
+        "market_price_mmk_per_kg": 3500,
+        "net_profit_mmk_per_ha": 26800000
+      }
+    }
+  ]
+}

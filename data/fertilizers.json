@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "FRT-001",
+    "names": {
+      "english": "Urea",
+      "myanmar_unicode": "ယူရီးယားမြေဩဇာ",
+      "brand": "Myanmar Urea 46, Shwe Tagu Urea, Ayeyar Urea"
+    },
+    "type": "chemical",
+    "npk": {
+      "n_percent": 46,
+      "p2o5_percent": 0,
+      "k2o_percent": 0
+    },
+    "suitable_crop_ids": [
+      "CRP-001",
+      "CRP-096",
+      "CRP-005"
+    ],
+    "application": {
+      "dosage": "Rice (MOALI): ~124-185 kg urea/ha (~50-75 kg/acre) in 3 equal top-dressed splits. General N target 80-160 kg N/ha for HYV rice.",
+      "method": "Top dressing, dissolve in water for foliar spray",
+      "timing": [
+        "Top dressing in 2-3 splits during vegetative and reproductive growth"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "10-20 days after transplanting / early tillering",
+          "fraction": 0.33
+        },
+        {
+          "growth_stage": "active tillering",
+          "fraction": 0.33
+        },
+        {
+          "growth_stage": "panicle initiation",
+          "fraction": 0.34
+        }
+      ]
+    },
+    "storage": {
+      "english": "Top dressing, dissolve in water for foliar spray",
+      "myanmar_unicode": "မြေပေါ်ဖြူးခြင်း၊ ရွက်ဖျန်းအတွက် ရေတွင်ပျော်ဝင်စေခြင်း"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      },
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.538,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "form": "Granular"
+  },
+  {
+    "id": "FRT-002",
+    "names": {
+      "english": "DAP (Diammonium Phosphate)",
+      "myanmar_unicode": "ဒိုင်အမ်မိုနီယမ်ဖော့စဖိတ်",
+      "brand": "Myanmar DAP, Golden Harvest DAP"
+    },
+    "type": "chemical",
+    "npk": {
+      "n_percent": 18,
+      "p2o5_percent": 46,
+      "k2o_percent": 0
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "~100 kg DAP/ha basal supplies ~18 kg N + 46 kg P2O5; adjust P to soil test (typical 40-90 kg P2O5/ha for cereals).",
+      "method": "Basal application at planting time",
+      "timing": [
+        "Basal at planting"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "basal at sowing/transplanting (all P, starter N)",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "storage": {
+      "english": "Basal application at planting time",
+      "myanmar_unicode": "စိုက်ချိန်တွင် အခြေခံမြေဩဇာအဖြစ်အသုံးပြု"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.385,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "FRT-003",
+    "names": {
+      "english": "MOP (Muriate of Potash)",
+      "myanmar_unicode": "ပိုတက်စီယမ်ကလိုရိုက်",
+      "brand": "Myanmar Potash, Red Potash 60"
+    },
+    "type": "chemical",
+    "npk": {
+      "n_percent": 0,
+      "p2o5_percent": 0,
+      "k2o_percent": 60
+    },
+    "suitable_crop_ids": [
+      "CRP-088"
+    ],
+    "application": {
+      "dosage": "K2O 30-100 kg/ha range (maize), up to ~160 kg K2O/ha for high-yield cereals; for rice apply ~50-60% basal, remainder at panicle initiation.",
+      "method": "Apply during flowering and fruit development",
+      "timing": [
+        "Basal",
+        "split at flowering/fruit development"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "basal",
+          "fraction": 0.5
+        },
+        {
+          "growth_stage": "panicle initiation / flowering",
+          "fraction": 0.5
+        }
+      ]
+    },
+    "storage": {
+      "english": "Apply during flowering and fruit development",
+      "myanmar_unicode": "ပွင့်ချိန်နှင့် အသီးဖွံ့ဖြိုးချိန်တွင်အသုံးပြု"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      },
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.538,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "form": "Granular"
+  },
+  {
+    "id": "FRT-004",
+    "names": {
+      "english": "NPK 15-15-15",
+      "myanmar_unicode": "အန်ပီကေ ၁၅-၁၅-၁၅",
+      "brand": "Myanmar NPK 15-15-15, Three Fifteen, Shwe NPK"
+    },
+    "type": "chemical",
+    "npk": {
+      "n_percent": 15,
+      "p2o5_percent": 15,
+      "k2o_percent": 15
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "Compound 15-15-15 ~200 kg/ha supplies 30-30-30 N-P2O5-K2O; use as basal then supplement N via urea top-dressing.",
+      "method": "Balanced fertilizer for general use",
+      "timing": [
+        "Basal at planting",
+        "top dressing for N component"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "basal at planting",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "storage": {
+      "english": "Balanced fertilizer for general use",
+      "myanmar_unicode": "ယေဘုယျအသုံးပြုမှုအတွက် မျှတသောမြေဩဇာ"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.385,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "FRT-005",
+    "names": {
+      "english": "NPK 16-16-8",
+      "myanmar_unicode": "အန်ပီကေ ၁၆-၁၆-၈",
+      "brand": "Myanmar NPK 16-16-8, Rice Special NPK"
+    },
+    "type": "chemical",
+    "npk": {
+      "n_percent": 16,
+      "p2o5_percent": 16,
+      "k2o_percent": 8
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "Rice-oriented compound; ~150-200 kg/ha basal (16-16-8) supplies starter N, full P, partial K; balance N with urea top-dress.",
+      "method": "Suitable for rice and cereals",
+      "timing": [
+        "Basal at transplanting"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "basal at planting",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "storage": {
+      "english": "Suitable for rice and cereals",
+      "myanmar_unicode": "စပါးနှင့် ကောက်စိုက်ပျိုးရေးအတွက်သင့်လျော်"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.385,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "FRT-006",
+    "names": {
+      "english": "TSP (Triple Superphosphate)",
+      "myanmar_unicode": "တစ်ပယ်ဆူပါဖော့စဖိတ်",
+      "brand": "Myanmar TSP, Green Field TSP"
+    },
+    "type": "chemical",
+    "npk": {
+      "n_percent": 0,
+      "p2o5_percent": 46,
+      "k2o_percent": 0
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "TSP (46% P2O5): ~90-130 kg/ha to supply 40-60 kg P2O5/ha; full dose basal.",
+      "method": "Basal application for root development",
+      "timing": [
+        "Basal at planting"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "basal at sowing",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "storage": {
+      "english": "Basal application for root development",
+      "myanmar_unicode": "အမြစ်ဖွံ့ဖြိုးရေးအတွက် အခြေခံမြေဩဇာ"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.385,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "FRT-007",
+    "names": {
+      "english": "Ammonium Sulfate",
+      "myanmar_unicode": "အမ်မိုနီယမ်ဆာလဖိတ်",
+      "brand": "Myanmar AS 21, Yellow Urea"
+    },
+    "type": "chemical",
+    "npk": {
+      "n_percent": 21,
+      "p2o5_percent": 0,
+      "k2o_percent": 0
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "~120-200 kg/ha as N source (21% N); preferred on sulphur-deficient soils, supplying ~24% S.",
+      "method": "Good for sulfur-deficient soils",
+      "timing": [
+        "Top dressing",
+        "basal on S-deficient soils"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "early vegetative",
+          "fraction": 0.5
+        },
+        {
+          "growth_stage": "active tillering / pre-flowering",
+          "fraction": 0.5
+        }
+      ]
+    },
+    "storage": {
+      "english": "Good for sulfur-deficient soils",
+      "myanmar_unicode": "ဂန္ဓကမပါဝင်သောမြေများအတွက်ကောင်းမွန်"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.462,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "micronutrients": {
+      "S_percent": {
+        "typical": 24,
+        "unit": "%",
+        "quality_flag": "V"
+      }
+    }
+  },
+  {
+    "id": "FRT-008",
+    "names": {
+      "english": "NPK 12-6-18",
+      "myanmar_unicode": "အန်ပီကေ ၁၂-၆-၁၈",
+      "brand": "Fruit Special NPK, Potash Rich NPK"
+    },
+    "type": "chemical",
+    "npk": {
+      "n_percent": 12,
+      "p2o5_percent": 6,
+      "k2o_percent": 18
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "High-K compound for fruit/tuber crops; ~200 kg/ha supplies 24-12-36 N-P2O5-K2O. Split K applications during fruit/tuber bulking.",
+      "method": "High potassium for fruit and tuber crops",
+      "timing": [
+        "Basal",
+        "split for K on fruit/tuber crops"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "basal at planting",
+          "fraction": 0.5
+        },
+        {
+          "growth_stage": "fruit set / tuber bulking",
+          "fraction": 0.5
+        }
+      ]
+    },
+    "storage": {
+      "english": "High potassium for fruit and tuber crops",
+      "myanmar_unicode": "သစ်သီးနှင့် အာလူးစိုက်ပျိုးရေးအတွက် ပိုတက်စီယမ်မြင့်"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.385,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    }
+  },
+  {
+    "id": "FRT-009",
+    "names": {
+      "english": "Compost",
+      "myanmar_unicode": "မြေဩဇာကွန်ပို့စ်",
+      "brand": "Myanmar Compost, Farm Yard Manure"
+    },
+    "type": "organic",
+    "npk": {
+      "n_percent": 1,
+      "p2o5_percent": 0.5,
+      "k2o_percent": 1
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "5-10 t/ha (mature compost) incorporated before planting; raises soil organic matter and supplies slow-release NPK.",
+      "method": "Improve soil structure, apply before planting",
+      "timing": [
+        "Before planting / land preparation"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "land preparation (basal)",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "storage": {
+      "english": "Improve soil structure, apply before planting",
+      "myanmar_unicode": "မြေဆီလွှာတည်ဆောက်ပုံတိုးတက်စေရန်၊ စိုက်ခါနီးတွင်အသုံးပြု"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      },
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.462,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "c_n_ratio": 20
+  },
+  {
+    "id": "FRT-010",
+    "names": {
+      "english": "Cow Manure",
+      "myanmar_unicode": "နွားချေးမြေဩဇာ",
+      "brand": "Traditional Cow Dung, Aged Manure"
+    },
+    "type": "organic",
+    "npk": {
+      "n_percent": 0.5,
+      "p2o5_percent": 0.2,
+      "k2o_percent": 0.5
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "10-15 t/ha well-aged FYM/cow manure incorporated before planting (FAO cites 12-15 t FYM/ha to maize to substitute P/K).",
+      "method": "Well-aged manure only, apply 2-3 weeks before planting",
+      "timing": [
+        "2-3 weeks before planting"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "pre-plant (basal)",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "storage": {
+      "english": "Well-aged manure only, apply 2-3 weeks before planting",
+      "myanmar_unicode": "အိုမင်းသောချေးသာ၊ စိုက်ပြီး ၂-၃ ပတ်အလိုတွင်အသုံးပြု"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.462,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "c_n_ratio": 20
+  },
+  {
+    "id": "FRT-011",
+    "names": {
+      "english": "Chicken Manure",
+      "myanmar_unicode": "ကြက်ချေးမြေဩဇာ",
+      "brand": "Poultry Manure, Chicken Litter"
+    },
+    "type": "organic",
+    "npk": {
+      "n_percent": 1.5,
+      "p2o5_percent": 1.5,
+      "k2o_percent": 0.5
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "3-5 t/ha composted poultry manure; high N so apply lower rates and compost before use to avoid burning.",
+      "method": "High nitrogen, compost before use",
+      "timing": [
+        "Compost before use; pre-plant"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "pre-plant (basal)",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "storage": {
+      "english": "High nitrogen, compost before use",
+      "myanmar_unicode": "နိုက်ထရိုဂျင်မြင့်မား၊ အသုံးမပြုမီ ကွန်ပို့စ်လုပ်ပါ"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.462,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "c_n_ratio": 10
+  },
+  {
+    "id": "FRT-012",
+    "names": {
+      "english": "Vermicompost",
+      "myanmar_unicode": "တီကောင်မြေဩဇာ",
+      "brand": "Worm Castings, Earthworm Compost"
+    },
+    "type": "organic",
+    "npk": {
+      "n_percent": 2,
+      "p2o5_percent": 1,
+      "k2o_percent": 1
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "2-5 t/ha field crops, or 10-20% of potting mix for seedlings/nursery.",
+      "method": "Premium organic fertilizer, excellent for seedlings",
+      "timing": [
+        "At sowing / transplanting; side-dress"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "at planting (basal)",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "storage": {
+      "english": "Premium organic fertilizer, excellent for seedlings",
+      "myanmar_unicode": "အဆင့်မြင့်သဘာဝမြေဩဇာ၊ ပျိုးပင်များအတွက်ကောင်းမွန်"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      },
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.462,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "c_n_ratio": 14
+  },
+  {
+    "id": "FRT-013",
+    "names": {
+      "english": "Green Manure",
+      "myanmar_unicode": "စိမ်းလန်းသောမြေဩဇာ",
+      "brand": "Legume Cover Crop, Sesbania, Sun Hemp"
+    },
+    "type": "organic",
+    "npk": {
+      "n_percent": 0.5,
+      "p2o5_percent": 0.1,
+      "k2o_percent": 0.5
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "In-situ legume biomass; incorporation before flowering can add ~50-60 kg N/ha for the following rice crop (FAO).",
+      "method": "Grow legumes and plow into soil before flowering",
+      "timing": [
+        "Grow and incorporate before flowering"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "incorporation pre-flowering, before main crop planting",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "storage": {
+      "english": "Grow legumes and plow into soil before flowering",
+      "myanmar_unicode": "ပဲမျိုးစုံစိုက်ပြီး ပွင့်မတင်မီ မြေတွင်ထိုးသွင်း"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      },
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.462,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "c_n_ratio": 20
+  },
+  {
+    "id": "FRT-014",
+    "names": {
+      "english": "Biochar",
+      "myanmar_unicode": "ဇီဝကျောက်မီးသွေး",
+      "brand": "Rice Husk Charcoal, Agricultural Charcoal"
+    },
+    "type": "organic",
+    "npk": {
+      "n_percent": 0.5,
+      "p2o5_percent": 0.2,
+      "k2o_percent": 0.8
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "Soil amendment 5-20 t/ha (one-time, persistent); often co-applied/charged with N fertilizer or compost to offset high C:N.",
+      "method": "Improve soil water retention and microbial activity",
+      "timing": [
+        "Soil amendment at land preparation"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "one-time soil amendment at land preparation",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "storage": {
+      "english": "Improve soil water retention and microbial activity",
+      "myanmar_unicode": "မြေရေထိန်းသိမ်းမှုနှင့် ဇီဝကိရိယာလုပ်ဆောင်ချက်တိုးတက်စေ"
+    },
+    "references": [
+      {
+        "ref_id": "REF-QWEN-V10",
+        "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.462,
+      "confidence": "E",
+      "last_verified": "2026-03-27"
+    },
+    "c_n_ratio": 80
+  },
+  {
+    "id": "FRT-201",
+    "names": {
+      "english": "DAP (Di-ammonium Phosphate)"
+    },
+    "type": "chemical",
+    "form": "Granular",
+    "npk": {
+      "n_percent": 18,
+      "p2o5_percent": 46,
+      "k2o_percent": 0
+    },
+    "suitable_crop_ids": [
+      "CRP-001"
+    ],
+    "application": {
+      "dosage": "100 kg/ha",
+      "method": "Basal band placement at planting; full P dose, all N as starter.",
+      "timing": [
+        "Basal at planting"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "basal at sowing",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.462,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "FRT-202",
+    "names": {
+      "english": "NPK Complex 15-15-15",
+      "myanmar_unicode": "NPK ရောနှောဓာတ်မြေသြဇာ"
+    },
+    "type": "chemical",
+    "form": "Granular",
+    "npk": {
+      "n_percent": 15,
+      "p2o5_percent": 15,
+      "k2o_percent": 15
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "200 kg/ha",
+      "method": "Broadcast and incorporate as balanced basal; top-dress N with urea.",
+      "timing": [
+        "Basal at planting"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "basal at planting",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.385,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "FRT-203",
+    "names": {
+      "english": "Ammonium Sulphate",
+      "myanmar_unicode": "အမော်နီယမ်ဆัลဖိတ်"
+    },
+    "type": "chemical",
+    "form": "Granular",
+    "npk": {
+      "n_percent": 21,
+      "p2o5_percent": 0,
+      "k2o_percent": 0
+    },
+    "suitable_crop_ids": [
+      "CRP-001"
+    ],
+    "application": {
+      "dosage": "200 kg/ha",
+      "method": "Top dressing or basal; acidifying, good on alkaline soils and S-deficient soils.",
+      "timing": [
+        "Top dressing / basal on S-deficient soils"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "early vegetative",
+          "fraction": 0.5
+        },
+        {
+          "growth_stage": "active tillering / pre-flowering",
+          "fraction": 0.5
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.538,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "micronutrients": {
+      "S_percent": {
+        "typical": 24,
+        "unit": "%",
+        "quality_flag": "V"
+      }
+    }
+  },
+  {
+    "id": "FRT-204",
+    "names": {
+      "english": "Farmyard Manure (FYM)",
+      "myanmar_unicode": "ချေးမြေ"
+    },
+    "type": "organic",
+    "form": "",
+    "npk": {
+      "n_percent": 0,
+      "p2o5_percent": 0,
+      "k2o_percent": 0
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "FAO: 12-15 t FYM/ha (e.g. to maize) can substitute P and K; apply 3-4 weeks before planting.",
+      "method": "Broadcast well-decomposed FYM and incorporate during land preparation.",
+      "timing": [
+        "2-3 weeks before planting / land preparation"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "pre-plant (basal)",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.385,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    },
+    "c_n_ratio": 20
+  },
+  {
+    "id": "FRT-205",
+    "names": {
+      "english": "Rhizobium Inoculant",
+      "myanmar_unicode": "Rhizobium ပိုး"
+    },
+    "type": "biofertilizer",
+    "form": "",
+    "npk": {
+      "n_percent": 0,
+      "p2o5_percent": 0,
+      "k2o_percent": 0
+    },
+    "suitable_crop_ids": [
+      "CRP-023",
+      "CRP-003"
+    ],
+    "application": {
+      "dosage": "Seed treatment ~200 g inoculant per 10 kg legume seed (typical); single application at sowing.",
+      "method": "Slurry-coat legume seed (pulses, groundnut) just before sowing; symbiotic N fixation, keep out of direct sun and apply with fungicide caution.",
+      "timing": [
+        "Seed inoculation at sowing"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "seed inoculation at sowing",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.385,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "FRT-206",
+    "names": {
+      "english": "Azospirillum",
+      "myanmar_unicode": "Azospirillum ပိုး"
+    },
+    "type": "biofertilizer",
+    "form": "",
+    "npk": {
+      "n_percent": 0,
+      "p2o5_percent": 0,
+      "k2o_percent": 0
+    },
+    "suitable_crop_ids": [
+      "CRP-001",
+      "CRP-096",
+      "CRP-005"
+    ],
+    "application": {
+      "dosage": "Seed treatment or soil application ~2-5 kg/ha carrier-based inoculant (typical); single application.",
+      "method": "Associative N-fixing bacteria for cereals (rice, maize, wheat); seed coat or seedling root dip, supplements but does not replace N fertilizer.",
+      "timing": [
+        "Seed treatment / seedling root dip at planting"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "at sowing / transplanting",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.385,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  },
+  {
+    "id": "FRT-207",
+    "names": {
+      "english": "Phosphate Solubilizing Bacteria (PSB)",
+      "myanmar_unicode": "ဖော့ဖြေရှင်းပိုး"
+    },
+    "type": "biofertilizer",
+    "form": "",
+    "npk": {
+      "n_percent": 0,
+      "p2o5_percent": 0,
+      "k2o_percent": 0
+    },
+    "suitable_crop_ids": [],
+    "application": {
+      "dosage": "~2-5 kg/ha carrier-based inoculant or seed treatment; single application at planting.",
+      "method": "Mobilises fixed/insoluble soil P; co-apply with rock phosphate or reduced P fertilizer. Seed coat or soil application, do not mix with fungicides.",
+      "timing": [
+        "Seed treatment / soil application at planting"
+      ],
+      "split_application_schedule": [
+        {
+          "growth_stage": "at sowing / transplanting",
+          "fraction": 1.0
+        }
+      ]
+    },
+    "references": [
+      {
+        "ref_id": "REF-OPENCODE",
+        "title": "open_code Myanmar agri datasets (peer dataset)",
+        "source_tier": 5,
+        "quality_flag": "E"
+      }
+    ],
+    "data_quality": {
+      "completeness_score": 0.308,
+      "confidence": "E",
+      "last_verified": "2026-06-19"
+    }
+  }
+]

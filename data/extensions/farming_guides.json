@@ -1,0 +1,486 @@
+{
+  "source": "open_code",
+  "absorbed": "2026-06-19",
+  "farming_guides": [
+    {
+      "crop_id": "CROP001",
+      "crop_name": "Rice (Main Season)",
+      "duration_days": 150,
+      "phases": [
+        {
+          "phase": "Land Preparation",
+          "start_day": 1,
+          "end_day": 30,
+          "activities": [
+            {
+              "day": "1-7",
+              "task": "Primary plowing",
+              "frequency": "Once",
+              "details": "Deep plow 15-20cm to break soil"
+            },
+            {
+              "day": "8-14",
+              "task": "Puddling",
+              "frequency": "2-3 times",
+              "details": "Flood field and puddle to create soft mud"
+            },
+            {
+              "day": "15-20",
+              "task": "Leveling",
+              "frequency": "Once",
+              "details": "Level field for uniform water distribution"
+            },
+            {
+              "day": "21-30",
+              "task": "Bund repair",
+              "frequency": "Once",
+              "details": "Repair field bunds to hold water"
+            }
+          ],
+          "water_management": "Flood field to 5-10cm during puddling",
+          "fertilizer": "None during this phase"
+        },
+        {
+          "phase": "Nursery & Transplanting",
+          "start_day": 31,
+          "end_day": 60,
+          "activities": [
+            {
+              "day": "31-35",
+              "task": "Nursery bed preparation",
+              "frequency": "Once",
+              "details": "Prepare raised seedbed, soak seeds 24h, pre-germinate"
+            },
+            {
+              "day": "36-50",
+              "task": "Nursery management",
+              "frequency": "Daily",
+              "details": "Maintain 2-3cm water, watch for pests"
+            },
+            {
+              "day": "51-55",
+              "task": "Pull seedlings",
+              "frequency": "Once",
+              "details": "Pull 20-25 day old seedlings"
+            },
+            {
+              "day": "56-60",
+              "task": "Transplanting",
+              "frequency": "Once",
+              "details": "Plant 2-3 seedlings per hill, 20x20cm spacing"
+            }
+          ],
+          "water_management": "Maintain 3-5cm water in nursery, 5cm in main field",
+          "fertilizer": "Nursery: DAP 5g/kg seed"
+        },
+        {
+          "phase": "Vegetative Growth",
+          "start_day": 61,
+          "end_day": 90,
+          "activities": [
+            {
+              "day": "61-65",
+              "task": "First fertilizer application",
+              "frequency": "Once",
+              "details": "Apply Urea 50kg/ha + DAP 60kg/ha"
+            },
+            {
+              "day": "66-75",
+              "task": "Weeding",
+              "frequency": "2 times",
+              "details": "Manual or mechanical weeding"
+            },
+            {
+              "day": "76-85",
+              "task": "Water management",
+              "frequency": "Daily",
+              "details": "Maintain 5cm water level"
+            },
+            {
+              "day": "86-90",
+              "task": "Second fertilizer application",
+              "frequency": "Once",
+              "details": "Apply Urea 75kg/ha as top dressing"
+            }
+          ],
+          "water_management": "Maintain 5cm standing water",
+          "fertilizer": "Urea 125kg/ha total in 2 splits"
+        },
+        {
+          "phase": "Reproductive Stage",
+          "start_day": 91,
+          "end_day": 120,
+          "activities": [
+            {
+              "day": "91-100",
+              "task": "Pest monitoring",
+              "frequency": "Weekly",
+              "details": "Scout for BPH, stem borer, blast"
+            },
+            {
+              "day": "101-110",
+              "task": "Third fertilizer application",
+              "frequency": "Once",
+              "details": "Apply Urea 50kg/ha at panicle initiation"
+            },
+            {
+              "day": "111-120",
+              "task": "Disease monitoring",
+              "frequency": "Weekly",
+              "details": "Check for blast, sheath blight"
+            }
+          ],
+          "water_management": "Maintain 5-10cm water, drain 2 weeks before harvest",
+          "fertilizer": "Urea 50kg/ha at panicle initiation"
+        },
+        {
+          "phase": "Ripening & Harvest",
+          "start_day": 121,
+          "end_day": 150,
+          "activities": [
+            {
+              "day": "121-130",
+              "task": "Final irrigation",
+              "frequency": "Once",
+              "details": "Last irrigation 30 days before harvest"
+            },
+            {
+              "day": "131-140",
+              "task": "Drain field",
+              "frequency": "Once",
+              "details": "Drain field completely 14 days before harvest"
+            },
+            {
+              "day": "141-145",
+              "task": "Harvesting",
+              "frequency": "Once",
+              "details": "Harvest when 80% grains are golden"
+            },
+            {
+              "day": "146-150",
+              "task": "Post-harvest",
+              "frequency": "Daily",
+              "details": "Thresh, dry to 14% moisture, store"
+            }
+          ],
+          "water_management": "No water 14 days before harvest",
+          "fertilizer": "None"
+        }
+      ],
+      "critical_periods": [
+        {
+          "period": "Flowering",
+          "days": "91-110",
+          "risk": "Water stress causes 50% yield loss"
+        },
+        {
+          "period": "Grain filling",
+          "days": "111-130",
+          "risk": "Drought causes chalky grains"
+        }
+      ]
+    },
+    {
+      "crop_id": "CROP003",
+      "crop_name": "Pigeonpea",
+      "duration_days": 180,
+      "phases": [
+        {
+          "phase": "Land Preparation",
+          "start_day": 1,
+          "end_day": 15,
+          "activities": [
+            {
+              "day": "1-7",
+              "task": "Plowing",
+              "frequency": "Once",
+              "details": "Deep plow 20cm after first rains"
+            },
+            {
+              "day": "8-12",
+              "task": "Harrowing",
+              "frequency": "2 times",
+              "details": "Break clods, create fine tilth"
+            },
+            {
+              "day": "13-15",
+              "task": "Seed treatment",
+              "frequency": "Once",
+              "details": "Treat seeds with Rhizobium + Carbendazim"
+            }
+          ],
+          "water_management": "Rainfed, no irrigation needed",
+          "fertilizer": "DAP 40kg/ha as basal"
+        },
+        {
+          "phase": "Sowing & Establishment",
+          "start_day": 16,
+          "end_day": 45,
+          "activities": [
+            {
+              "day": "16-20",
+              "task": "Sowing",
+              "frequency": "Once",
+              "details": "Drill seeding 30cm rows, 10cm spacing"
+            },
+            {
+              "day": "21-30",
+              "task": "Thinning",
+              "frequency": "Once",
+              "details": "Thin to 2 plants/hill at 15 days"
+            },
+            {
+              "day": "31-45",
+              "task": "Weeding",
+              "frequency": "2 times",
+              "details": "First weeding at 20 DAS, second at 35 DAS"
+            }
+          ],
+          "water_management": "Rainfed",
+          "fertilizer": "None"
+        },
+        {
+          "phase": "Vegetative Growth",
+          "start_day": 46,
+          "end_day": 90,
+          "activities": [
+            {
+              "day": "46-60",
+              "task": "Weed management",
+              "frequency": "Once",
+              "details": "Third weeding or hoeing"
+            },
+            {
+              "day": "61-75",
+              "task": "Pest monitoring",
+              "frequency": "Bi-weekly",
+              "details": "Watch for pod borer, aphids"
+            },
+            {
+              "day": "76-90",
+              "task": "Intercropping",
+              "frequency": "Optional",
+              "details": "Plant groundnut between rows if intercropping"
+            }
+          ],
+          "water_management": "Rainfed, drought tolerant",
+          "fertilizer": "None"
+        },
+        {
+          "phase": "Flowering & Pod Formation",
+          "start_day": 91,
+          "end_day": 140,
+          "activities": [
+            {
+              "day": "91-100",
+              "task": "Pest scouting",
+              "frequency": "Weekly",
+              "details": "Check for pod borer, sterility mosaic"
+            },
+            {
+              "day": "101-120",
+              "task": "Weed control",
+              "frequency": "Once",
+              "details": "Final weeding if needed"
+            },
+            {
+              "day": "121-140",
+              "task": "Water stress management",
+              "frequency": "As needed",
+              "details": "Irrigate if severe drought during flowering"
+            }
+          ],
+          "water_management": "Critical: moisture stress during flowering reduces yield 50%",
+          "fertilizer": "Foliar spray of 2% Urea if leaves yellow"
+        },
+        {
+          "phase": "Maturity & Harvest",
+          "start_day": 141,
+          "end_day": 180,
+          "activities": [
+            {
+              "day": "141-160",
+              "task": "Pod maturation",
+              "frequency": "Monitor",
+              "details": "Wait for pods to turn brown"
+            },
+            {
+              "day": "161-170",
+              "task": "Harvesting",
+              "frequency": "Once",
+              "details": "Uproot plants when 80% pods are brown"
+            },
+            {
+              "day": "171-180",
+              "task": "Post-harvest",
+              "frequency": "Daily",
+              "details": "Dry pods, thresh, clean, store"
+            }
+          ],
+          "water_management": "None",
+          "fertilizer": "None"
+        }
+      ],
+      "critical_periods": [
+        {
+          "period": "Flowering",
+          "days": "91-120",
+          "risk": "Moisture stress causes flower abortion"
+        },
+        {
+          "period": "Pod filling",
+          "days": "121-140",
+          "risk": "Pod borer damage"
+        }
+      ]
+    },
+    {
+      "crop_id": "CROP004",
+      "crop_name": "Groundnut",
+      "duration_days": 120,
+      "phases": [
+        {
+          "phase": "Land Preparation",
+          "start_day": 1,
+          "end_day": 10,
+          "activities": [
+            {
+              "day": "1-5",
+              "task": "Plowing",
+              "frequency": "Once",
+              "details": "Deep plow 15cm, fine tilth needed"
+            },
+            {
+              "day": "6-8",
+              "task": "Seed selection",
+              "frequency": "Once",
+              "details": "Select certified seeds, treat with Rhizobium"
+            },
+            {
+              "day": "9-10",
+              "task": "Field preparation",
+              "frequency": "Once",
+              "details": "Create raised beds 60cm apart"
+            }
+          ],
+          "water_management": "Moisture at sowing critical",
+          "fertilizer": "DAP 50kg/ha + Gypsum 200kg/ha"
+        },
+        {
+          "phase": "Sowing & Germination",
+          "start_day": 11,
+          "end_day": 25,
+          "activities": [
+            {
+              "day": "11-13",
+              "task": "Sowing",
+              "frequency": "Once",
+              "details": "Sow 2 seeds/hill, 10x10cm spacing, 5cm deep"
+            },
+            {
+              "day": "14-20",
+              "task": "Germination",
+              "frequency": "Monitor",
+              "details": "Ensure soil moisture for germination"
+            },
+            {
+              "day": "21-25",
+              "task": "Thinning",
+              "frequency": "Once",
+              "details": "Thin to 1 plant/hill"
+            }
+          ],
+          "water_management": "Light irrigation if no rain for 5 days",
+          "fertilizer": "None"
+        },
+        {
+          "phase": "Vegetative Growth",
+          "start_day": 26,
+          "end_day": 50,
+          "activities": [
+            {
+              "day": "26-35",
+              "task": "Weeding",
+              "frequency": "2 times",
+              "details": "First weeding at 20 DAS, second at 35 DAS"
+            },
+            {
+              "day": "36-45",
+              "task": "Earthing up",
+              "frequency": "Once",
+              "details": "Earth up around plants to cover pegs"
+            },
+            {
+              "day": "46-50",
+              "task": "Pest monitoring",
+              "frequency": "Weekly",
+              "details": "Check for aphids, leaf miners"
+            }
+          ],
+          "water_management": "50-60% field capacity",
+          "fertilizer": "None"
+        },
+        {
+          "phase": "Flowering & Pegging",
+          "start_day": 51,
+          "end_day": 80,
+          "activities": [
+            {
+              "day": "51-60",
+              "task": "Flowering",
+              "frequency": "Monitor",
+              "details": "Yellow flowers appear, pegs enter soil"
+            },
+            {
+              "day": "61-70",
+              "task": "Irrigation",
+              "frequency": "As needed",
+              "details": "Critical: irrigate if no rain for 7 days"
+            },
+            {
+              "day": "71-80",
+              "task": "Pest control",
+              "frequency": "As needed",
+              "details": "Spray for pod borer if threshold exceeded"
+            }
+          ],
+          "water_management": "Critical: moisture stress causes poor pod filling",
+          "fertilizer": "Foliar spray 1% Urea if needed"
+        },
+        {
+          "phase": "Pod Maturity & Harvest",
+          "start_day": 81,
+          "end_day": 120,
+          "activities": [
+            {
+              "day": "81-100",
+              "task": "Pod development",
+              "frequency": "Monitor",
+              "details": "Pegs develop into pods underground"
+            },
+            {
+              "day": "101-110",
+              "task": "Maturity",
+              "frequency": "Check",
+              "details": "Check pod maturity by digging sample plants"
+            },
+            {
+              "day": "111-115",
+              "task": "Harvesting",
+              "frequency": "Once",
+              "details": "Uproot when 70% pods are mature"
+            },
+            {
+              "day": "116-120",
+              "task": "Post-harvest",
+              "frequency": "Daily",
+              "details": "Dry pods to 8% moisture, store"
+            }
+          ],
+          "water_management": "None",
+          "fertilizer": "None"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,860 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://myanmar-agri.kb/schemas/crops.schema.json",
+  "title": "crops",
+  "$comment": "Crop master. v10 source: crops[] + crop_growth_timelines + crop_varieties + phenological_data.",
+  "type": "object",
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "description": "Parallel English / Myanmar Unicode text (UTF-8, never Zawgyi).",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    },
+    "quality_flag": {
+      "type": "string",
+      "enum": [
+        "V",
+        "E",
+        "M",
+        "U"
+      ],
+      "description": "V=Verified, E=Estimated, M=Modeled, U=Unverified"
+    },
+    "measured_value": {
+      "type": "object",
+      "description": "Numeric fact carrying range, unit, quality flag and provenance.",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "typical": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "type": "object",
+      "properties": {
+        "completeness_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/quality_flag"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        },
+        "verified_by": {
+          "type": "string"
+        },
+        "uncertainty_notes": {
+          "$ref": "#/$defs/bilingual"
+        },
+        "conflicting_sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "ref_id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "source_tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "url": {
+          "type": "string"
+        },
+        "quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "required": [
+        "ref_id"
+      ],
+      "additionalProperties": false
+    },
+    "names": {
+      "type": "object",
+      "properties": {
+        "english": {
+          "type": "string"
+        },
+        "myanmar_unicode": {
+          "type": "string"
+        },
+        "local_names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "scientific_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "english"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^CRP-\\d{3,}$"
+    },
+    "names": {
+      "$ref": "#/$defs/names"
+    },
+    "classification": {
+      "type": "object",
+      "properties": {
+        "crop_family": {
+          "type": "string"
+        },
+        "crop_category": {
+          "type": "string"
+        },
+        "crop_type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "description": {
+      "$ref": "#/$defs/bilingual"
+    },
+    "origin_and_history": {
+      "type": "object",
+      "properties": {
+        "origin": {
+          "type": "string"
+        },
+        "introduced_to_myanmar": {
+          "type": "string"
+        },
+        "traditional_usage": {
+          "$ref": "#/$defs/bilingual"
+        }
+      },
+      "additionalProperties": false
+    },
+    "growth_information": {
+      "type": "object",
+      "properties": {
+        "growth_duration_days": {
+          "$ref": "#/$defs/range"
+        },
+        "growth_stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "stage_name": {
+                "$ref": "#/$defs/bilingual"
+              },
+              "order": {
+                "type": "integer"
+              },
+              "duration_days": {
+                "$ref": "#/$defs/range"
+              },
+              "description": {
+                "$ref": "#/$defs/bilingual"
+              },
+              "gdd_window": {
+                "$ref": "#/$defs/range"
+              },
+              "water_sensitivity": {
+                "type": "string"
+              },
+              "nutrient_uptake_profile": {
+                "type": "string"
+              },
+              "critical_stress": {
+                "type": "boolean"
+              },
+              "pest_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "disease_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "growth_duration_days"
+      ],
+      "additionalProperties": false
+    },
+    "phenological_data": {
+      "type": "object",
+      "properties": {
+        "days_to_50_flowering": {
+          "$ref": "#/$defs/range"
+        },
+        "days_to_physiological_maturity": {
+          "$ref": "#/$defs/range"
+        },
+        "gdd_requirements": {
+          "type": "object",
+          "properties": {
+            "base_temp_c": {
+              "type": "number"
+            },
+            "min": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        },
+        "optimal_temp_range": {
+          "$ref": "#/$defs/range"
+        },
+        "photoperiod_sensitivity": {
+          "type": "string"
+        },
+        "data_quality_flag": {
+          "$ref": "#/$defs/quality_flag"
+        }
+      },
+      "additionalProperties": false
+    },
+    "crop_coefficient_kc": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stage": {
+            "type": "string"
+          },
+          "kc": {
+            "type": "number"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "FAO-56 Kc per stage; join with weather ET0."
+    },
+    "planting_information": {
+      "type": "object",
+      "properties": {
+        "planting_methods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recommended_months": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "seed_requirements": {
+          "type": "object",
+          "properties": {
+            "rate_kg_per_acre": {
+              "$ref": "#/$defs/measured_value"
+            },
+            "germination_rate_percent": {
+              "$ref": "#/$defs/measured_value"
+            },
+            "thousand_seed_weight_g": {
+              "$ref": "#/$defs/measured_value"
+            },
+            "treatment": {
+              "$ref": "#/$defs/bilingual"
+            }
+          },
+          "additionalProperties": false
+        },
+        "spacing_information": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "climate_requirements": {
+      "type": "object",
+      "properties": {
+        "temperature": {
+          "type": "object",
+          "properties": {
+            "minimum": {
+              "type": "number"
+            },
+            "optimal": {
+              "type": "number"
+            },
+            "maximum": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        },
+        "rainfall": {
+          "type": "object",
+          "properties": {
+            "minimum_mm": {
+              "type": "number"
+            },
+            "optimal_mm": {
+              "type": "number"
+            },
+            "maximum_mm": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        },
+        "humidity": {
+          "type": "string"
+        },
+        "sunlight_requirement": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "soil_requirements": {
+      "type": "object",
+      "properties": {
+        "soil_types": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ph_range": {
+          "$ref": "#/$defs/range"
+        },
+        "drainage_requirement": {
+          "type": "string"
+        },
+        "fertility_requirement": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "water_requirements": {
+      "type": "object",
+      "properties": {
+        "water_need_level": {
+          "type": "string"
+        },
+        "irrigation_methods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "flood_tolerance": {
+          "type": "string"
+        },
+        "drought_tolerance": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "stress_tolerance": {
+      "type": "object",
+      "properties": {
+        "salinity_dS_m": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "aluminum_toxicity_sensitivity": {
+          "type": "string"
+        },
+        "heat_threshold_c": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "waterlogging_days_tolerated": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "lodging_susceptibility": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "fertilizer_management": {
+      "type": "object",
+      "properties": {
+        "required_nutrients": {
+          "type": "object",
+          "properties": {
+            "nitrogen": {
+              "type": "string"
+            },
+            "phosphorus": {
+              "type": "string"
+            },
+            "potassium": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "nutrient_removal_kg_per_ton": {
+          "type": "object"
+        },
+        "organic_fertilizer_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "chemical_fertilizer_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "local_brand_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "pests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pest_id": {
+            "type": "string"
+          },
+          "damage_stage": {
+            "type": "string"
+          },
+          "severity": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "pest_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "diseases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "disease_id": {
+            "type": "string"
+          },
+          "risk_stage": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "disease_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "varieties": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "variety_name": {
+            "type": "string"
+          },
+          "breeder": {
+            "type": "string"
+          },
+          "traits": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "maturity_days": {
+            "type": "integer"
+          },
+          "yield_potential": {
+            "$ref": "#/$defs/measured_value"
+          },
+          "maturity_duration_days": {
+            "type": "string"
+          },
+          "drought_tolerance": {
+            "type": "string"
+          },
+          "disease_resistance": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "climate_suitability": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "string"
+          },
+          "resistance_to_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "growth_stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "stage": {
+            "type": "string"
+          },
+          "days_after_planting": {
+            "type": "string"
+          },
+          "gdd": {
+            "type": [
+              "string",
+              "number"
+            ]
+          },
+          "water_requirement": {
+            "type": "string"
+          },
+          "nutrient_demand": {
+            "type": "string"
+          },
+          "stress_sensitivity": {
+            "type": "string"
+          },
+          "management": {
+            "type": "string"
+          },
+          "confidence": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "Phenological stages with agronomic management cues (AI-assistant facing)."
+    },
+    "crop_rotation": {
+      "type": "object",
+      "properties": {
+        "recommended_previous_crops": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recommended_following_crops": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "crops_to_avoid": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "soil_benefits": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "nutrition_per_100g": {
+      "type": "object",
+      "properties": {
+        "calories_kcal": {
+          "type": "number"
+        },
+        "protein_g": {
+          "type": "number"
+        },
+        "carbohydrates_g": {
+          "type": "number"
+        },
+        "fat_g": {
+          "type": "number"
+        },
+        "fiber_g": {
+          "type": "number"
+        },
+        "vitamins": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "minerals": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "edible_portion": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "regional_information": {
+      "type": "object",
+      "properties": {
+        "suitable_states_regions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "suitable_location_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "common_production_area": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "production_stats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "region": {
+                "type": "string"
+              },
+              "area_hectares": {
+                "type": "number"
+              },
+              "annual_production_tons": {
+                "type": "number"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "post_harvest": {
+      "type": "object",
+      "properties": {
+        "moisture_for_storage_percent": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "perishability_class": {
+          "type": "string"
+        },
+        "typical_loss_percent": {
+          "$ref": "#/$defs/measured_value"
+        },
+        "storage_temperature_c": {
+          "type": "object",
+          "properties": {
+            "min": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            },
+            "unit": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "storage_humidity_percent": {
+          "type": "object",
+          "properties": {
+            "min": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        },
+        "moisture_requirement_percent": {
+          "type": "object",
+          "properties": {
+            "min": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        },
+        "shelf_life": {
+          "type": "string"
+        },
+        "processing_methods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "confidence": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "market_information": {
+      "type": "object"
+    },
+    "farming_practice_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "decision_flags": {
+      "type": "object",
+      "properties": {
+        "risk_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "investment_level": {
+          "type": "string"
+        },
+        "labor_intensity": {
+          "type": "string"
+        },
+        "market_stability": {
+          "type": "string"
+        },
+        "export_potential": {
+          "type": "string"
+        },
+        "climate_resilience": {
+          "type": "string"
+        },
+        "beginner_friendly": {
+          "type": "boolean"
+        },
+        "organic_certifiable": {
+          "type": "boolean"
+        },
+        "machinery_required": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "data_quality": {
+      "$ref": "#/$defs/data_quality"
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "names",
+    "classification",
+    "growth_information",
+    "climate_requirements",
+    "soil_requirements",
+    "water_requirements",
+    "references"
+  ],
+  "additionalProperties": false
+}

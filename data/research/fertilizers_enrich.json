@@ -1,0 +1,350 @@
+[
+  {
+    "id": "FRT-001",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Top dressing in 2-3 splits during vegetative and reproductive growth"],
+      "dosage": "Rice (MOALI): ~124-185 kg urea/ha (~50-75 kg/acre) in 3 equal top-dressed splits. General N target 80-160 kg N/ha for HYV rice.",
+      "method": "Top dressing into reduced soil horizon / placement; avoid broadcasting into floodwater to limit volatilization losses. Foliar 1-2% solution possible.",
+      "split_application_schedule": [
+        {"growth_stage": "10-20 days after transplanting / early tillering", "fraction": 0.33},
+        {"growth_stage": "active tillering", "fraction": 0.33},
+        {"growth_stage": "panicle initiation", "fraction": 0.34}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines for major field crops", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"},
+      {"ref_id": "REF-MOALI-FFTC", "title": "Nitrogen Fertilization Practices of Farmers in Central Myanmar (MOALI 3-split urea recommendation)", "source_tier": 2, "url": "https://ap.fftc.org.tw/article/3100", "quality_flag": "V"},
+      {"ref_id": "REF-IRRI-NSPLIT", "title": "IRRI Rice Knowledge Bank - Nitrogen split applications", "source_tier": 2, "url": "http://www.knowledgebank.irri.org/training/fact-sheets/nutrient-management/nitrogen-split-applications", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-002",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Basal at planting"],
+      "dosage": "~100 kg DAP/ha basal supplies ~18 kg N + 46 kg P2O5; adjust P to soil test (typical 40-90 kg P2O5/ha for cereals).",
+      "method": "Basal placement / band application near seed at planting; supplies starter N and full-season P. P is non-mobile so apply all P at base.",
+      "split_application_schedule": [
+        {"growth_stage": "basal at sowing/transplanting (all P, starter N)", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines for major field crops", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-003",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Basal", "split at flowering/fruit development"],
+      "dosage": "K2O 30-100 kg/ha range (maize), up to ~160 kg K2O/ha for high-yield cereals; for rice apply ~50-60% basal, remainder at panicle initiation.",
+      "method": "Basal incorporation; in sandy/leaching soils split K between basal and panicle initiation / flowering. MOP unsuitable for chloride-sensitive crops (tobacco, some fruit).",
+      "split_application_schedule": [
+        {"growth_stage": "basal", "fraction": 0.5},
+        {"growth_stage": "panicle initiation / flowering", "fraction": 0.5}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines for major field crops", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-004",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Basal at planting", "top dressing for N component"],
+      "dosage": "Compound 15-15-15 ~200 kg/ha supplies 30-30-30 N-P2O5-K2O; use as basal then supplement N via urea top-dressing.",
+      "method": "Broadcast and incorporate at land preparation as a balanced basal; top up N at later stages with urea.",
+      "split_application_schedule": [
+        {"growth_stage": "basal at planting", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines for major field crops", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-005",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Basal at transplanting"],
+      "dosage": "Rice-oriented compound; ~150-200 kg/ha basal (16-16-8) supplies starter N, full P, partial K; balance N with urea top-dress.",
+      "method": "Basal incorporation before/at transplanting; rice cereal special grade.",
+      "split_application_schedule": [
+        {"growth_stage": "basal at planting", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines for major field crops", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-006",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Basal at planting"],
+      "dosage": "TSP (46% P2O5): ~90-130 kg/ha to supply 40-60 kg P2O5/ha; full dose basal.",
+      "method": "Basal placement/incorporation for root development; P immobile so single basal dose.",
+      "split_application_schedule": [
+        {"growth_stage": "basal at sowing", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines for major field crops", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-007",
+    "micronutrients": {"S_percent": {"typical": 24, "unit": "%", "quality_flag": "V"}},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Top dressing", "basal on S-deficient soils"],
+      "dosage": "~120-200 kg/ha as N source (21% N); preferred on sulphur-deficient soils, supplying ~24% S.",
+      "method": "Top dressing or basal; ammonium sulphate outperforms urea on S-deficient soils and has an acidifying effect useful on alkaline/calcareous soils.",
+      "split_application_schedule": [
+        {"growth_stage": "early vegetative", "fraction": 0.5},
+        {"growth_stage": "active tillering / pre-flowering", "fraction": 0.5}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines for major field crops", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-008",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Basal", "split for K on fruit/tuber crops"],
+      "dosage": "High-K compound for fruit/tuber crops; ~200 kg/ha supplies 24-12-36 N-P2O5-K2O. Split K applications during fruit/tuber bulking.",
+      "method": "Basal at planting plus side-dress during fruiting/tuber development to meet high K demand.",
+      "split_application_schedule": [
+        {"growth_stage": "basal at planting", "fraction": 0.5},
+        {"growth_stage": "fruit set / tuber bulking", "fraction": 0.5}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines for major field crops", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-009",
+    "micronutrients": {},
+    "c_n_ratio": 20,
+    "application": {
+      "timing": ["Before planting / land preparation"],
+      "dosage": "5-10 t/ha (mature compost) incorporated before planting; raises soil organic matter and supplies slow-release NPK.",
+      "method": "Broadcast and incorporate into soil during land preparation, ideally 2-4 weeks before planting.",
+      "split_application_schedule": [
+        {"growth_stage": "land preparation (basal)", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 (organic manures applied 3-4 weeks before planting)", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"},
+      {"ref_id": "REF-CN-COMPOST", "title": "Effect of different initial C/N ratio of cow manure and straw on compost quality (Springer)", "source_tier": 3, "url": "https://link.springer.com/article/10.1007/s40093-019-00308-5", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-010",
+    "micronutrients": {},
+    "c_n_ratio": 20,
+    "application": {
+      "timing": ["2-3 weeks before planting"],
+      "dosage": "10-15 t/ha well-aged FYM/cow manure incorporated before planting (FAO cites 12-15 t FYM/ha to maize to substitute P/K).",
+      "method": "Apply well-decomposed manure, broadcast and incorporate; fresh manure C:N ~20 (raw dung higher with bedding).",
+      "split_application_schedule": [
+        {"growth_stage": "pre-plant (basal)", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 (12-15 t FYM/ha; apply 3-4 weeks before planting)", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"},
+      {"ref_id": "REF-CN-COMPOST", "title": "Effect of different initial C/N ratio of cow manure and straw on compost quality (Springer)", "source_tier": 3, "url": "https://link.springer.com/article/10.1007/s40093-019-00308-5", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-011",
+    "micronutrients": {},
+    "c_n_ratio": 10,
+    "application": {
+      "timing": ["Compost before use; pre-plant"],
+      "dosage": "3-5 t/ha composted poultry manure; high N so apply lower rates and compost before use to avoid burning.",
+      "method": "Compost/age then broadcast and incorporate pre-plant. Raw poultry manure C:N very low (~4-10); compost to ~15-20 before field use.",
+      "split_application_schedule": [
+        {"growth_stage": "pre-plant (basal)", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-POULTRY-CN", "title": "Cycles of C, N and P in poultry manure management - environmental aspects (Taylor & Francis)", "source_tier": 3, "url": "https://www.tandfonline.com/doi/full/10.1080/10643389.2022.2096983", "quality_flag": "V"},
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 organic manure management", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-012",
+    "micronutrients": {},
+    "c_n_ratio": 14,
+    "application": {
+      "timing": ["At sowing / transplanting; side-dress"],
+      "dosage": "2-5 t/ha field crops, or 10-20% of potting mix for seedlings/nursery.",
+      "method": "Apply in planting furrow/hole or as nursery medium amendment; finished vermicompost C:N typically ~12-15.",
+      "split_application_schedule": [
+        {"growth_stage": "at planting (basal)", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-VERMI-CN", "title": "Bio-optimization of the C/N ratio for efficient vermicomposting (PubMed)", "source_tier": 3, "url": "https://pubmed.ncbi.nlm.nih.gov/27197657/", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-013",
+    "micronutrients": {},
+    "c_n_ratio": 20,
+    "application": {
+      "timing": ["Grow and incorporate before flowering"],
+      "dosage": "In-situ legume biomass; incorporation before flowering can add ~50-60 kg N/ha for the following rice crop (FAO).",
+      "method": "Grow legume cover (Sesbania, sunn hemp) and plough into soil before flowering when C:N is low and tissue N high; decomposes rapidly.",
+      "split_application_schedule": [
+        {"growth_stage": "incorporation pre-flowering, before main crop planting", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 (green manure before rice adds 50-60 kg N/ha)", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-014",
+    "micronutrients": {},
+    "c_n_ratio": 80,
+    "application": {
+      "timing": ["Soil amendment at land preparation"],
+      "dosage": "Soil amendment 5-20 t/ha (one-time, persistent); often co-applied/charged with N fertilizer or compost to offset high C:N.",
+      "method": "Incorporate into topsoil; rice-husk biochar improves water retention and CEC. High C:N (rice-husk biochar ~60-100+) so combine with N source.",
+      "split_application_schedule": [
+        {"growth_stage": "one-time soil amendment at land preparation", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-BIOCHAR-CN", "title": "Influence of poultry manure-derived biochar and compost on soil properties (PMC)", "source_tier": 3, "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10533169/", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-201",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Basal at planting"],
+      "dosage": "~100 kg/ha basal (18-46-0) per open_code record; supplies starter N and full P.",
+      "method": "Basal band placement at planting; full P dose, all N as starter.",
+      "split_application_schedule": [
+        {"growth_stage": "basal at sowing", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-202",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Basal at planting"],
+      "dosage": "~200 kg/ha basal (15-15-15) supplies 30-30-30; supplement N at later stages.",
+      "method": "Broadcast and incorporate as balanced basal; top-dress N with urea.",
+      "split_application_schedule": [
+        {"growth_stage": "basal at planting", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-203",
+    "micronutrients": {"S_percent": {"typical": 24, "unit": "%", "quality_flag": "V"}},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Top dressing / basal on S-deficient soils"],
+      "dosage": "~200 kg/ha (21% N) per open_code record; also supplies ~24% S, preferred on sulphur-deficient soils.",
+      "method": "Top dressing or basal; acidifying, good on alkaline soils and S-deficient soils.",
+      "split_application_schedule": [
+        {"growth_stage": "early vegetative", "fraction": 0.5},
+        {"growth_stage": "active tillering / pre-flowering", "fraction": 0.5}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 Nutrient management guidelines", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-204",
+    "micronutrients": {},
+    "c_n_ratio": 20,
+    "application": {
+      "timing": ["2-3 weeks before planting / land preparation"],
+      "dosage": "FAO: 12-15 t FYM/ha (e.g. to maize) can substitute P and K; apply 3-4 weeks before planting.",
+      "method": "Broadcast well-decomposed FYM and incorporate during land preparation.",
+      "split_application_schedule": [
+        {"growth_stage": "pre-plant (basal)", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 (12-15 t FYM/ha; apply 3-4 weeks before planting)", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "V"},
+      {"ref_id": "REF-CN-COMPOST", "title": "Effect of initial C/N ratio of cow manure and straw on compost quality (Springer)", "source_tier": 3, "url": "https://link.springer.com/article/10.1007/s40093-019-00308-5", "quality_flag": "V"}
+    ]
+  },
+  {
+    "id": "FRT-205",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Seed inoculation at sowing"],
+      "dosage": "Seed treatment ~200 g inoculant per 10 kg legume seed (typical); single application at sowing.",
+      "method": "Slurry-coat legume seed (pulses, groundnut) just before sowing; symbiotic N fixation, keep out of direct sun and apply with fungicide caution.",
+      "split_application_schedule": [
+        {"growth_stage": "seed inoculation at sowing", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 (biological N fixation by legumes)", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "E"}
+    ]
+  },
+  {
+    "id": "FRT-206",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Seed treatment / seedling root dip at planting"],
+      "dosage": "Seed treatment or soil application ~2-5 kg/ha carrier-based inoculant (typical); single application.",
+      "method": "Associative N-fixing bacteria for cereals (rice, maize, wheat); seed coat or seedling root dip, supplements but does not replace N fertilizer.",
+      "split_application_schedule": [
+        {"growth_stage": "at sowing / transplanting", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 (biofertilizers/biological N)", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "E"}
+    ]
+  },
+  {
+    "id": "FRT-207",
+    "micronutrients": {},
+    "c_n_ratio": null,
+    "application": {
+      "timing": ["Seed treatment / soil application at planting"],
+      "dosage": "~2-5 kg/ha carrier-based inoculant or seed treatment; single application at planting.",
+      "method": "Mobilises fixed/insoluble soil P; co-apply with rock phosphate or reduced P fertilizer. Seed coat or soil application, do not mix with fungicides.",
+      "split_application_schedule": [
+        {"growth_stage": "at sowing / transplanting", "fraction": 1.0}
+      ]
+    },
+    "references": [
+      {"ref_id": "REF-FAO-A0443E", "title": "FAO Plant Nutrition for Food Security - Ch.8 (P solubilizing microorganisms)", "source_tier": 1, "url": "https://www.fao.org/4/a0443e/a0443e04.pdf", "quality_flag": "E"}
+    ]
+  }
+]

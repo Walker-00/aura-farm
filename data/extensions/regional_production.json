@@ -1,0 +1,150 @@
+{
+  "source": "open_code",
+  "absorbed": "2026-06-19",
+  "regional_production": [
+    {
+      "region": "Ayeyarwady",
+      "major_crops": [
+        "Rice",
+        "Jute"
+      ],
+      "area_hectares": 2000000,
+      "annual_production_tons": 5000000
+    },
+    {
+      "region": "Bago",
+      "major_crops": [
+        "Rice",
+        "Pulses"
+      ],
+      "area_hectares": 800000,
+      "annual_production_tons": 2000000
+    },
+    {
+      "region": "Yangon",
+      "major_crops": [
+        "Rice",
+        "Vegetables"
+      ],
+      "area_hectares": 500000,
+      "annual_production_tons": 1200000
+    },
+    {
+      "region": "Mandalay",
+      "major_crops": [
+        "Rice",
+        "Pulses",
+        "Cotton",
+        "Onion"
+      ],
+      "area_hectares": 1000000,
+      "annual_production_tons": 2500000
+    },
+    {
+      "region": "Sagaing",
+      "major_crops": [
+        "Rice",
+        "Pulses",
+        "Cotton",
+        "Sesame"
+      ],
+      "area_hectares": 1200000,
+      "annual_production_tons": 2800000
+    },
+    {
+      "region": "Magway",
+      "major_crops": [
+        "Cotton",
+        "Sesame",
+        "Groundnut"
+      ],
+      "area_hectares": 800000,
+      "annual_production_tons": 1500000
+    },
+    {
+      "region": "Shan",
+      "major_crops": [
+        "Maize",
+        "Rice",
+        "Soybean",
+        "Wheat"
+      ],
+      "area_hectares": 700000,
+      "annual_production_tons": 1500000
+    },
+    {
+      "region": "Rakhine",
+      "major_crops": [
+        "Rice",
+        "Betel nut"
+      ],
+      "area_hectares": 400000,
+      "annual_production_tons": 800000
+    },
+    {
+      "region": "Mon",
+      "major_crops": [
+        "Rice",
+        "Rubber"
+      ],
+      "area_hectares": 200000,
+      "annual_production_tons": 500000
+    },
+    {
+      "region": "Kayin",
+      "major_crops": [
+        "Rice",
+        "Rubber"
+      ],
+      "area_hectares": 300000,
+      "annual_production_tons": 600000
+    },
+    {
+      "region": "Chin",
+      "major_crops": [
+        "Maize",
+        "Rice"
+      ],
+      "area_hectares": 150000,
+      "annual_production_tons": 300000
+    },
+    {
+      "region": "Kachin",
+      "major_crops": [
+        "Rice",
+        "Maize",
+        "Sugarcane"
+      ],
+      "area_hectares": 250000,
+      "annual_production_tons": 500000
+    },
+    {
+      "region": "Kayah",
+      "major_crops": [
+        "Rice",
+        "Vegetables"
+      ],
+      "area_hectares": 100000,
+      "annual_production_tons": 200000
+    },
+    {
+      "region": "Tanintharyi",
+      "major_crops": [
+        "Rubber",
+        "Oil Palm",
+        "Rice"
+      ],
+      "area_hectares": 300000,
+      "annual_production_tons": 600000
+    },
+    {
+      "region": "Nay Pyi Taw",
+      "major_crops": [
+        "Rice",
+        "Vegetables"
+      ],
+      "area_hectares": 50000,
+      "annual_production_tons": 100000
+    }
+  ]
+}

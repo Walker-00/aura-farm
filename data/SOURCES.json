@@ -1,0 +1,2741 @@
+{
+  "title": "Myanmar Agriculture Intelligence KB — Source & Provenance Manifest",
+  "generated": "2026-06-19",
+  "summary": {
+    "embedded_references": 122,
+    "catalog_sources": 76,
+    "connectors": 3,
+    "base_corpora": 2
+  },
+  "embedded_references": [
+    {
+      "ref_id": "REF-ARCC-MANGOHOPPER",
+      "title": "Mango Hopper: Bioecology and Management - A Review (Agricultural Reviews)",
+      "url": "http://arccarticles.s3.amazonaws.com/webArticle/articles/ar281007.pdf",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-BLIGHTSIM",
+      "title": "BLIGHTSIM: late blight model with temperature and humidity (PMC)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7459445/",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-BUGWOOD-RMAIDIS",
+      "title": "Rhopalosiphum maidis (corn leaf aphid) - Bugwoodwiki NPIPM",
+      "url": "https://wiki.bugwood.org/NPIPM:Rhopalosiphum_maidis_(corn)",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-CABI-ACRACCIVORA",
+      "title": "Aphis craccivora (groundnut aphid) - CABI Compendium",
+      "url": "https://www.cabidigitallibrary.org/doi/full/10.1079/cabicompendium.6192",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-CABI-FOC",
+      "title": "Fusarium oxysporum f.sp. ciceris (Fusarium wilt of chickpea) - CABI Compendium",
+      "url": "https://www.cabidigitallibrary.org/doi/abs/10.1079/cabicompendium.24627",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-CABI-GLM-AFRICA",
+      "title": "Prospects for the biological control of the groundnut leaf miner, Aproaerema modicella, in Africa",
+      "url": "https://www.cabidigitallibrary.org/doi/10.1079/PAVSNNR20061031",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-CABI-NVIRESCENS",
+      "title": "Nephotettix virescens (green paddy leafhopper) - CABI Compendium",
+      "url": "https://www.cabidigitallibrary.org/doi/10.1079/cabicompendium.36198",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-CCAFS-CSA-MMR",
+      "title": "Climate-smart crops for Myanmar's dry regions (CCAFS)",
+      "url": "https://ccafs.cgiar.org/news/climate-smart-crops-myanmars-dry-regions",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "ref_id": "REF-CDZ-WATERBAL",
+      "title": "Rainfall-related opportunities, risks and constraints to rainfed cropping in the Central Dry Zone of Myanmar (Agric. Systems)",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0308521X17310533",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    },
+    {
+      "ref_id": "REF-CHICKPEA-GDD",
+      "title": "A growing degree day model for chickpea genotypes under temperature stress",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11861096/",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-CHILCV",
+      "title": "An Overview of Chili Leaf Curl Disease: Mechanisms, Impact and Management in Indian Subcontinent (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9277185/",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-CHILLI-ANTH",
+      "title": "Chilli Anthracnose: The Epidemiology and Management (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5044472/",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-CNI-SUGARCANE",
+      "title": "Sugarcane price rises up to 120,000 kyat per ton",
+      "url": "https://cnimyanmar.com/index.php/english-edition/17906-sugarcane-price-rises-up-to-120-000-kyat-per-ton",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-CORTEVA-NLB",
+      "title": "Northern leaf blight | Maize Disease Management - Corteva",
+      "url": "https://www.corteva.com/uk/tools-and-advice/disease-management/northern-leaf-blight.html",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-COTTON-FAO56",
+      "title": "Evaluation of FAO-56 crop coefficient procedures for cotton",
+      "url": "https://www.researchgate.net/publication/4876380_Evaluation_of_FAO-56_crop_coefficient_procedures_for_deficit_irrigation_management_of_cotton_in_a_humid_climate",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-DERIVED",
+      "title": "Derived from pest/disease control records in this KB",
+      "url": null,
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "pesticides"
+      ]
+    },
+    {
+      "ref_id": "REF-DOA-MIS-PEANUT",
+      "title": "Peanut prices stay high in domestic market - DoA MIS",
+      "url": "https://www.doa.gov.mm/mis/index.php?route=cms/article&article_id=66",
+      "source_tier": 1,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-ETURC-TEMP",
+      "title": "Temperature Adaptation of Exserohilum turcicum Isolates (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7913211/",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-AG120-MM",
+      "title": "FAO - Improving plant nutrient management (Myanmar soils overview)",
+      "url": "https://www.fao.org/4/ag120e/ag120e15.htm",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-FAW-MANUAL",
+      "title": "FAO Manual on Integrated Fall Armyworm Management",
+      "url": "https://openknowledge.fao.org/server/api/core/bitstreams/9b3b2198-00ef-4484-91e6-fc8c87a505c5/content",
+      "source_tier": 1,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-GAP-MM",
+      "title": "Good Agricultural Practices (GAP) Myanmar pulses (FAO)",
+      "url": "https://openknowledge.fao.org/server/api/core/bitstreams/bf36068f-5838-4614-9545-3a458f5a9b95/content",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-GM",
+      "title": "FAO — green manure / soil fertility management",
+      "url": "https://openknowledge.fao.org/items/818ac480-b6f1-4ee1-bba5-8d794f450f52",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-GNUT-ICM",
+      "title": "Handbook on integrated crop management of groundnut (FAO)",
+      "url": "https://openknowledge.fao.org/server/api/core/bitstreams/a825f44a-0409-466a-94b4-135e4bc9fd27/content",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-HWSD-PORTAL",
+      "title": "FAO Soils Portal - Harmonized World Soil Database v1.2",
+      "url": "https://www.fao.org/soils-portal/data-hub/soil-maps-and-databases/harmonized-world-soil-database-v12/en/",
+      "source_tier": 2,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-INM",
+      "title": "FAO — integrated nutrient management",
+      "url": "https://openknowledge.fao.org/items/818ac480-b6f1-4ee1-bba5-8d794f450f52",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-IPM",
+      "title": "FAO Manual on Integrated Fall Armyworm Management",
+      "url": "https://openknowledge.fao.org/server/api/core/bitstreams/9b3b2198-00ef-4484-91e6-fc8c87a505c5/content",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-RUBBER",
+      "title": "Rubber tree cultivation (FAO Y0153E)",
+      "url": "https://www.fao.org/4/Y0153E/Y0153E04.htm",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-SLM",
+      "title": "FAO — sustainable land management on slopes",
+      "url": "https://www.fao.org/4/x5677e/x5677e04.htm",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO-WATER",
+      "title": "FAO — water and crop production",
+      "url": "https://www.fao.org/3/i2800e/i2800e.pdf",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO56-KC",
+      "title": "FAO-56 Ch.6 Table 12 Single Crop Coefficients",
+      "url": "https://www.fao.org/4/x0490e/x0490e0b.htm",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO56-VEG",
+      "title": "Standard single & basal crop coefficients for vegetable crops (FAO56 update)",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378377419321201",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-FAO56REV-TBASE",
+      "title": "Base and upper temperature thresholds for GDD (FAO56rev review)",
+      "url": "https://www.sciencedirect.com/science/article/pii/S037837742500469X",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-FOC-EPI",
+      "title": "The Epidemiology of Fusarium Wilt of Banana - Frontiers in Plant Science",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2019.01395/full",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-GNLM-COFFEE",
+      "title": "Myanmar coffee beans fetch $5,000 per tonne",
+      "url": "https://www.gnlm.com.mm/myanmar-coffee-beans-fetch-5000-per-tonne/",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-GNLM-RUBBER",
+      "title": "Myanmar natural rubber price soar to nearly K1,000 per pound on weak global trend",
+      "url": "https://www.gnlm.com.mm/myanmar-natural-rubber-price-soar-to-nearly-k1000-per-pound-on-weak-global-trend/",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-GNUT-TIKKA",
+      "title": "Management of Cercospora Leaf Spot of Groundnut through Systemic Fungicides",
+      "url": "https://www.researchgate.net/publication/308076754_Management_of_Cercospora_Leaf_Spot_of_Groundnut_Cercospora_Arachidicola_Cercosporidium_Personatum_Through_the_use_of_Systemic_Fungicides",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-HLB-ECOL",
+      "title": "Ecological Aspects of Citrus Greening (HLB): Asian Citrus Psyllid (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6681385/",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-HLB-MGMT",
+      "title": "Huanglongbing Pandemic: Current Challenges and Emerging Management Strategies (PMC)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9824665/",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-HWSD-V2",
+      "title": "Harmonized World Soil Database version 2.0 (FAO/IIASA)",
+      "url": "https://openknowledge.fao.org/server/api/core/bitstreams/149f1562-bf6a-439f-9d3a-eb93940f39cf/content",
+      "source_tier": 2,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    },
+    {
+      "ref_id": "REF-ICAR-PIGEONPEA-ETL",
+      "title": "Yield loss and economic threshold estimates for pod borer in late maturing pigeonpea",
+      "url": "https://epubs.icar.org.in/index.php/IJAgS/article/view/144559",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-ICAR-SESAME-GALLFLY",
+      "title": "Identification of resistant sources for gall fly, Asphondylia sesami in sesame",
+      "url": "https://epubs.icar.org.in/index.php/JOR/article/view/144362",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-IFDC-SOIL-2018",
+      "title": "A Soil Fertility and Fertilizer Management Strategy for Myanmar (IFDC, 2018)",
+      "url": "https://ifdc.org/wp-content/uploads/2018/11/A-Soil-Fertility-and-Fertilizer-Management-Strategy-for-Myanmar-11-16-2018.pdf",
+      "source_tier": 2,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    },
+    {
+      "ref_id": "REF-IIHR-MANGOHOPPER",
+      "title": "Biological control of Mango inflorescence hoppers Idioscopus spp - ICAR-IIHR",
+      "url": "https://iihr.res.in/biological-control-mango-inflorescence-hoppers-idioscopus-spp",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-INTAGRI-MM-SOIL",
+      "title": "On the Classification Characteristics of Soils in Myanmar (Int. J. Agricultural Technology)",
+      "url": "http://www.intagrijournal.org/journal/article.php?code=88425",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    },
+    {
+      "ref_id": "REF-INTECH-CHILLITHRIPS",
+      "title": "An Overview of Chilli Thrips, Scirtothrips dorsalis: Biology, Distribution and Management",
+      "url": "https://www.intechopen.com/chapters/41959",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-IRAC-BTABACI",
+      "title": "IRAC IPM for Control of Bemisia tabaci v1.0",
+      "url": "https://irac-online.org/documents/ipm-for-control-of-bemisia-tabaci/",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-IRRI-AWD",
+      "title": "Saving Water with Alternate Wetting Drying (AWD) — IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/training/fact-sheets/water-management/saving-water-alternate-wetting-drying-awd",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "ref_id": "REF-IRRI-BLAST",
+      "title": "Blast (leaf and collar) - IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/blast-leaf-collar",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-IRRI-BLB",
+      "title": "Bacterial blight - IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/decision-tools/rice-doctor/rice-doctor-fact-sheets/item/bacterial-blight",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-IRRI-BPH",
+      "title": "Planthopper - IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/insects/item/planthopper",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-IRRI-GALLMIDGE",
+      "title": "Rice gall midge - IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/insects/item/rice-gall-midge",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-IRRI-GHG-AWD",
+      "title": "GHG Mitigation in Rice — Alternate Wetting and Drying",
+      "url": "https://ghgmitigation.irri.org/mitigation-technologies/alternate-wetting-and-drying",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "ref_id": "REF-IRRI-MM-SALT",
+      "title": "Myanmar partners produce salinity-tolerant rice varieties (Rice Today, IRRI)",
+      "url": "https://ricetoday.irri.org/myanmar-partners-produce-high-yielding-salinity-tolerant-rice-varieties/",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-IRRI-SHB",
+      "title": "Sheath blight - IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/sheath-blight",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-IRRI-TUNGRO",
+      "title": "Tungro - IRRI Rice Knowledge Bank",
+      "url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/tungro",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-IRRI-ZN",
+      "title": "IRRI Rice Knowledge Bank - Zinc deficiency",
+      "url": "http://www.knowledgebank.irri.org/training/fact-sheets/nutrient-management/deficiencies-and-toxicities-fact-sheet/item/zinc-deficiency",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    },
+    {
+      "ref_id": "REF-JABB-BPH-REVIEW",
+      "title": "A Review on Brown Planthopper (Nilaparvata lugens Stal), a Major Pest of Rice in Asia and Pacific",
+      "url": "https://journalajrcs.com/index.php/AJRCS/article/view/104",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-JABB-SESAME-PESTS",
+      "title": "Introduction to Insect Pests of Sesame (Sesamum indicum L.) and Their Management",
+      "url": "https://sdiopr.s3.ap-south-1.amazonaws.com/2025/JANUARY/11_Jan_2025/JABB_128327/Rev_JABB_128327_Kan_A.pdf",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-LUCID-BPH-064",
+      "title": "Rice brown planthopper (064) - Pacific Pests fact sheet",
+      "url": "https://apps.lucidcentral.org/pppw_v10/text/web_full/entities/rice_brown_planthopper_064.htm",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-LUCID-YSB-533",
+      "title": "Rice yellow stem borer (533) - Pacific Pests fact sheet",
+      "url": "https://apps.lucidcentral.org/pppw_v11/pdf/web_full/rice_yellow_stem_borer_533.pdf",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-MAIZE-NPK",
+      "title": "Estimating maize nutrient uptake requirements",
+      "url": "https://www.researchgate.net/publication/223837442_Estimating_maize_nutrient_uptake_requirements",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-MANGO-ANTH",
+      "title": "Mango anthracnose disease: current situation and future research - Frontiers",
+      "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2023.1168203/full",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-MDN-ONION",
+      "title": "Onion prices rally to K2,000 per viss in Mandalay market",
+      "url": "https://mdn.gov.mm/en/onion-prices-rally-k2000-viss-mandalay-market",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-MDPI-BTABACI",
+      "title": "A Review of the Biology and Control of Whitefly, Bemisia tabaci",
+      "url": "https://www.mdpi.com/2075-4450/11/9/619",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-MM-CHICKPEA",
+      "title": "Development and adoption of improved chickpea varieties in Myanmar",
+      "url": "https://www.researchgate.net/publication/228521730_Development_and_adoption_of_improved_chickpea_varieties_in_Myanmar",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-MM-MANGROVE",
+      "title": "Myanmar Coast mangroves (coastal saline ecology)",
+      "url": "https://en.wikipedia.org/wiki/Myanmar_Coast_mangroves",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    },
+    {
+      "ref_id": "REF-MM-MUNG-EFF",
+      "title": "Technical Efficiency of Mung Bean Producers: The Case of Myanmar",
+      "url": "https://www.researchgate.net/publication/356953660_Technical_Efficiency_of_Mung_Bean_Producers_The_Case_of_Myanmar",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-MM-PHYLLODY",
+      "title": "Phyllody Phytoplasma infecting Sesame (Sesamum indicum) in Myanmar",
+      "url": "https://www.researchgate.net/publication/262552063_Phyllody_Phytoplasma_infecting_Sesame_Sesamum_indicum_in_Myanmar",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-MM-SEED-SESAME",
+      "title": "Myanmar Seed Information Portal - Sesame protocol",
+      "url": "http://www.myanmarseedportal.gov.mm/en/protocol/sesame",
+      "source_tier": 1,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-MM-XOO",
+      "title": "Marker-assisted enhancement of bacterial blight resistance (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561094/",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-NASA-POWER",
+      "title": "NASA POWER climatology point Yangon (16.8667,96.1833)",
+      "url": "https://power.larc.nasa.gov/",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "weather_profiles"
+      ]
+    },
+    {
+      "ref_id": "REF-NCBI-CALLOSOBRUCHUS",
+      "title": "Management of stored grain pest with special reference to Callosobruchus maculatus: A review",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8749198/",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-NCBI-CHILLITHRIPS-FUNGI",
+      "title": "Control Efficacy of Entomopathogenic Fungus against Chili Thrips on Chili Plant",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9409067/",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-NCBI-ME-RESPONSE",
+      "title": "Monitoring the Methyl Eugenol Response and Non-Responsiveness Mechanisms in Oriental Fruit Fly",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9695349/",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-NCBI-RMAIDIS-DEFENSE",
+      "title": "Transcriptomic and volatile signatures associated with maize defense against corn leaf aphid",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7968207/",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-OPENCODE",
+      "title": "open_code Myanmar agri datasets (peer dataset)",
+      "url": null,
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "crop_calendar",
+        "crops",
+        "diseases",
+        "farming_practices",
+        "fertilizers",
+        "images_labels",
+        "irrigation",
+        "market_prices",
+        "pesticides",
+        "pests",
+        "soils",
+        "weather_profiles"
+      ]
+    },
+    {
+      "ref_id": "REF-OUP-ONIONTHRIPS",
+      "title": "Onion Thrips Biology, Ecology, and Management in Onion Production Systems",
+      "url": "https://academic.oup.com/jipm/article/6/1/6/2936974",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-OUP-SPIDERMITE-COTTON",
+      "title": "Spider Mite Infestation Rate and Initiation: Effect on Cotton Yield",
+      "url": "https://academic.oup.com/jee/article-abstract/84/2/593/803016",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-PHYLLODY-REV",
+      "title": "Comprehensive review on sesame phyllody, vectors and management - Plant Science Today",
+      "url": "https://horizonepublishing.com/journals/index.php/PST/article/view/9473",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-PLANTIX-GALLMIDGE",
+      "title": "Asian Rice Gall Midge - Plantix Pests & Diseases",
+      "url": "https://plantix.net/en/library/plant-diseases/600107/asian-rice-gall-midge/",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-PLANTWISE-CUTWORM",
+      "title": "Agrotis ipsilon (black cutworm) - Plantwise Knowledge Bank",
+      "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.species.3801",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-PLANTWISE-GLM",
+      "title": "Groundnut Leaf Miner: Aproaerema modicella - Plantwise Knowledge Bank",
+      "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20147801428",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-PLANTWISE-YSB",
+      "title": "Rice Stem Borer: Scirpophaga incertulas - Plantwise Knowledge Bank",
+      "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20157800028",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-POPA",
+      "title": "Mount Popa (dormant volcano, central Myanmar; rich volcanic soils)",
+      "url": "https://en.wikipedia.org/wiki/Mount_Popa",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    },
+    {
+      "ref_id": "REF-PPD",
+      "title": "Plant Protection Division pesticide registry (Myanmar)",
+      "url": "https://ppd.doa.gov.mm/index.php/licenselist",
+      "source_tier": 1,
+      "cited_in_datasets": [
+        "pesticides"
+      ]
+    },
+    {
+      "ref_id": "REF-PSU-CUTWORM",
+      "title": "Black Cutworm - Penn State Extension",
+      "url": "https://extension.psu.edu/black-cutworm",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-PWKB-BROWNSPOT",
+      "title": "Brown spot on rice: Bipolaris oryzae - Plantwise Plus Knowledge Bank",
+      "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.20167800102",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-PWKB-DM",
+      "title": "Peronosclerospora sorghi (sorghum downy mildew) - Plantwise Plus Knowledge Bank",
+      "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.species.44643",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-PWKB-FOC",
+      "title": "Fusarium oxysporum f.sp. cubense (Panama disease) - Plantwise Plus Knowledge Bank",
+      "url": "https://plantwiseplusknowledgebank.org/doi/full/10.1079/pwkb.species.24621",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-QWEN-V10",
+      "title": "Myanmar Agri Dataset v10 (compiled DoA/FAO/MIMU)",
+      "url": null,
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "crop_calendar",
+        "crops",
+        "diseases",
+        "fertilizers",
+        "irrigation",
+        "locations",
+        "market_prices",
+        "pests",
+        "weather_profiles"
+      ]
+    },
+    {
+      "ref_id": "REF-RELIEFWEB-FAW-MM",
+      "title": "First Detection Report of Fall Armyworm Spodoptera frugiperda on Maize in Myanmar",
+      "url": "https://reliefweb.int/report/myanmar/first-detection-report-fall-armyworm-spodoptera-frugiperda-lepidoptra-noctuidae-maize",
+      "source_tier": 2,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-RUBBER-MET",
+      "title": "Yield and meteorological parameters of Hevea brasiliensis",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0168192398000513",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-SD-CCHINENSIS-BIO",
+      "title": "Callosobruchus chinensis: Biology, life table parameters, host preferences and green gram resistance",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022474X2100151X",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SD-FAW-THRESH",
+      "title": "Global crop impacts, yield losses and action thresholds for fall armyworm: a review",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261219421001113",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SD-FRUITFLY-BD",
+      "title": "Comparison of biorational management approaches against mango fruit fly (Bactrocera dorsalis) in Bangladesh",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261219419301413",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SD-LEAFFOLDER",
+      "title": "Sustainable Management Strategies for Rice Leaffolder, Cnaphalocrocis medinalis: Progress and Prospects",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1672630825000149",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SD-SPIDERMITE-TOMATO",
+      "title": "Effect of Tetranychus urticae on yield, quality, and economics of tomato production",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261219413001336",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SELINA-RICE",
+      "title": "Rice Price in Myanmar - Market Prices",
+      "url": "https://www.selinawamucii.com/insights/prices/myanmar/rice/",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-SELINA-SESAME",
+      "title": "Sesame Seeds Price in Myanmar - Market Prices",
+      "url": "https://www.selinawamucii.com/insights/prices/myanmar/sesame-seeds/",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-SELINA-VEG",
+      "title": "Vegetables Price in Myanmar - Market Prices",
+      "url": "https://www.selinawamucii.com/insights/prices/myanmar/vegetables/",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-SESAME-CR",
+      "title": "Management of Sesame Charcoal Rot caused by Macrophomina phaseolina",
+      "url": "https://www.researchgate.net/publication/275335333_Management_of_Sesame_Sesamum_indicum_L_Charcoal_Rot_Caused_by_Macrophomina_phaseolina_Tassi_Goid_through_the_Application_of_Different_Control_Measure",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-SHAN-FERTILITY",
+      "title": "Developing sustainable soil fertility in southern Shan State of Myanmar (PhD thesis)",
+      "url": "https://www.academia.edu/83197478/Developing_sustainable_soil_fertility_in_southern_Shan_State_of_Myanmar",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    },
+    {
+      "ref_id": "REF-SPGLOBAL-RICE-2024",
+      "title": "Myanmar 5% broken rice price falls to lowest in 21 months",
+      "url": "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/agriculture/112024-myanmar-5-broken-rice-price-falls-to-lowest-in-21-months",
+      "source_tier": 2,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-SPRINGER-CHICKPEA-PODBORER",
+      "title": "Sustainable management of chickpea pod borer. A review",
+      "url": "https://link.springer.com/article/10.1007/s13593-017-0428-8",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SPRINGER-COWPEAAPHID",
+      "title": "Control of the cowpea aphid, Aphis craccivora, in cowpea",
+      "url": "https://link.springer.com/article/10.1023/A:1018461320137",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SPRINGER-ETL-RICE",
+      "title": "Economic Thresholds and Injury Levels for Insect Pests of Rice",
+      "url": "https://link.springer.com/chapter/10.1007/978-1-4612-3124-0_2",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SPRINGER-THRIPS-ETL",
+      "title": "Impact and Economic Threshold of Thrips tabaci on Onions",
+      "url": "https://link.springer.com/chapter/10.1007/978-1-4899-1409-5_6",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SPRINGER-YSB-NEPAL",
+      "title": "Safeguarding rice crops in Nepal: strategies against the yellow stem borer",
+      "url": "https://link.springer.com/article/10.1007/s44279-024-00065-8",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SREP-TUNGRO-IPM",
+      "title": "An integrated mathematical model for optimizing IPM strategies against rice tungro virus disease",
+      "url": "https://www.nature.com/articles/s41598-025-22236-3",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "pests"
+      ]
+    },
+    {
+      "ref_id": "REF-SRI-MMR",
+      "title": "Myanmar — The System of Rice Intensification (SRI-Rice, Cornell)",
+      "url": "https://sri.ciifad.cornell.edu/countries/myanmar/index.html",
+      "source_tier": 3,
+      "cited_in_datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "ref_id": "REF-STUB",
+      "title": "auto-created placeholder node",
+      "url": null,
+      "source_tier": 6,
+      "cited_in_datasets": [
+        "crops",
+        "locations"
+      ]
+    },
+    {
+      "ref_id": "REF-TRICY-EFF",
+      "title": "Efficacy of tricyclazole 75% WP on paddy blast",
+      "url": "https://www.agronomyjournals.com/archives/2025/vol8issue11/PartD/8-10-151-582.pdf",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-TRIDGE-PEANUTOIL",
+      "title": "Myanmar Peanut Oil market overview",
+      "url": "https://www.tridge.com/intelligences/peanut-oil/MM",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-TRIDGE-SESAME",
+      "title": "Myanmar Sesame Seed market overview",
+      "url": "https://www.tridge.com/intelligences/sesame-seed/MM",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-UCIPM-LB",
+      "title": "Late Blight / Potato - UC IPM Pest Management Guidelines",
+      "url": "https://ipm.ucanr.edu/agriculture/potato/late-blight/",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-UCIPM-PM",
+      "title": "Powdery Mildew on Vegetables - UC IPM",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/powdery-mildew-on-vegetables/",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-UMN-EB",
+      "title": "Early blight in tomato and potato - UMN Extension",
+      "url": "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-USDA-GAIN-BM2025",
+      "title": "USDA FAS Grain and Feed Annual - Burma 2025 (BM2025-0004)",
+      "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Annual_Rangoon_Burma+-+Union+of_BM2025-0004.pdf",
+      "source_tier": 2,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-VALID-SHB",
+      "title": "Management of sheath blight in rice through Validamycin, Trichoderma and Pseudomonas",
+      "url": "https://www.researchgate.net/publication/324176229_Management_of_sheath_blight_in_rice_through_application_of_Validamycin_Trichoderma_harzianum_and_Pseudomonas_fluorescence",
+      "source_tier": 5,
+      "cited_in_datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "ref_id": "REF-VIKAS-PP",
+      "title": "Pigeon pea package of practices (Vikaspedia)",
+      "url": "https://en.vikaspedia.in/viewcontent/agriculture/crop-production/package-of-practices/pulses/pigeon-pea?lgn=en",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "crops"
+      ]
+    },
+    {
+      "ref_id": "REF-WFP-MMR-AUG2025",
+      "title": "Myanmar Monthly Food Price Report - August 2025 (Htar, Minten, Masias)",
+      "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/f8a02a6c-ca77-44c7-b9bc-99217c34f255/content",
+      "source_tier": 1,
+      "cited_in_datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "ref_id": "REF-WRB-NITISOL",
+      "title": "Nitisol (World Reference Base reference soil group)",
+      "url": "https://en.wikipedia.org/wiki/Nitisol",
+      "source_tier": 4,
+      "cited_in_datasets": [
+        "soils"
+      ]
+    }
+  ],
+  "catalog_sources_master": [
+    {
+      "source_id": "MOALI_CROP_STATS",
+      "source_name": "Myanmar Agricultural Statistics (2014-2015 to 2022-2023)",
+      "organization": "Central Statistical Organization, Ministry of Planning and Finance",
+      "source_type": "Official Government Publication",
+      "url": "https://www.csostat.gov.mm/FileUpload/cso/FileDownload/Myanmar%20Agricultural%20Statistics%20(2014-2015%20to%202022-2023).pdf",
+      "country": "Myanmar",
+      "datasets": [
+        "crops"
+      ]
+    },
+    {
+      "source_id": "FAOSTAT_CROP_DATA",
+      "source_name": "FAOSTAT Crops and Livestock Products",
+      "organization": "Food and Agriculture Organization (FAO)",
+      "source_type": "International Database",
+      "url": "https://www.fao.org/faostat/en/#data/QCL",
+      "country": "International",
+      "datasets": [
+        "crops"
+      ]
+    },
+    {
+      "source_id": "MOALI_CROP_PRODUCTION",
+      "source_name": "Sown Area, Harvested Area and Production of Major Crops 2023-2024",
+      "organization": "Ministry of Agriculture, Livestock and Irrigation",
+      "source_type": "Official Government Data",
+      "url": "https://www.moali.gov.mm/en/agricultural/2023-10-19t1058270630",
+      "country": "Myanmar",
+      "datasets": [
+        "crops"
+      ]
+    },
+    {
+      "source_id": "IRRI_MYNMAR_RICE",
+      "source_name": "IRRI Myanmar Rice Research",
+      "organization": "International Rice Research Institute",
+      "source_type": "Research Institution",
+      "url": "https://www.irri.org/where-we-work/myanmar",
+      "country": "International",
+      "datasets": [
+        "crops"
+      ]
+    },
+    {
+      "source_id": "JIRCAS_MYANMAR_CROPS",
+      "source_name": "Production and Trade of Major Crops in Myanmar",
+      "organization": "Japan International Research Center for Agricultural Sciences",
+      "source_type": "Research Report",
+      "url": "https://www.jircas.go.jp/en/publication/research_results/2014_d01",
+      "country": "Japan",
+      "datasets": [
+        "crops"
+      ]
+    },
+    {
+      "source_id": "CSO_MARKET_PRICE",
+      "source_name": "Average Retail Prices of Selected Commodities at Yangon",
+      "organization": "Central Statistical Organization",
+      "source_type": "Government Statistics",
+      "url": "https://www.csostat.gov.mm/Statistics/MarketPrice",
+      "country": "Myanmar",
+      "datasets": [
+        "crops"
+      ]
+    },
+    {
+      "source_id": "FAO_AGRICULTURAL_CALENDAR",
+      "source_name": "Myanmar Agricultural Calendar",
+      "organization": "FAO Data in Emergencies Hub",
+      "source_type": "Reference Document",
+      "url": "https://data-in-emergencies.fao.org/documents/d4921f20e28d423e838e2a91a3e923ce",
+      "country": "International",
+      "datasets": [
+        "crops"
+      ]
+    },
+    {
+      "source_id": "EU_POLICY_RICE_MYNMAR",
+      "source_name": "Rice Productivity in Myanmar: Assessment of the 2024 Dry Season",
+      "organization": "EU Knowledge for Policy / IFPRI",
+      "source_type": "Policy Research",
+      "url": "https://knowledge4policy.ec.europa.eu/publication/rice-productivity-myanmar-assessment-2024-dry-season_en",
+      "country": "International",
+      "datasets": [
+        "crops"
+      ]
+    },
+    {
+      "source_id": "MIMU_TOWNSHIP_PROFILES",
+      "source_name": "MIMU Township Profiles",
+      "organization": "Myanmar Information Management Unit",
+      "source_type": "Geospatial Database",
+      "url": "https://themimu.info/township-profiles",
+      "country": "Myanmar",
+      "datasets": [
+        "locations"
+      ]
+    },
+    {
+      "source_id": "MIMU_GEODEMOGRAPHIC",
+      "source_name": "MIMU Township Profiles Dashboard",
+      "organization": "Myanmar Information Management Unit",
+      "source_type": "Interactive Dashboard",
+      "url": "https://themimu.info/mimu-township-profiles-dashboard",
+      "country": "Myanmar",
+      "datasets": [
+        "locations"
+      ]
+    },
+    {
+      "source_id": "GAD_TOWNSHIP_REPORTS",
+      "source_name": "General Administration Department Township Reports 2019",
+      "organization": "General Administration Department, Ministry of Home Affairs",
+      "source_type": "Government Report",
+      "url": "https://themimu.info/township-profiles",
+      "country": "Myanmar",
+      "datasets": [
+        "locations"
+      ]
+    },
+    {
+      "source_id": "CENSUS_TOWNSHIP_REPORTS",
+      "source_name": "2014 Census Township Reports",
+      "organization": "Department of Population, Ministry of Labour, Immigration and Population",
+      "source_type": "Census Data",
+      "url": "https://themimu.info/township-profiles",
+      "country": "Myanmar",
+      "datasets": [
+        "locations"
+      ]
+    },
+    {
+      "source_id": "OPENSTREETMAP_MYNMAR",
+      "source_name": "OpenStreetMap Myanmar Extract",
+      "organization": "OpenStreetMap Foundation",
+      "source_type": "Open Geospatial Data",
+      "url": "https://download.geofabrik.de/asia/myanmar.html",
+      "country": "International",
+      "datasets": [
+        "locations"
+      ]
+    },
+    {
+      "source_id": "MIMU_TOWNSHIP_BOUNDARIES",
+      "source_name": "Myanmar Township Boundaries MIMU v9.4",
+      "organization": "Myanmar Information Management Unit",
+      "source_type": "Geospatial Dataset",
+      "url": "https://data.humdata.org/dataset/4240673d-33e0-4e45-b8c5-2eadde2ebb22",
+      "country": "Myanmar",
+      "datasets": [
+        "locations"
+      ]
+    },
+    {
+      "source_id": "MIMU_VILLAGE_MAPS",
+      "source_name": "MIMU Village Level State/Region Maps",
+      "organization": "Myanmar Information Management Unit",
+      "source_type": "Geospatial Maps",
+      "url": "https://themimu.info/gis-resources",
+      "country": "Myanmar",
+      "datasets": [
+        "locations"
+      ]
+    },
+    {
+      "source_id": "SOIL_TYPES_MYNMAR_ODM",
+      "source_name": "Soil Types of Myanmar",
+      "organization": "Open Development Myanmar",
+      "source_type": "Geospatial Dataset",
+      "url": "https://data.opendevelopmentmyanmar.net/en/dataset/soil-types-of-myanmar",
+      "country": "Myanmar",
+      "datasets": [
+        "locations"
+      ]
+    },
+    {
+      "source_id": "IGISMAP_MYNMAR",
+      "source_name": "Myanmar Administrative Boundary GIS Data",
+      "organization": "IGISMAP",
+      "source_type": "GIS Data Portal",
+      "url": "https://www.igismap.com/download-myanmar-administrative-boundary-gis-data-for-states-districts-and-more",
+      "country": "International",
+      "datasets": [
+        "locations"
+      ]
+    },
+    {
+      "source_id": "CABI_CROP_PROTECTION_COMPENDIUM",
+      "source_name": "CABI Crop Protection Compendium",
+      "organization": "Centre for Agriculture and Bioscience International (CABI)",
+      "source_type": "Encyclopedic Database",
+      "url": "https://www.cabidigitallibrary.org/product/QC",
+      "country": "International",
+      "datasets": [
+        "pests"
+      ]
+    },
+    {
+      "source_id": "CABI_PLANTWISEPLUS",
+      "source_name": "PlantwisePlus Knowledge Bank",
+      "organization": "CABI",
+      "source_type": "Open Access Database",
+      "url": "https://www.cabi.org/planetwise",
+      "country": "International",
+      "datasets": [
+        "pests"
+      ]
+    },
+    {
+      "source_id": "PPD_REGISTERED_PESTICIDES",
+      "source_name": "Plant Protection Division Registered Pesticide List",
+      "organization": "Plant Protection Division, Department of Agriculture",
+      "source_type": "Government Registry",
+      "url": "https://ppd.doa.gov.mm/index.php/licenselist",
+      "country": "Myanmar",
+      "datasets": [
+        "pests"
+      ]
+    },
+    {
+      "source_id": "CABI_BIOPROTECTION_PORTAL",
+      "source_name": "CABI BioProtection Portal",
+      "organization": "CABI",
+      "source_type": "Product Database",
+      "url": "https://bioprotectionportal.com/",
+      "country": "International",
+      "datasets": [
+        "pests"
+      ]
+    },
+    {
+      "source_id": "CABI_MYNMAR_PESTS",
+      "source_name": "CABI Myanmar Country Archive",
+      "organization": "CABI",
+      "source_type": "Research Archive",
+      "url": "https://www.cabi.org/?country=myanmar",
+      "country": "International",
+      "datasets": [
+        "pests"
+      ]
+    },
+    {
+      "source_id": "CABI_DISEASE_DATASHEETS",
+      "source_name": "CABI Compendium Disease Datasheets",
+      "organization": "CABI",
+      "source_type": "Encyclopedic Database",
+      "url": "https://www.cabidigitallibrary.org/product/QC",
+      "country": "International",
+      "datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "source_id": "IRRI_RICE_DISEASES",
+      "source_name": "IRRI Rice Disease Information",
+      "organization": "International Rice Research Institute",
+      "source_type": "Research Institution",
+      "url": "https://www.irri.org/rice-knowledge-bank",
+      "country": "International",
+      "datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "source_id": "PPD_PLANT_HEALTH",
+      "source_name": "Plant Protection Division Plant Health Data",
+      "organization": "Plant Protection Division, Department of Agriculture",
+      "source_type": "Government Service",
+      "url": "https://ppd.doa.gov.mm/",
+      "country": "Myanmar",
+      "datasets": [
+        "diseases"
+      ]
+    },
+    {
+      "source_id": "ISRIC_WOSIS",
+      "source_name": "WoSIS - World Soil Information Service",
+      "organization": "ISRIC - World Soil Information",
+      "source_type": "Global Soil Database",
+      "url": "https://isric.org/explore/wosis",
+      "country": "International",
+      "datasets": [
+        "soils"
+      ]
+    },
+    {
+      "source_id": "SOILGRIDS_GLOBAL",
+      "source_name": "SoilGrids - Global Gridded Soil Information",
+      "organization": "ISRIC",
+      "source_type": "Global Soil Map",
+      "url": "https://soilgrids.org/",
+      "country": "International",
+      "datasets": [
+        "soils"
+      ]
+    },
+    {
+      "source_id": "IKCEST_SOIL_MYNMAR",
+      "source_name": "Myanmar Soil Distribution Data",
+      "organization": "IKCEST - UNESCO",
+      "source_type": "Soil Dataset",
+      "url": "https://ikcest-drr.data.ac.cn/data/974b8",
+      "country": "International",
+      "datasets": [
+        "soils"
+      ]
+    },
+    {
+      "source_id": "MIMU_SOIL_MYNMAR",
+      "source_name": "Soil Types of Myanmar - Open Development Myanmar",
+      "organization": "Open Development Myanmar",
+      "source_type": "Geospatial Dataset",
+      "url": "https://data.opendevelopmentmyanmar.net/en/dataset/soil-types-of-myanmar",
+      "country": "Myanmar",
+      "datasets": [
+        "soils"
+      ]
+    },
+    {
+      "source_id": "NASA_POWER",
+      "source_name": "NASA POWER (Prediction of Worldwide Energy Resources)",
+      "organization": "NASA",
+      "source_type": "Satellite Weather Data",
+      "url": "https://power.larc.nasa.gov/",
+      "country": "International",
+      "datasets": [
+        "weather_profiles"
+      ]
+    },
+    {
+      "source_id": "COPERNICUS_CDS",
+      "source_name": "Copernicus Climate Data Store",
+      "organization": "European Centre for Medium-Range Weather Forecasts",
+      "source_type": "Climate Database",
+      "url": "https://cds.climate.copernicus.eu/",
+      "country": "International",
+      "datasets": [
+        "weather_profiles"
+      ]
+    },
+    {
+      "source_id": "WORLD_BANK_CCKP",
+      "source_name": "World Bank Climate Change Knowledge Portal",
+      "organization": "World Bank",
+      "source_type": "Climate Portal",
+      "url": "https://climateknowledgeportal.worldbank.org/country/myanmar",
+      "country": "International",
+      "datasets": [
+        "weather_profiles"
+      ]
+    },
+    {
+      "source_id": "DMH_MYNMAR",
+      "source_name": "Department of Meteorology and Hydrology Myanmar",
+      "organization": "Department of Meteorology and Hydrology",
+      "source_type": "Government Weather Service",
+      "url": "https://www.moezala.gov.mm/",
+      "country": "Myanmar",
+      "datasets": [
+        "weather_profiles"
+      ]
+    },
+    {
+      "source_id": "WMO_WWIS",
+      "source_name": "WMO World Weather Information Service",
+      "organization": "World Meteorological Organization",
+      "source_type": "International Weather Service",
+      "url": "https://worldweather.wmo.int/en/country.html?countryCode=180",
+      "country": "International",
+      "datasets": [
+        "weather_profiles"
+      ]
+    },
+    {
+      "source_id": "CHIRPS_PRECIPITATION",
+      "source_name": "CHIRPS - Climate Hazards Group InfraRed Precipitation with Station data",
+      "organization": "UC Santa Barbara",
+      "source_type": "Satellite Precipitation",
+      "url": "https://www.chc.ucsb.edu/data/chirps",
+      "country": "International",
+      "datasets": [
+        "weather_profiles"
+      ]
+    },
+    {
+      "source_id": "FAO_FERTILIZER_DATABASE",
+      "source_name": "FAOSTAT Fertilizers by Nutrient/Product",
+      "organization": "FAO",
+      "source_type": "Global Database",
+      "url": "https://www.fao.org/faostat/en/#data/EF",
+      "country": "International",
+      "datasets": [
+        "fertilizers"
+      ]
+    },
+    {
+      "source_id": "DOA_FERTILIZER_REGISTRY",
+      "source_name": "Department of Agriculture Fertilizer Registration System",
+      "organization": "Department of Agriculture, MOALI",
+      "source_type": "Government Registry",
+      "url": "https://www.myanmartradeportal.gov.mm/en/procedure/57",
+      "country": "Myanmar",
+      "datasets": [
+        "fertilizers"
+      ]
+    },
+    {
+      "source_id": "YAU_FERTILIZER_RESEARCH",
+      "source_name": "Yezin Agricultural University Fertilizer Research",
+      "organization": "Yezin Agricultural University",
+      "source_type": "University Research",
+      "url": "https://www.yau.edu.mm/",
+      "country": "Myanmar",
+      "datasets": [
+        "fertilizers"
+      ]
+    },
+    {
+      "source_id": "PPD_PESTICIDE_REGISTRY",
+      "source_name": "Myanmar Registered Pesticide List",
+      "organization": "Plant Protection Division, Department of Agriculture",
+      "source_type": "Government Registry",
+      "url": "https://ppd.doa.gov.mm/index.php/licenselist",
+      "country": "Myanmar",
+      "datasets": [
+        "pesticides"
+      ]
+    },
+    {
+      "source_id": "CHEMLINKED_MYNMAR_PESTICIDE",
+      "source_name": "Overview of Pesticide Market and Registration in Myanmar",
+      "organization": "ChemLinked",
+      "source_type": "Industry Report",
+      "url": "https://agrochemical.chemlinked.com/agropedia/overview-pesticide-market-and-registration-myanmar",
+      "country": "China",
+      "datasets": [
+        "pesticides"
+      ]
+    },
+    {
+      "source_id": "FAO_PESTICIDE_USE",
+      "source_name": "FAOSTAT Pesticides Use",
+      "organization": "FAO",
+      "source_type": "Global Database",
+      "url": "https://www.fao.org/faostat/en/#data/EP",
+      "country": "International",
+      "datasets": [
+        "pesticides"
+      ]
+    },
+    {
+      "source_id": "FARM_LINK_MYNMAR",
+      "source_name": "Farm Link Myanmar - Agrochemical Products",
+      "organization": "Farm Link Co., Ltd.",
+      "source_type": "Private Sector Catalog",
+      "url": "https://www.farmlinkmyanmar.com/",
+      "country": "Myanmar",
+      "datasets": [
+        "pesticides"
+      ]
+    },
+    {
+      "source_id": "FAO_MYNMAR_AGRI_CALENDAR",
+      "source_name": "FAO Myanmar Agricultural Calendar",
+      "organization": "FAO Data in Emergencies Hub",
+      "source_type": "Reference Document",
+      "url": "https://data-in-emergencies.fao.org/documents/d4921f20e28d423e838e2a91a3e923ce",
+      "country": "International",
+      "datasets": [
+        "crop_calendar"
+      ]
+    },
+    {
+      "source_id": "IFPRI_MAPS_SURVEY",
+      "source_name": "Myanmar Agricultural Performance Survey (MAPS)",
+      "organization": "IFPRI",
+      "source_type": "Research Survey",
+      "url": "https://myanmar.ifpri.info/",
+      "country": "International",
+      "datasets": [
+        "crop_calendar"
+      ]
+    },
+    {
+      "source_id": "ADPC_RICE_CALENDAR",
+      "source_name": "ADPC Rice Mapping Initiative - Myanmar",
+      "organization": "Asian Disaster Preparedness Center",
+      "source_type": "Satellite Monitoring",
+      "url": "https://api-myanmar-me-servir.adpc.net/",
+      "country": "Thailand",
+      "datasets": [
+        "crop_calendar"
+      ]
+    },
+    {
+      "source_id": "IWUMD_IRRIGATION",
+      "source_name": "Irrigation and Water Utilization Management Department",
+      "organization": "IWUMD, Ministry of Agriculture, Livestock and Irrigation",
+      "source_type": "Government Department",
+      "url": "https://myanmarwaterportal.com/pages/irrigation-and-water-utilization-management-department-iwumd/",
+      "country": "Myanmar",
+      "datasets": [
+        "irrigation"
+      ]
+    },
+    {
+      "source_id": "DWIR_WATER_MANAGEMENT",
+      "source_name": "Directorate of Water Resources and Improvement of River Systems",
+      "organization": "DWIR",
+      "source_type": "Government Department",
+      "url": "https://www.dwir.gov.mm/",
+      "country": "Myanmar",
+      "datasets": [
+        "irrigation"
+      ]
+    },
+    {
+      "source_id": "NVA_IWRM_MYNMAR",
+      "source_name": "Integrated Water Resources Management in Myanmar - Ecology of Rivers, Lakes, and Reservoirs",
+      "organization": "Norwegian Institute for Water Research (NIVA)",
+      "source_type": "Research Report",
+      "url": "https://www.researchgate.net/publication/370425601",
+      "country": "Norway",
+      "datasets": [
+        "irrigation"
+      ]
+    },
+    {
+      "source_id": "ADB_IRRIGATION_PROJECT",
+      "source_name": "ADB Myanmar Agriculture Development Support Project",
+      "organization": "Asian Development Bank",
+      "source_type": "Development Project",
+      "url": "https://www.adb.org/news/adb-help-improve-irrigation-agriculture-production-myanmar",
+      "country": "International",
+      "datasets": [
+        "irrigation"
+      ]
+    },
+    {
+      "source_id": "CSO_DAILY_PRICES",
+      "source_name": "Central Statistical Organization - Market Prices",
+      "organization": "Central Statistical Organization",
+      "source_type": "Government Statistics",
+      "url": "https://www.csostat.gov.mm/Statistics/MarketPrice",
+      "country": "Myanmar",
+      "datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "MAU_MARKET_REPORTS",
+      "source_name": "Market Analysis Unit - Market Price Reports",
+      "organization": "Market Analysis Unit (OCHA partner)",
+      "source_type": "Market Monitoring",
+      "url": "https://reliefweb.int/report/myanmar/market-analysis-unit-market-price-report-october-2025",
+      "country": "Myanmar",
+      "datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "MIMU_JMMI",
+      "source_name": "Joint Market Monitoring Initiative",
+      "organization": "MIMU / WFP",
+      "source_type": "Market Monitoring",
+      "url": "https://themimu.info/joint-market-monitoring-initiative",
+      "country": "Myanmar",
+      "datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "YRCCI_COMMODITY_EXCHANGE",
+      "source_name": "Yangon Region Commodity Exchange",
+      "organization": "Yangon Region Chamber of Commerce and Industry",
+      "source_type": "Commodity Exchange",
+      "url": "https://www.yangoncommodityexchange.com/",
+      "country": "Myanmar",
+      "datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "MYANMAR_COMMODITY_EXCHANGE",
+      "source_name": "Myanmar Commodity Exchange System",
+      "organization": "MICTDC / UMFCCI",
+      "source_type": "Commodity Exchange",
+      "url": "https://mictdc.com.mm/myanmar-commodity-exchange-system",
+      "country": "Myanmar",
+      "datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "IFPRI_FOOD_SECURITY",
+      "source_name": "Asia and the Pacific Food Security Portal",
+      "organization": "IFPRI",
+      "source_type": "International Database",
+      "url": "https://asia.foodsecurityportal.org/",
+      "country": "International",
+      "datasets": [
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "MOALI_AGRICULTURE_POLICY",
+      "source_name": "Myanmar Agriculture Development Strategy and Investment Plan (2018-23)",
+      "organization": "Ministry of Agriculture, Livestock and Irrigation",
+      "source_type": "Government Policy",
+      "url": "https://leap.unep.org/en/countries/mm/national-legislation/myanmar-agriculture-development-strategy-and-investment-plan-2018",
+      "country": "Myanmar",
+      "datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "source_id": "GRET_FARMING_SYSTEMS",
+      "source_name": "Farming Systems in Myanmar",
+      "organization": "GRET (French NGO)",
+      "source_type": "Research Report",
+      "url": "https://gret.org/wp-content/uploads/2021/12/Farming_System_in_Myanmar_eng.pdf",
+      "country": "France",
+      "datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "source_id": "MIID_SALT_GUIDELINES",
+      "source_name": "Sloping Agricultural Land Technology (SALT) Guidelines",
+      "organization": "Myanmar Institute for Integrated Development",
+      "source_type": "Extension Document",
+      "url": "https://policycommons.net/artifacts/2044563/annex-1/2797002/",
+      "country": "Myanmar",
+      "datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "source_id": "MIID_UPLAND_AGRICULTURE",
+      "source_name": "Agricultural Extension for Uplands - Myanmar",
+      "organization": "Myanmar Institute for Integrated Development",
+      "source_type": "Extension Guide",
+      "url": "https://www.mmiid.org/wp-content/uploads/2019/10/Upland-Chapter-English.pdf",
+      "country": "Myanmar",
+      "datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "source_id": "YAU_RESEARCH_PUBLICATIONS",
+      "source_name": "Yezin Agricultural University Research Publications",
+      "organization": "Yezin Agricultural University",
+      "source_type": "Academic Repository",
+      "url": "https://meral.edu.mm/c/yau",
+      "country": "Myanmar",
+      "datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "source_id": "RESEARCHGATE_MYNMAR_EXTENSION",
+      "source_name": "Agricultural Extension Work and Extension Methods in Myanmar",
+      "organization": "YAU-JICA TCP",
+      "source_type": "Research Paper",
+      "url": "https://www.researchgate.net/publication/346714761",
+      "country": "Myanmar",
+      "datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "source_id": "RESEARCHGATE_SMART_AGRI",
+      "source_name": "Smart Agriculture Practices in Myanmar",
+      "organization": "ResearchGate",
+      "source_type": "Research Presentation",
+      "url": "https://www.researchgate.net/publication/377595724",
+      "country": "International",
+      "datasets": [
+        "farming_practices"
+      ]
+    },
+    {
+      "source_id": "CABI_IMAGE_LIBRARY",
+      "source_name": "CABI Compendium Image Library",
+      "organization": "CABI",
+      "source_type": "Image Database",
+      "url": "https://www.cabidigitallibrary.org/product/QC",
+      "country": "International",
+      "datasets": [
+        "images_labels"
+      ]
+    },
+    {
+      "source_id": "SENTINEL2_COPERNICUS",
+      "source_name": "Copernicus Sentinel-2 Satellite Imagery",
+      "organization": "European Space Agency (ESA)",
+      "source_type": "Satellite Imagery",
+      "url": "https://dataspace.copernicus.eu/",
+      "country": "International",
+      "datasets": [
+        "images_labels"
+      ]
+    },
+    {
+      "source_id": "LANDSAT_USGS",
+      "source_name": "Landsat Satellite Imagery",
+      "organization": "USGS / NASA",
+      "source_type": "Satellite Imagery",
+      "url": "https://earthexplorer.usgs.gov/",
+      "country": "International",
+      "datasets": [
+        "images_labels"
+      ]
+    },
+    {
+      "source_id": "GOOGLE_EARTH_ENGINE",
+      "source_name": "Google Earth Engine - Myanmar Land Cover",
+      "organization": "Google",
+      "source_type": "Cloud Platform",
+      "url": "https://earthengine.google.com/",
+      "country": "International",
+      "datasets": [
+        "images_labels"
+      ]
+    },
+    {
+      "source_id": "SENTINEL1_SAR",
+      "source_name": "Sentinel-1 SAR Imagery",
+      "organization": "ESA / Copernicus",
+      "source_type": "Satellite Imagery",
+      "url": "https://search.asf.alaska.edu/",
+      "country": "International",
+      "datasets": [
+        "images_labels"
+      ]
+    },
+    {
+      "source_id": "MIMU_PHOTO_ARCHIVE",
+      "source_name": "MIMU Photo Archive",
+      "organization": "Myanmar Information Management Unit",
+      "source_type": "Photo Database",
+      "url": "https://photo.themimu.info/",
+      "country": "Myanmar",
+      "datasets": [
+        "images_labels"
+      ]
+    },
+    {
+      "source_id": "WORLD_BANK_DATA",
+      "source_name": "World Bank Open Data - Myanmar",
+      "organization": "World Bank",
+      "source_type": "Development Database",
+      "url": "https://data.worldbank.org/country/myanmar",
+      "country": "International",
+      "datasets": [
+        "crops",
+        "locations",
+        "market_prices",
+        "weather_profiles"
+      ]
+    },
+    {
+      "source_id": "ADB_DATA",
+      "source_name": "ADB Data Library - Myanmar",
+      "organization": "Asian Development Bank",
+      "source_type": "Development Database",
+      "url": "https://data.adb.org/",
+      "country": "International",
+      "datasets": [
+        "crops",
+        "irrigation",
+        "locations",
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "CGSPACE_REPO",
+      "source_name": "CGSpace - CGIAR Repository",
+      "organization": "CGIAR",
+      "source_type": "Research Repository",
+      "url": "https://cgspace.cgiar.org/",
+      "country": "International",
+      "datasets": [
+        "crops",
+        "diseases",
+        "farming_practices",
+        "market_prices",
+        "pests"
+      ]
+    },
+    {
+      "source_id": "IFPRI_DATA",
+      "source_name": "IFPRI Myanmar Datasets",
+      "organization": "International Food Policy Research Institute",
+      "source_type": "Research Data",
+      "url": "https://myanmar.ifpri.info/",
+      "country": "International",
+      "datasets": [
+        "crops",
+        "farming_practices",
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "MIMU_BASELINE",
+      "source_name": "MIMU Baseline Data Repository",
+      "organization": "Myanmar Information Management Unit",
+      "source_type": "Humanitarian Data",
+      "url": "https://themimu.info/",
+      "country": "Myanmar",
+      "datasets": [
+        "crops",
+        "locations",
+        "market_prices",
+        "weather_profiles"
+      ]
+    },
+    {
+      "source_id": "LIFT_FUND",
+      "source_name": "LIFT Fund Myanmar - Project Data",
+      "organization": "Livelihoods and Food Security Trust Fund",
+      "source_type": "Donor Fund Database",
+      "url": "https://www.lift-fund.org/",
+      "country": "Myanmar",
+      "datasets": [
+        "crops",
+        "farming_practices",
+        "irrigation"
+      ]
+    },
+    {
+      "source_id": "YAU_LIBRARY",
+      "source_name": "Yezin Agricultural University Library",
+      "organization": "Yezin Agricultural University",
+      "source_type": "Academic Library",
+      "url": "http://opac.yau.edu.mm/",
+      "country": "Myanmar",
+      "datasets": [
+        "crops",
+        "diseases",
+        "farming_practices",
+        "pests",
+        "soils"
+      ]
+    },
+    {
+      "source_id": "NATIONAL_ARCHIVES",
+      "source_name": "National Archives of Myanmar",
+      "organization": "National Archives Department",
+      "source_type": "Historical Archive",
+      "url": "https://www.nam.gov.mm/",
+      "country": "Myanmar",
+      "datasets": [
+        "crops",
+        "farming_practices"
+      ]
+    }
+  ],
+  "catalog_sources_by_dataset": {
+    "crops": [
+      {
+        "source_id": "MOALI_CROP_STATS",
+        "source_name": "Myanmar Agricultural Statistics (2014-2015 to 2022-2023)",
+        "organization": "Central Statistical Organization, Ministry of Planning and Finance",
+        "source_type": "Official Government Publication",
+        "url": "https://www.csostat.gov.mm/FileUpload/cso/FileDownload/Myanmar%20Agricultural%20Statistics%20(2014-2015%20to%202022-2023).pdf",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "FAOSTAT_CROP_DATA",
+        "source_name": "FAOSTAT Crops and Livestock Products",
+        "organization": "Food and Agriculture Organization (FAO)",
+        "source_type": "International Database",
+        "url": "https://www.fao.org/faostat/en/#data/QCL",
+        "country": "International"
+      },
+      {
+        "source_id": "MOALI_CROP_PRODUCTION",
+        "source_name": "Sown Area, Harvested Area and Production of Major Crops 2023-2024",
+        "organization": "Ministry of Agriculture, Livestock and Irrigation",
+        "source_type": "Official Government Data",
+        "url": "https://www.moali.gov.mm/en/agricultural/2023-10-19t1058270630",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "IRRI_MYNMAR_RICE",
+        "source_name": "IRRI Myanmar Rice Research",
+        "organization": "International Rice Research Institute",
+        "source_type": "Research Institution",
+        "url": "https://www.irri.org/where-we-work/myanmar",
+        "country": "International"
+      },
+      {
+        "source_id": "JIRCAS_MYANMAR_CROPS",
+        "source_name": "Production and Trade of Major Crops in Myanmar",
+        "organization": "Japan International Research Center for Agricultural Sciences",
+        "source_type": "Research Report",
+        "url": "https://www.jircas.go.jp/en/publication/research_results/2014_d01",
+        "country": "Japan"
+      },
+      {
+        "source_id": "CSO_MARKET_PRICE",
+        "source_name": "Average Retail Prices of Selected Commodities at Yangon",
+        "organization": "Central Statistical Organization",
+        "source_type": "Government Statistics",
+        "url": "https://www.csostat.gov.mm/Statistics/MarketPrice",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "FAO_AGRICULTURAL_CALENDAR",
+        "source_name": "Myanmar Agricultural Calendar",
+        "organization": "FAO Data in Emergencies Hub",
+        "source_type": "Reference Document",
+        "url": "https://data-in-emergencies.fao.org/documents/d4921f20e28d423e838e2a91a3e923ce",
+        "country": "International"
+      },
+      {
+        "source_id": "EU_POLICY_RICE_MYNMAR",
+        "source_name": "Rice Productivity in Myanmar: Assessment of the 2024 Dry Season",
+        "organization": "EU Knowledge for Policy / IFPRI",
+        "source_type": "Policy Research",
+        "url": "https://knowledge4policy.ec.europa.eu/publication/rice-productivity-myanmar-assessment-2024-dry-season_en",
+        "country": "International"
+      }
+    ],
+    "locations": [
+      {
+        "source_id": "MIMU_TOWNSHIP_PROFILES",
+        "source_name": "MIMU Township Profiles",
+        "organization": "Myanmar Information Management Unit",
+        "source_type": "Geospatial Database",
+        "url": "https://themimu.info/township-profiles",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "MIMU_GEODEMOGRAPHIC",
+        "source_name": "MIMU Township Profiles Dashboard",
+        "organization": "Myanmar Information Management Unit",
+        "source_type": "Interactive Dashboard",
+        "url": "https://themimu.info/mimu-township-profiles-dashboard",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "GAD_TOWNSHIP_REPORTS",
+        "source_name": "General Administration Department Township Reports 2019",
+        "organization": "General Administration Department, Ministry of Home Affairs",
+        "source_type": "Government Report",
+        "url": "https://themimu.info/township-profiles",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "CENSUS_TOWNSHIP_REPORTS",
+        "source_name": "2014 Census Township Reports",
+        "organization": "Department of Population, Ministry of Labour, Immigration and Population",
+        "source_type": "Census Data",
+        "url": "https://themimu.info/township-profiles",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "OPENSTREETMAP_MYNMAR",
+        "source_name": "OpenStreetMap Myanmar Extract",
+        "organization": "OpenStreetMap Foundation",
+        "source_type": "Open Geospatial Data",
+        "url": "https://download.geofabrik.de/asia/myanmar.html",
+        "country": "International"
+      },
+      {
+        "source_id": "MIMU_TOWNSHIP_BOUNDARIES",
+        "source_name": "Myanmar Township Boundaries MIMU v9.4",
+        "organization": "Myanmar Information Management Unit",
+        "source_type": "Geospatial Dataset",
+        "url": "https://data.humdata.org/dataset/4240673d-33e0-4e45-b8c5-2eadde2ebb22",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "MIMU_VILLAGE_MAPS",
+        "source_name": "MIMU Village Level State/Region Maps",
+        "organization": "Myanmar Information Management Unit",
+        "source_type": "Geospatial Maps",
+        "url": "https://themimu.info/gis-resources",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "SOIL_TYPES_MYNMAR_ODM",
+        "source_name": "Soil Types of Myanmar",
+        "organization": "Open Development Myanmar",
+        "source_type": "Geospatial Dataset",
+        "url": "https://data.opendevelopmentmyanmar.net/en/dataset/soil-types-of-myanmar",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "IGISMAP_MYNMAR",
+        "source_name": "Myanmar Administrative Boundary GIS Data",
+        "organization": "IGISMAP",
+        "source_type": "GIS Data Portal",
+        "url": "https://www.igismap.com/download-myanmar-administrative-boundary-gis-data-for-states-districts-and-more",
+        "country": "International"
+      }
+    ],
+    "pests": [
+      {
+        "source_id": "CABI_CROP_PROTECTION_COMPENDIUM",
+        "source_name": "CABI Crop Protection Compendium",
+        "organization": "Centre for Agriculture and Bioscience International (CABI)",
+        "source_type": "Encyclopedic Database",
+        "url": "https://www.cabidigitallibrary.org/product/QC",
+        "country": "International"
+      },
+      {
+        "source_id": "CABI_PLANTWISEPLUS",
+        "source_name": "PlantwisePlus Knowledge Bank",
+        "organization": "CABI",
+        "source_type": "Open Access Database",
+        "url": "https://www.cabi.org/planetwise",
+        "country": "International"
+      },
+      {
+        "source_id": "PPD_REGISTERED_PESTICIDES",
+        "source_name": "Plant Protection Division Registered Pesticide List",
+        "organization": "Plant Protection Division, Department of Agriculture",
+        "source_type": "Government Registry",
+        "url": "https://ppd.doa.gov.mm/index.php/licenselist",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "CABI_BIOPROTECTION_PORTAL",
+        "source_name": "CABI BioProtection Portal",
+        "organization": "CABI",
+        "source_type": "Product Database",
+        "url": "https://bioprotectionportal.com/",
+        "country": "International"
+      },
+      {
+        "source_id": "CABI_MYNMAR_PESTS",
+        "source_name": "CABI Myanmar Country Archive",
+        "organization": "CABI",
+        "source_type": "Research Archive",
+        "url": "https://www.cabi.org/?country=myanmar",
+        "country": "International"
+      }
+    ],
+    "diseases": [
+      {
+        "source_id": "CABI_DISEASE_DATASHEETS",
+        "source_name": "CABI Compendium Disease Datasheets",
+        "organization": "CABI",
+        "source_type": "Encyclopedic Database",
+        "url": "https://www.cabidigitallibrary.org/product/QC",
+        "country": "International"
+      },
+      {
+        "source_id": "IRRI_RICE_DISEASES",
+        "source_name": "IRRI Rice Disease Information",
+        "organization": "International Rice Research Institute",
+        "source_type": "Research Institution",
+        "url": "https://www.irri.org/rice-knowledge-bank",
+        "country": "International"
+      },
+      {
+        "source_id": "PPD_PLANT_HEALTH",
+        "source_name": "Plant Protection Division Plant Health Data",
+        "organization": "Plant Protection Division, Department of Agriculture",
+        "source_type": "Government Service",
+        "url": "https://ppd.doa.gov.mm/",
+        "country": "Myanmar"
+      }
+    ],
+    "soils": [
+      {
+        "source_id": "ISRIC_WOSIS",
+        "source_name": "WoSIS - World Soil Information Service",
+        "organization": "ISRIC - World Soil Information",
+        "source_type": "Global Soil Database",
+        "url": "https://isric.org/explore/wosis",
+        "country": "International"
+      },
+      {
+        "source_id": "SOILGRIDS_GLOBAL",
+        "source_name": "SoilGrids - Global Gridded Soil Information",
+        "organization": "ISRIC",
+        "source_type": "Global Soil Map",
+        "url": "https://soilgrids.org/",
+        "country": "International"
+      },
+      {
+        "source_id": "IKCEST_SOIL_MYNMAR",
+        "source_name": "Myanmar Soil Distribution Data",
+        "organization": "IKCEST - UNESCO",
+        "source_type": "Soil Dataset",
+        "url": "https://ikcest-drr.data.ac.cn/data/974b8",
+        "country": "International"
+      },
+      {
+        "source_id": "MIMU_SOIL_MYNMAR",
+        "source_name": "Soil Types of Myanmar - Open Development Myanmar",
+        "organization": "Open Development Myanmar",
+        "source_type": "Geospatial Dataset",
+        "url": "https://data.opendevelopmentmyanmar.net/en/dataset/soil-types-of-myanmar",
+        "country": "Myanmar"
+      }
+    ],
+    "weather_profiles": [
+      {
+        "source_id": "NASA_POWER",
+        "source_name": "NASA POWER (Prediction of Worldwide Energy Resources)",
+        "organization": "NASA",
+        "source_type": "Satellite Weather Data",
+        "url": "https://power.larc.nasa.gov/",
+        "country": "International"
+      },
+      {
+        "source_id": "COPERNICUS_CDS",
+        "source_name": "Copernicus Climate Data Store",
+        "organization": "European Centre for Medium-Range Weather Forecasts",
+        "source_type": "Climate Database",
+        "url": "https://cds.climate.copernicus.eu/",
+        "country": "International"
+      },
+      {
+        "source_id": "WORLD_BANK_CCKP",
+        "source_name": "World Bank Climate Change Knowledge Portal",
+        "organization": "World Bank",
+        "source_type": "Climate Portal",
+        "url": "https://climateknowledgeportal.worldbank.org/country/myanmar",
+        "country": "International"
+      },
+      {
+        "source_id": "DMH_MYNMAR",
+        "source_name": "Department of Meteorology and Hydrology Myanmar",
+        "organization": "Department of Meteorology and Hydrology",
+        "source_type": "Government Weather Service",
+        "url": "https://www.moezala.gov.mm/",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "WMO_WWIS",
+        "source_name": "WMO World Weather Information Service",
+        "organization": "World Meteorological Organization",
+        "source_type": "International Weather Service",
+        "url": "https://worldweather.wmo.int/en/country.html?countryCode=180",
+        "country": "International"
+      },
+      {
+        "source_id": "CHIRPS_PRECIPITATION",
+        "source_name": "CHIRPS - Climate Hazards Group InfraRed Precipitation with Station data",
+        "organization": "UC Santa Barbara",
+        "source_type": "Satellite Precipitation",
+        "url": "https://www.chc.ucsb.edu/data/chirps",
+        "country": "International"
+      }
+    ],
+    "fertilizers": [
+      {
+        "source_id": "FAO_FERTILIZER_DATABASE",
+        "source_name": "FAOSTAT Fertilizers by Nutrient/Product",
+        "organization": "FAO",
+        "source_type": "Global Database",
+        "url": "https://www.fao.org/faostat/en/#data/EF",
+        "country": "International"
+      },
+      {
+        "source_id": "DOA_FERTILIZER_REGISTRY",
+        "source_name": "Department of Agriculture Fertilizer Registration System",
+        "organization": "Department of Agriculture, MOALI",
+        "source_type": "Government Registry",
+        "url": "https://www.myanmartradeportal.gov.mm/en/procedure/57",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "YAU_FERTILIZER_RESEARCH",
+        "source_name": "Yezin Agricultural University Fertilizer Research",
+        "organization": "Yezin Agricultural University",
+        "source_type": "University Research",
+        "url": "https://www.yau.edu.mm/",
+        "country": "Myanmar"
+      }
+    ],
+    "pesticides": [
+      {
+        "source_id": "PPD_PESTICIDE_REGISTRY",
+        "source_name": "Myanmar Registered Pesticide List",
+        "organization": "Plant Protection Division, Department of Agriculture",
+        "source_type": "Government Registry",
+        "url": "https://ppd.doa.gov.mm/index.php/licenselist",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "CHEMLINKED_MYNMAR_PESTICIDE",
+        "source_name": "Overview of Pesticide Market and Registration in Myanmar",
+        "organization": "ChemLinked",
+        "source_type": "Industry Report",
+        "url": "https://agrochemical.chemlinked.com/agropedia/overview-pesticide-market-and-registration-myanmar",
+        "country": "China"
+      },
+      {
+        "source_id": "FAO_PESTICIDE_USE",
+        "source_name": "FAOSTAT Pesticides Use",
+        "organization": "FAO",
+        "source_type": "Global Database",
+        "url": "https://www.fao.org/faostat/en/#data/EP",
+        "country": "International"
+      },
+      {
+        "source_id": "FARM_LINK_MYNMAR",
+        "source_name": "Farm Link Myanmar - Agrochemical Products",
+        "organization": "Farm Link Co., Ltd.",
+        "source_type": "Private Sector Catalog",
+        "url": "https://www.farmlinkmyanmar.com/",
+        "country": "Myanmar"
+      }
+    ],
+    "crop_calendar": [
+      {
+        "source_id": "FAO_MYNMAR_AGRI_CALENDAR",
+        "source_name": "FAO Myanmar Agricultural Calendar",
+        "organization": "FAO Data in Emergencies Hub",
+        "source_type": "Reference Document",
+        "url": "https://data-in-emergencies.fao.org/documents/d4921f20e28d423e838e2a91a3e923ce",
+        "country": "International"
+      },
+      {
+        "source_id": "IFPRI_MAPS_SURVEY",
+        "source_name": "Myanmar Agricultural Performance Survey (MAPS)",
+        "organization": "IFPRI",
+        "source_type": "Research Survey",
+        "url": "https://myanmar.ifpri.info/",
+        "country": "International"
+      },
+      {
+        "source_id": "ADPC_RICE_CALENDAR",
+        "source_name": "ADPC Rice Mapping Initiative - Myanmar",
+        "organization": "Asian Disaster Preparedness Center",
+        "source_type": "Satellite Monitoring",
+        "url": "https://api-myanmar-me-servir.adpc.net/",
+        "country": "Thailand"
+      }
+    ],
+    "irrigation": [
+      {
+        "source_id": "IWUMD_IRRIGATION",
+        "source_name": "Irrigation and Water Utilization Management Department",
+        "organization": "IWUMD, Ministry of Agriculture, Livestock and Irrigation",
+        "source_type": "Government Department",
+        "url": "https://myanmarwaterportal.com/pages/irrigation-and-water-utilization-management-department-iwumd/",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "DWIR_WATER_MANAGEMENT",
+        "source_name": "Directorate of Water Resources and Improvement of River Systems",
+        "organization": "DWIR",
+        "source_type": "Government Department",
+        "url": "https://www.dwir.gov.mm/",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "NVA_IWRM_MYNMAR",
+        "source_name": "Integrated Water Resources Management in Myanmar - Ecology of Rivers, Lakes, and Reservoirs",
+        "organization": "Norwegian Institute for Water Research (NIVA)",
+        "source_type": "Research Report",
+        "url": "https://www.researchgate.net/publication/370425601",
+        "country": "Norway"
+      },
+      {
+        "source_id": "ADB_IRRIGATION_PROJECT",
+        "source_name": "ADB Myanmar Agriculture Development Support Project",
+        "organization": "Asian Development Bank",
+        "source_type": "Development Project",
+        "url": "https://www.adb.org/news/adb-help-improve-irrigation-agriculture-production-myanmar",
+        "country": "International"
+      }
+    ],
+    "market_prices": [
+      {
+        "source_id": "CSO_DAILY_PRICES",
+        "source_name": "Central Statistical Organization - Market Prices",
+        "organization": "Central Statistical Organization",
+        "source_type": "Government Statistics",
+        "url": "https://www.csostat.gov.mm/Statistics/MarketPrice",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "MAU_MARKET_REPORTS",
+        "source_name": "Market Analysis Unit - Market Price Reports",
+        "organization": "Market Analysis Unit (OCHA partner)",
+        "source_type": "Market Monitoring",
+        "url": "https://reliefweb.int/report/myanmar/market-analysis-unit-market-price-report-october-2025",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "MIMU_JMMI",
+        "source_name": "Joint Market Monitoring Initiative",
+        "organization": "MIMU / WFP",
+        "source_type": "Market Monitoring",
+        "url": "https://themimu.info/joint-market-monitoring-initiative",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "YRCCI_COMMODITY_EXCHANGE",
+        "source_name": "Yangon Region Commodity Exchange",
+        "organization": "Yangon Region Chamber of Commerce and Industry",
+        "source_type": "Commodity Exchange",
+        "url": "https://www.yangoncommodityexchange.com/",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "MYANMAR_COMMODITY_EXCHANGE",
+        "source_name": "Myanmar Commodity Exchange System",
+        "organization": "MICTDC / UMFCCI",
+        "source_type": "Commodity Exchange",
+        "url": "https://mictdc.com.mm/myanmar-commodity-exchange-system",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "IFPRI_FOOD_SECURITY",
+        "source_name": "Asia and the Pacific Food Security Portal",
+        "organization": "IFPRI",
+        "source_type": "International Database",
+        "url": "https://asia.foodsecurityportal.org/",
+        "country": "International"
+      }
+    ],
+    "farming_practices": [
+      {
+        "source_id": "MOALI_AGRICULTURE_POLICY",
+        "source_name": "Myanmar Agriculture Development Strategy and Investment Plan (2018-23)",
+        "organization": "Ministry of Agriculture, Livestock and Irrigation",
+        "source_type": "Government Policy",
+        "url": "https://leap.unep.org/en/countries/mm/national-legislation/myanmar-agriculture-development-strategy-and-investment-plan-2018",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "GRET_FARMING_SYSTEMS",
+        "source_name": "Farming Systems in Myanmar",
+        "organization": "GRET (French NGO)",
+        "source_type": "Research Report",
+        "url": "https://gret.org/wp-content/uploads/2021/12/Farming_System_in_Myanmar_eng.pdf",
+        "country": "France"
+      },
+      {
+        "source_id": "MIID_SALT_GUIDELINES",
+        "source_name": "Sloping Agricultural Land Technology (SALT) Guidelines",
+        "organization": "Myanmar Institute for Integrated Development",
+        "source_type": "Extension Document",
+        "url": "https://policycommons.net/artifacts/2044563/annex-1/2797002/",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "MIID_UPLAND_AGRICULTURE",
+        "source_name": "Agricultural Extension for Uplands - Myanmar",
+        "organization": "Myanmar Institute for Integrated Development",
+        "source_type": "Extension Guide",
+        "url": "https://www.mmiid.org/wp-content/uploads/2019/10/Upland-Chapter-English.pdf",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "YAU_RESEARCH_PUBLICATIONS",
+        "source_name": "Yezin Agricultural University Research Publications",
+        "organization": "Yezin Agricultural University",
+        "source_type": "Academic Repository",
+        "url": "https://meral.edu.mm/c/yau",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "RESEARCHGATE_MYNMAR_EXTENSION",
+        "source_name": "Agricultural Extension Work and Extension Methods in Myanmar",
+        "organization": "YAU-JICA TCP",
+        "source_type": "Research Paper",
+        "url": "https://www.researchgate.net/publication/346714761",
+        "country": "Myanmar"
+      },
+      {
+        "source_id": "RESEARCHGATE_SMART_AGRI",
+        "source_name": "Smart Agriculture Practices in Myanmar",
+        "organization": "ResearchGate",
+        "source_type": "Research Presentation",
+        "url": "https://www.researchgate.net/publication/377595724",
+        "country": "International"
+      }
+    ],
+    "images_labels": [
+      {
+        "source_id": "CABI_IMAGE_LIBRARY",
+        "source_name": "CABI Compendium Image Library",
+        "organization": "CABI",
+        "source_type": "Image Database",
+        "url": "https://www.cabidigitallibrary.org/product/QC",
+        "country": "International"
+      },
+      {
+        "source_id": "SENTINEL2_COPERNICUS",
+        "source_name": "Copernicus Sentinel-2 Satellite Imagery",
+        "organization": "European Space Agency (ESA)",
+        "source_type": "Satellite Imagery",
+        "url": "https://dataspace.copernicus.eu/",
+        "country": "International"
+      },
+      {
+        "source_id": "LANDSAT_USGS",
+        "source_name": "Landsat Satellite Imagery",
+        "organization": "USGS / NASA",
+        "source_type": "Satellite Imagery",
+        "url": "https://earthexplorer.usgs.gov/",
+        "country": "International"
+      },
+      {
+        "source_id": "GOOGLE_EARTH_ENGINE",
+        "source_name": "Google Earth Engine - Myanmar Land Cover",
+        "organization": "Google",
+        "source_type": "Cloud Platform",
+        "url": "https://earthengine.google.com/",
+        "country": "International"
+      },
+      {
+        "source_id": "SENTINEL1_SAR",
+        "source_name": "Sentinel-1 SAR Imagery",
+        "organization": "ESA / Copernicus",
+        "source_type": "Satellite Imagery",
+        "url": "https://search.asf.alaska.edu/",
+        "country": "International"
+      },
+      {
+        "source_id": "MIMU_PHOTO_ARCHIVE",
+        "source_name": "MIMU Photo Archive",
+        "organization": "Myanmar Information Management Unit",
+        "source_type": "Photo Database",
+        "url": "https://photo.themimu.info/",
+        "country": "Myanmar"
+      }
+    ]
+  },
+  "cross_cutting_sources": [
+    {
+      "source_id": "WORLD_BANK_DATA",
+      "source_name": "World Bank Open Data - Myanmar",
+      "organization": "World Bank",
+      "url": "https://data.worldbank.org/country/myanmar",
+      "datasets_supported": [
+        "crops",
+        "locations",
+        "weather_profiles",
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "ADB_DATA",
+      "source_name": "ADB Data Library - Myanmar",
+      "organization": "Asian Development Bank",
+      "url": "https://data.adb.org/",
+      "datasets_supported": [
+        "crops",
+        "locations",
+        "irrigation",
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "CGSPACE_REPO",
+      "source_name": "CGSpace - CGIAR Repository",
+      "organization": "CGIAR",
+      "url": "https://cgspace.cgiar.org/",
+      "datasets_supported": [
+        "crops",
+        "pests",
+        "diseases",
+        "farming_practices",
+        "market_prices"
+      ]
+    },
+    {
+      "source_id": "IFPRI_DATA",
+      "source_name": "IFPRI Myanmar Datasets",
+      "organization": "International Food Policy Research Institute",
+      "url": "https://myanmar.ifpri.info/",
+      "datasets_supported": [
+        "crops",
+        "market_prices",
+        "farming_practices"
+      ]
+    },
+    {
+      "source_id": "MIMU_BASELINE",
+      "source_name": "MIMU Baseline Data Repository",
+      "organization": "Myanmar Information Management Unit",
+      "url": "https://themimu.info/",
+      "datasets_supported": [
+        "locations",
+        "crops",
+        "market_prices",
+        "weather_profiles"
+      ]
+    },
+    {
+      "source_id": "LIFT_FUND",
+      "source_name": "LIFT Fund Myanmar - Project Data",
+      "organization": "Livelihoods and Food Security Trust Fund",
+      "url": "https://www.lift-fund.org/",
+      "datasets_supported": [
+        "crops",
+        "irrigation",
+        "farming_practices"
+      ]
+    },
+    {
+      "source_id": "YAU_LIBRARY",
+      "source_name": "Yezin Agricultural University Library",
+      "organization": "Yezin Agricultural University",
+      "url": "http://opac.yau.edu.mm/",
+      "datasets_supported": [
+        "crops",
+        "pests",
+        "diseases",
+        "soils",
+        "farming_practices"
+      ]
+    },
+    {
+      "source_id": "NATIONAL_ARCHIVES",
+      "source_name": "National Archives of Myanmar",
+      "organization": "National Archives Department",
+      "url": "https://www.nam.gov.mm/",
+      "datasets_supported": [
+        "crops",
+        "farming_practices"
+      ]
+    }
+  ],
+  "live_connectors": [
+    {
+      "name": "NASA POWER Climatology API",
+      "organization": "NASA Langley (LaRC)",
+      "url": "https://power.larc.nasa.gov/api/temporal/climatology/point",
+      "use": "live climatology (temp/rain/humidity/solar/wind) for 14 Myanmar locations",
+      "feeds_datasets": [
+        "weather_profiles"
+      ],
+      "access": "live network fetch",
+      "license": "public domain"
+    },
+    {
+      "name": "PPD Pesticide Registry",
+      "organization": "Plant Protection Division, MOALI (Myanmar)",
+      "url": "https://www.ppd.gov.mm/",
+      "use": "4,620 registered products collapsed by active ingredient",
+      "feeds_datasets": [
+        "pesticides"
+      ],
+      "access": "connector bundle (open_code)",
+      "license": "government registry"
+    },
+    {
+      "name": "CSO Market Prices",
+      "organization": "Central Statistical Organization (Myanmar)",
+      "url": "https://www.csostat.gov.mm/",
+      "use": "commodity list/units for market prices",
+      "feeds_datasets": [
+        "market_prices"
+      ],
+      "access": "connector bundle (open_code)",
+      "license": "government statistics"
+    }
+  ],
+  "base_corpora": [
+    {
+      "name": "Qwen Myanmar Agri Dataset v10",
+      "ref_id": "REF-QWEN-V10",
+      "use": "base corpus normalized into the 13-file KB (crops, timelines, varieties, phenology)",
+      "feeds_datasets": [
+        "all"
+      ],
+      "note": "compiled secondary source; many numeric fields flagged E pending verification"
+    },
+    {
+      "name": "open_code Myanmar Agriculture datasets",
+      "use": "merged for breadth; my values win on conflict (logged in conflicts.json)",
+      "feeds_datasets": [
+        "all"
+      ],
+      "note": "20 source files + 9 auxiliary decision-engine datasets (data/extensions/)"
+    }
+  ],
+  "research_tooling": [
+    {
+      "name": "Tavily / Exa web search & extract",
+      "via": "web-search skill (inference.sh)",
+      "use": "web research overlays (crops/pests/diseases/soils/market/farming_practices)"
+    },
+    {
+      "name": "farming-expert skill",
+      "use": "agronomy guidance for crop enrichment (growth stages, rotation, nutrient removal)"
+    }
+  ],
+  "catalog_metadata": {
+    "title": "Myanmar Agriculture Knowledge System - Source Catalog",
+    "version": "1.0.0",
+    "created": "2026-06-19",
+    "last_updated": "2026-06-19",
+    "purpose": "Comprehensive catalog of public data sources for Myanmar agriculture datasets",
+    "total_sources": 187,
+    "languages_supported": [
+      "English",
+      "Myanmar Unicode",
+      "Burmese"
+    ]
+  },
+  "notes": [
+    "All Myanmar text is UTF-8 Unicode (never Zawgyi).",
+    "On merge conflicts the KB keeps its own value; disagreements logged in conflicts.json.",
+    "source_tier: 1=official/govt, 2=intl database, 3=research/extension, 4=reference/encyclopedic."
+  ]
+}
